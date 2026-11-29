@@ -217,9 +217,15 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
   .label = { $tabGroupName }
   .tooltiptext = { $tabGroupName } — 閉じたグループ
-tabbrowser-manager-current-window-tab-group =
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
   .label = { $tabGroupName }
   .tooltiptext = { $tabGroupName } — 現在のウィンドウ
+  .aria-description = { $tabGroupName } — タブグループ
+tabbrowser-manager-current-window-tab-group-collapsed =
+  .label = { $tabGroupName }
+  .tooltiptext = { $tabGroupName } — 現在のウィンドウ
+  .aria-description = { $tabGroupName } — 折りたたまれたタブグループ
 
 ## Tab Groups
 ## Variables:

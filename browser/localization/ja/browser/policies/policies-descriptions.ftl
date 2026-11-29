@@ -23,7 +23,7 @@ policy-AppUpdatePin = { -brand-short-name } が指定されたバージョン以
 
 policy-AppUpdateURL = アプリケーションのカスタム更新URL を設定します。
 
-policy-Authentication = ウェブサイトが対応する統合認証を構成します。
+policy-Authentication = 対応しているウェブサイトに対して統合認証を設定し、無効にするHTTP認証スキームを指定します。
 
 policy-AutofillAddressEnabled = 住所の自動入力を有効にします。
 

@@ -642,6 +642,26 @@ onboarding-minimal-tabs-tooltip =
 onboarding-minimal-tabs-description =
     .aria-description = ミニマルなサイドバーの画面の側面に沿ってタブを小さなアイコンとして表示するブラウザーウィンドウ
 
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI 機能の利用はいつでもあなた次第です
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } の AI 機能を利用する
+onboarding-refresh-ai-killswitch-use-body = 翻訳機能やタブの整理サポートなどを利用できます。
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = 翻訳機能やタブの整理サポートなどを利用できます。
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = 翻訳機能やタブの整理サポートなどを利用できます。
+
+onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } の AI 機能を利用しない
+onboarding-refresh-ai-killswitch-block-body = AI 機能や、それらを案内するポップアップを非表示にします。
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = AI 機能や、それらを案内するポップアップを非表示にします。
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = AI 機能や、それらを案内するポップアップを非表示にします。
+onboarding-refresh-ai-killswitch-block-notice = AI の設定を変更しても、Google の検索結果や閲覧サイト上の AI 機能には影響しません。
+onboarding-refresh-ai-killswitch-block-notice-link = 詳細を確認する
+
+onboarding-refresh-primary-button-save-start = 保存してブラウジングを開始する
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = スマート ウィンドウとクラシック ウィンドウはいつでも切り替えられます。

@@ -167,3 +167,17 @@ webext-site-perms-header-unsigned-with-perms = { $extension } を追加します
 webext-site-perms-midi = MIDI デバイスへのアクセス
 webext-site-perms-midi-sysex = SysEx をサポートする MIDI デバイスへのアクセス
 webext-site-perms-serial = シリアルデバイスへのアクセス
+
+## Confirmation dialog shown when an extension requests to uninstall itself.
+## Variables:
+##   $extension (String): name of the extension which is about to be uninstalled.
+
+webext-uninstall-confirmation-title = { $extension } の削除
+webext-uninstall-confirmation-message = 拡張機能 “{ $extension }” から削除のリクエストが届いています。どうしますか?
+webext-uninstall-confirmation-button-uninstall = 削除
+webext-uninstall-confirmation-button-keep = 残す
+
+##
+
+# Title of the file picker opened when an extension saves a page as PDF.
+webext-save-as-pdf-dialog-title = 名前を付けて保存

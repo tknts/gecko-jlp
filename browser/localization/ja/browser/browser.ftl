@@ -134,10 +134,6 @@ urlbar-splitbutton-dropmarker =
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = フィードバックありがとうございます
 
-# A message shown in the urlbar when the user dismisses weather suggestions.
-# Weather suggestions won't be shown at all anymore.
-urlbar-dismissal-acknowledgment-weather = フィードバックありがとうございます。今後、天気予報の候補は表示されません。
-
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
 ## Variables:
@@ -653,6 +649,12 @@ urlbar-page-action-button =
 urlbar-revert-button =
   .tooltiptext = ロケーションバーにアドレスを表示します
 
+# Title of address bar results for bookmark keyword searches.
+# Variables:
+#  $domain (String): The domain name of the bookmark.
+#  $searchTerms (String): The search terms the user is typing. Never empty.
+urlbar-result-bookmark-keyword-search = { $domain }: { $searchTerms }
+
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
 
@@ -763,7 +765,7 @@ urlbar-result-suggestion-recommended = おすすめのサジェスト
 #       the user's location in relation to the city, this may be the name or
 #       abbreviation of one of the city's administrative divisions like a
 #       province or state, or it may be the name of the city's country.
-urlbar-result-weather-title = { $city }（{ $region }）の気温は <strong>{ $temperature }°{ $unit }</strong>
+urlbar-result-weather-title = { $city } ({ $region }) の気温は <strong>{ $temperature }°{ $unit }</strong>
 
 # The title of a weather suggestion in the urlbar including a region and
 # country. The temperature and unit substring should be inside a <strong> tag.
@@ -816,16 +818,9 @@ urlbar-result-realtime-opt-in-dismiss-all2 = これらのサジェストを表�
 urlbar-result-menu-dont-show-market3 = サジェストに株価を表示しない
     .accesskey = n
 
-# A message that replaces a result when the user dismisses Market suggestions.
-urlbar-result-dismissal-acknowledgment-market = フィードバックありがとうございます。今後は株価はサジェストに表示されません。
-
 # This a11y label is read by screen readers when an item in the row is selected.
 urlbar-result-aria-group-market =
   .aria-label = 株価の候補
-
-# A message that replaces a result when the user dismisses all suggestions of a
-# particular type.
-urlbar-result-dismissal-acknowledgment-all = フィードバックありがとうございます。今後はこのタイプの候補は表示されません。
 
 ## These strings are used for suggestions of important dates in the urlbar.
 
@@ -873,6 +868,72 @@ urlbar-result-dates-today = { $name } · 本日
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · 本日終了
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = フライト状況の提案を表示しない
+    .accesskey = n
+
+urlbar-result-flight-status-status-ontime = 定刻通り
+urlbar-result-flight-status-status-inflight = 飛行中
+urlbar-result-flight-status-status-arrived = 到着済み
+urlbar-result-flight-status-status-cancelled = 欠航
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed =
+    { $departureEstimatedTime } まで遅延
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = 残り { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+  .aria-label = フライト状況のサジェスト
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } vs { $awayTeam }
+
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } { $time }
+
+urlbar-result-sports-status-live = ライブ
+urlbar-result-sports-status-final = 試合終了
+urlbar-result-menu-dont-show-sports = スポーツのサジェストを表示しない
+    .accesskey = n
+
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+  .aria-label = スポーツのサジェスト
 
 ## Strings used for buttons in the urlbar
 
@@ -995,6 +1056,12 @@ urlbar-group-quickactions =
 urlbar-group-recent-searches =
   .label = 最近の検索
 
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+  .label = ショートカット
+
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1002,12 +1069,8 @@ urlbar-group-trending =
   .label = { $engine } でトレンド検索
 
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = トレンド検索を表示しない
-  .accesskey = D
-
-# A message that replaces a result when the user dismisses all suggestions of a
-# particular type.
-urlbar-trending-dismissal-acknowledgment = フィードバックありがとうございます。トレンド検索は今後表示されません。
+urlbar-result-menu-trending-dont-show3 = トレンド検索を表示しない
+    .accesskey = n
 
 ## Reader View toolbar buttons
 
@@ -1380,8 +1443,9 @@ menu-share-copy-links =
            *[other] { $count } 個のリンクをコピー
         }
     .accesskey = L
-menu-share-windows =
+menu-share-windows2 =
     .label = その他のオプション
+    .accesskey = M
 ui-tour-info-panel-close =
     .tooltiptext = 閉じます
 
@@ -1752,6 +1816,15 @@ urlbar-trust-icon-trackers-blocked-longform-label = { $count ->
   *[other] { $count } 個のトラッカーをブロックしました
 }
 
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip = { $count ->
+  [one] このサイトでブロックしたトラッカー: { $count } 件
+  *[other] このサイトでブロックしたトラッカー: { $count } 件
+}
+urlbar-trust-icon-no-trackers-found-tooltip = このサイトではトラッカーは見つかりませんでした
+urlbar-trust-icon-tracking-protection-off-tooltip = このサイトではトラッキング保護はオフになっています
+
 trustpanel-etp-label-enabled = 強化型トラッキング防止はオンです
 trustpanel-etp-label-disabled = 強化型トラッキング防止はオフです
 
@@ -1802,8 +1875,24 @@ trustpanel-clear-cookies-subview-button-cancel = キャンセル
 
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = { $host } のサイトデータを削除
+
+trustpanel-clear-cookies-description-redesign = サイトからログアウトされ、ショッピングカートの内容が消去される場合があります。
+
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = { $host } の接続保護
+
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = { $host } の接続情報
+
+trustpanel-connection-secure = このサイトの接続は安全です。
+trustpanel-connection-not-secure = このサイトの接続は安全ではありません。
+trustpanel-connection-not-secure-description = パスワードやクレジットカードなどの情報を入力しないようにして、盗難から保護してください。
 
 trustpanel-siteinformation-morelink = サイトの詳細情報
 
@@ -1842,6 +1931,34 @@ trustpanel-tracking-header = サイトの動作を維持するために { -brand
 trustpanel-tracking-description = トラッカーがない場合、一部のボタン、フォーム、ログイン入力欄が機能しないことがあります。
 trustpanel-insecure-section-header = 接続は安全ではありません
 trustpanel-insecure-description = このサイトに送信しているデータは暗号化されていません。閲覧、盗み見、改ざんされるおそれがあります。
+
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = サイトが正常に動作しませんか ? 次の手順をお試しください。
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = これらをオフにして問題が解決するか確認してください :
+trustpanel-report-broken-site-button = 壊れたサイトを報告
+trustpanel-report-broken-site-description = あなたの報告が、すべての人にとって { -brand-short-name } をより良いものにするための力になります。
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = あなたに寄り添うプライバシー
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } は、企業によるあなたへの追跡をより困難にします。シールドを開いて、ブロックしたトラッカーを確認しましょう。
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = 拡張機能
+trustpanel-site-issue-step-vpn = 内蔵 VPN
+trustpanel-site-issue-step-etp = 強化型トラッキング保護
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
 trustpanel-list-label-tracking-cookies = { $count ->
   [one] クロスサイトトラッキング Cookie { $count } 件
   *[other] クロスサイトトラッキング Cookie { $count } 件

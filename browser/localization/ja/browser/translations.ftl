@@ -2,16 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
-# not be translated, as it is a reflection of the un-localized BETA icon that is in the
-# panel.
-urlbar-translations-button2 =
-  .tooltiptext = このページを翻訳する - ベータ版
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+  .tooltiptext = このページを翻訳する
 
-# Note that here "Beta" should not be translated, as it is a reflection of the
-# un-localized BETA icon that is in the panel.
-urlbar-translations-button-intro =
-  .tooltiptext = { -brand-shorter-name } でプライベート翻訳を試せます - ベータ版
+urlbar-translations-button-intro-2 =
+  .tooltiptext = { -brand-shorter-name } でプライベート翻訳を試せます
 
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
@@ -64,6 +60,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = このページを翻訳しますか?
 translations-panel-translate-button =
   .label = 翻訳
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+  .aria-label = 分割表示での即時翻訳
+  .tooltiptext = 分割表示での即時翻訳
 translations-panel-translate-button-loading =
   .label = お待ちください…
 translations-panel-translate-cancel =

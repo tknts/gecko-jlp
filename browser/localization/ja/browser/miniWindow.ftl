@@ -60,7 +60,7 @@ toolbar-button-mini-window =
 
 # Opens up the Mini Window section selector tool.
 main-context-menu-use-mini-window =
-    .label = 範囲をミニウィンドウに移動
+    .label = 範囲をミニ ウィンドウに移動
     .accesskey = w
 
 # Moves full tabs to Mini Windows, one window per tab.
@@ -69,8 +69,20 @@ main-context-menu-use-mini-window =
 move-to-mini-window =
     .label =
         { $tabCount ->
-            [1] ミニウィンドウに移動
-           *[other] ミニウィンドウに移動
+            [1] ミニ ウィンドウに移動
+           *[other] ミニ ウィンドウに移動
+        }
+    .accesskey = M
+
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] ミニ ウィンドウ
+           *[other] ミニ ウィンドウ
         }
     .accesskey = M
 
@@ -83,7 +95,7 @@ mini-window-overlay-instructions = ドラッグまたはクリックして、ミ
 ## These strings label the panel that asks what the user wants to move into a
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
-mini-window-panel-header = ミニウィンドウに移動する内容を選んでください
+mini-window-panel-header = ミニ ウィンドウに移動する内容を選んでください
 # Selection for what to move to a Mini Window
 mini-window-panel-part-of-page = ページの一部
 # Selection for what to move to a Mini Window

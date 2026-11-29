@@ -221,6 +221,62 @@ devtools-settings-screenshot-audio =
     .label = カメラのシャッタ音を再生する
     .title = スクリーンショット撮影時にカメラの音声効果を有効にします
 
+## Local Mode section, which lets the user load local folders from https
+## URLs.
+
+devtools-settings-local-mode =
+    .label = ローカル モード
+    .description = ローカル モードを使用すると、外部の依存関係なしで https URL を介してローカルファイルを読み込むことができます。URL は、開発者ツールが開いているタブからのみ読み込むことができます。
+
+devtools-settings-local-mode-local-only =
+    .message = ローカル モードはローカル環境でのみ動作し、リモートコンテキストのデバッグ時には無効になります
+
+# Input for the domain, e.g. firefox.localhost, that loads a local folder.
+devtools-settings-local-mode-origin =
+    .label = カスタムドメイン
+    .placeholder = ローカルマッピングのオリジン
+
+# Errors shown under a mapping's domain input.
+devtools-settings-local-mode-origin-conflict = このオリジンは既存の別のマッピングと競合しています
+devtools-settings-local-mode-origin-invalid = このオリジンは無効です
+
+# Label for the folder whose files are served at the custom domain.
+devtools-settings-local-mode-folder = ローカルフォルダ:
+
+devtools-settings-local-mode-choose-folder =
+    .label = 参照…
+    .title = このマッピングで配信するローカルフォルダを選択してください
+
+devtools-settings-local-mode-navigate =
+    .title = このマッピング URL に移動する
+
+devtools-settings-local-mode-enable =
+    .label = 有効にする
+    .title = このローカルマッピングを切り替える
+
+devtools-settings-local-mode-disable =
+    .label = 無効にする
+    .title = このローカルマッピングを切り替える
+
+devtools-settings-local-mode-remove =
+    .label = ローカルマッピングを削除する
+
+# Message of the dialog asking the user to confirm removing a mapping.
+# Variables:
+#   $mappingOrigin (String): The domain of the mapping, e.g. firefox.localhost.
+devtools-settings-local-mode-confirm-removal = “{ $mappingOrigin }” マッピングを削除しますか？
+
+devtools-settings-local-mode-add =
+    .label = 新しいローカルマッピングを追加する
+
+# Title of the dialog for picking a mapping's local folder.
+# Variables:
+#   $url (String): The URL of the mapping being configured.
+devtools-settings-local-mode-folder-picker-title = 次のローカルモードフォルダを選択: { $url }
+
+# Error shown when a mapping's local folder is missing or invalid.
+devtools-settings-local-mode-folder-invalid = このフォルダは存在しないか、無効です。
+
 ## Editor Preferences section, configuring the source editors used across
 ## DevTools.
 

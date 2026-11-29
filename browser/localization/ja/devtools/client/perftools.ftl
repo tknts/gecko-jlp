@@ -167,6 +167,9 @@ perftools-presets-web-developer-description = オーバーヘッドが少なく�
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = { -brand-shorter-name } のプロファイルに推奨されるプリセットです。
 
+perftools-presets-benchmark-label = ベンチマーク
+perftools-presets-benchmark-description = Speedometer などのベンチマークにおける { -brand-shorter-name } のパフォーマンスを、オーバーヘッドを抑えて調査するためのプリセットです。
+
 perftools-presets-graphics-label = グラフィック
 perftools-presets-graphics-description = { -brand-shorter-name } のグラフィック関連の不具合を調査するためのプリセットです。
 

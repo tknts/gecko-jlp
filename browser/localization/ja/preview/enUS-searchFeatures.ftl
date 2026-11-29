@@ -15,67 +15,6 @@
 
 -mdn-brand-short-name = MDN
 
-## These strings are used in the urlbar panel.
-
-# A label shown above the Shortcuts aka Top Sites group in the urlbar results
-# if there's another result before that group. This should be consistent with
-# addressbar-locbar-shortcuts-option.
-urlbar-group-shortcuts =
-  .label = ショートカット
-
-# A label shown above the top pick group in the urlbar results.
-urlbar-group-best-match =
-  .label = おすすめ
-
-# A message that replaces a result when the user dismisses a single suggestion.
-firefox-suggest-dismissal-acknowledgment-one = フィードバックをありがとうございます。このサジェストは今後表示されません。
-
-# A message that replaces a result when the user dismisses a single MDN
-# suggestion.
-firefox-suggest-dismissal-acknowledgment-one-mdn = フィードバックをありがとうございます。この { -mdn-brand-short-name } に関するサジェストは今後表示されません。
-
-# A message that replaces a result when the user dismisses all MDN suggestions.
-firefox-suggest-dismissal-acknowledgment-all-mdn = フィードバックをありがとうございます。{ -mdn-brand-short-name } に関するサジェストは今後表示されません。
-
-# A message that replaces a result when the user dismisses a single Yelp
-# suggestion.
-firefox-suggest-dismissal-acknowledgment-one-yelp = フィードバックをありがとうございます。この { -yelp-brand-name } からのサジェストは今後表示されません。
-
-# A message that replaces a result when the user dismisses all Yelp suggestions.
-firefox-suggest-dismissal-acknowledgment-all-yelp = フィードバックをありがとうございます。 { -yelp-brand-name } からのサジェストは今後表示されません。
-
-## These strings are used for urlbar weather suggestions in the "simpler" and
-## "full" weather UIs.
-
-# This string is displayed above the current temperature
-firefox-suggest-weather-currently = 現在の天気
-
-# This string displays the current temperature value and unit
-# Variables:
-#   $value (number) - The temperature value
-#   $unit (String) - The unit for the temperature
-firefox-suggest-weather-temperature = { $value }°{ $unit }
-
-# This string is the title of the weather summary used for the "full" and
-# "simpler" UI treatments.
-# Variables:
-#   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the region (e.g., U.S. state)
-firefox-suggest-weather-title = { $city } ({ $region }) の天気
-
-# This string displays the weather summary
-# Variables:
-#   $currentConditions (String) - The current weather conditions summary
-#   $forecast (String) - The forecast weather conditions summary
-firefox-suggest-weather-summary-text = { $currentConditions }; { $forecast }
-
-# This string displays the high and low temperatures
-# Variables:
-#   $high (number) - The number for the high temperature
-#   $unit (String) - The unit for the temperature
-#   $low (number) - The number for the low temperature
-firefox-suggest-weather-high-low = 最高: { $high }°{ $unit } · 最低: { $low }°{ $unit }
-
 ## These strings are used as labels of menu items in the result menu.
 
 firefox-suggest-command-dont-show-mdn2 = { -mdn-brand-short-name } のサジェストを表示しない
@@ -200,17 +139,12 @@ urlbar-result-yelp-realtime-opt-in-title = 周辺のおすすめスポットを�
 urlbar-result-yelp-realtime-opt-in-description = { -vendor-short-name } と検索クエリデータを共有することで、周辺の場所やサービスの候補、さらにパートナーからの株式、スポーツのスコアなどの更新情報を取得できます。<a data-l10n-name="learn-more-link">詳細はこちら</a>
 
 # This string is shown in the result menu.
-urlbar-result-menu-dont-show-yelp-realtime3 = { -yelp-brand-name } の提案を表示しない
+urlbar-result-menu-dont-show-yelp-realtime = { -yelp-brand-name } の提案を表示しない
     .accesskey = n
-
-# A message that replaces a result when the user dismisses Yelp realtime
-# suggestions.
-urlbar-result-dismissal-acknowledgment-yelp-realtime = フィードバックをありがとうございます。{ -yelp-brand-name } の候補は今後表示されません。
 
 # This string is shown as group label for Yelp realtime suggestions.
 urlbar-result-yelp-realtime-group-label =
   .label = { -yelp-brand-name } · スポンサー
-
 
 # This string is shown as the business hours information in cases where the shop
 # is opening.
@@ -241,103 +175,6 @@ urlbar-result-yelp-realtime-popularity = { $rating } ({ $review_count })
 urlbar-result-aria-group-yelp-realtime =
   .aria-label = { -yelp-brand-name } からの候補
 
-## These strings are used for flight status suggestions in the urlbar.
-## The flight status suggestions shows the flight time, origin and destination
-## and the status like delayed, etc.
-
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-flight-status3 = フライト状況の提案を表示しない
-    .accesskey = n
-
-# A message that replaces a result when the user dismisses flight status
-# suggestions.
-urlbar-result-dismissal-acknowledgment-flight-status = フィードバックをありがとうございます。フライト状況の候補は今後表示されません。
-
-# This string is shown as the statis of 'On time'.
-urlbar-result-flight-status-status-ontime = 定刻通り
-
-# This string is shown as the statis of 'In flight'.
-urlbar-result-flight-status-status-inflight = 飛行中
-
-# This string is shown as the statis of 'Arrived'.
-urlbar-result-flight-status-status-arrived = 到着済み
-
-# This string is shown as the statis of 'Cancelled'.
-urlbar-result-flight-status-status-cancelled = 欠航
-
-# This string is shown as the statis of 'Delayed'.
-# This label needs to show the estimated departure time too.
-# e.g. Delayed until 5:50pm
-# Variables:
-#   $departureEstimatedTime (string) - The estimated departure time.
-urlbar-result-flight-status-status-delayed =
-    遅延: { $departureEstimatedTime } まで
-
-# This string is shown as the time remaining in an in-progress flight.
-# e.g. 30 min left
-# Variables:
-#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
-urlbar-result-flight-status-time-left = 残り { $timeLeft }
-
-# This string is shown as the airport.
-# e.g. Los Angeles (LAX) to New York (JFK)
-# Variables:
-#   $city (string) - The city of the airport.
-#   $code (string) - The code of the airport.
-urlbar-result-flight-status-airport = { $city } ({ $code })
-
-# This string is shown as the flight number with the airline name.
-# e.g. AC 8170, (Air Canada)
-# Variables:
-#   $flightNumber (string) - The flight number.
-#   $airlineName (string) - The airline name.
-urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }、{ $airlineName }
-
-# This a11y label is read by screen readers when an item in the row is selected.
-urlbar-result-aria-group-flight-status =
-  .aria-label = フライト状況の候補
-
-## These strings are used for sports suggestions in the urlbar. Sports
-## suggestions show team names, scores, game times, etc.
-
-# This string is shown for a scheduled future game. In English, "Team 1 at Team
-# 2" means the game is taking place at Team 2's home venue, and we say Team 1 is
-# the "away" team and Team 2 is the "home" team. If your language doesn't have a
-# similar phrase, use your equivalent of "vs." or even just "and".
-
-# This string is shown for a scheduled future game. Please list $homeTeam before
-# $awayTeam so that the ordering of teams in the string matches the ordering of
-# the team icons in the suggestion UI. Without violating the team ordering,
-# please use your language's equivalent of "vs". "and" is another option.
-# Variables:
-#   $homeTeam (string) - Name of the home team.
-#   $awayTeam (string) - Name of the visiting team.
-urlbar-result-sports-team-names = { $homeTeam } vs { $awayTeam }
-
-# This string is shown when the game is today, in the near future, or in the
-# recent past.
-# Variables:
-#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
-#   $time (string) - Localized time
-urlbar-result-sports-game-date-with-time = { $date } { $time }
-
-# This status is shown when the game is in progress.
-urlbar-result-sports-status-live = 試合中
-
-# This status is shown when the game is over.
-urlbar-result-sports-status-final = 試合終了
-
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-sports3 = スポーツの提案を表示しない
-    .accesskey = n
-
-# A message that replaces a result when the user dismisses sports suggestions.
-urlbar-result-dismissal-acknowledgment-sports = フィードバックをありがとうございます。試合の候補は今後表示されません。
-
-# This a11y label is read by screen readers when an item in the row is selected.
-urlbar-result-aria-group-sports =
-  .aria-label = 試合の候補
-
 ## These strings are used for temporal search suggestions in the urlbar.
 ## Temporal search suggestions are curated searches related to the time of year,
 ## like a holiday, shown when the urlbar is focused.
@@ -348,11 +185,7 @@ urlbar-group-temporal-seasonal =
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-temporal-seasonal = 季節に関連する検索候補を表示しない
-  .accesskey = D
-
-# A message that replaces a result when the user dismisses temporal search
-# suggestions.
-urlbar-temporal-seasonal-dismissal-acknowledgment = フィードバックをありがとうございます。今後、季節のサジェストは表示されません。
+  .accesskey = n
 
 # A checkbox in the address bar settings that controls whether seasonal search
 # suggestions are shown.

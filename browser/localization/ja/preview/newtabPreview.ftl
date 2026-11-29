@@ -8,9 +8,9 @@
 
 # Shown in a widget card in place of the widget, until there is a widget to
 # show.
-newtab-widget-placeholder = ‚¨Šy‚µ‚İ‚É
+newtab-widget-placeholder = ãŠæ¥½ã—ã¿ã«
 
-newtab-wallpaper-category-title-predecessor = ƒvƒŒƒfƒZƒbƒT[
+newtab-wallpaper-category-title-predecessor = ãƒ—ãƒ¬ãƒ‡ã‚»ãƒƒã‚µãƒ¼
 
 ## Solitaire widget
 
@@ -20,17 +20,27 @@ newtab-solitaire-menu-powered-by-yahoo = Powered by Yahoo
 # Tooltip and screen reader label for the icon-only button that closes the
 # expanded Solitaire game and returns the widget to its card.
 newtab-solitaire-widget-close-button =
-    .title = •Â‚¶‚é
-    .aria-label = ƒ\ƒŠƒeƒBƒA‚ğ•Â‚¶‚Ü‚·
+    .title = é–‰ã˜ã‚‹
+    .aria-label = ã‚½ãƒªãƒ†ã‚£ã‚¢ã‚’é–‰ã˜ã¾ã™
 
 ## Crossword widget
 
-newtab-crossword-widget-title = ƒfƒCƒŠ[ƒNƒƒXƒ[ƒh
+newtab-crossword-widget-title = ãƒ‡ã‚¤ãƒªãƒ¼ã‚¯ãƒ­ã‚¹ãƒ¯ãƒ¼ãƒ‰
 # Accessible name for the iframe that contains the crossword puzzle.
 newtab-crossword-widget-frame =
-    .title = ƒNƒƒXƒ[ƒh
-newtab-crossword-widget-menu-show-clues = ƒqƒ“ƒg‚ğ•\¦
-newtab-crossword-widget-menu-solve-puzzle = ƒpƒYƒ‹‚ğ‰ğ‚­
+    .title = ã‚¯ãƒ­ã‚¹ãƒ¯ãƒ¼ãƒ‰
+newtab-crossword-widget-menu-show-clues = ãƒ’ãƒ³ãƒˆã‚’è¡¨ç¤º
+# Shows articles related to todayâ€™s crosswords
+newtab-crossword-widget-menu-show-articles = é–¢é€£è¨˜äº‹ã‚’è¡¨ç¤º
+newtab-crossword-widget-menu-solve-puzzle = ãƒ‘ã‚ºãƒ«ã‚’è§£ã
 # Context menu item linking to the Particle website, the provider of the crossword.
-newtab-crossword-menu-powered-by-particle = ’ñ‹Ÿ: Particle
-newtab-crossword-widget-menu-learn-more = Ú×î•ñ
+newtab-crossword-menu-powered-by-particle = Powered by Particle
+newtab-crossword-widget-menu-learn-more = è©³ç´°æƒ…å ±
+
+## Editorsâ€™ pick
+
+# Badge shown on a story that was chosen by human editors. The title is shown
+# as a tooltip when hovering the badge.
+newtab-editors-pick-badge =
+    .label = ç·¨é›†éƒ¨ã®ãŠã™ã™ã‚
+    .title = { -brand-product-name } ç·¨é›†éƒ¨ã®ãŠã™ã™ã‚è¨˜äº‹ã§ã™

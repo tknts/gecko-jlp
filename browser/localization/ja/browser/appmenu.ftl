@@ -62,9 +62,8 @@ appmenuitem-referrals =
     .label = { -brand-product-name } を共有
 appmenuitem-more-tools =
     .label = その他のツール
-# Menu combining the previous "Help" menu and report broken site
-appmenuitem-help-and-report =
-    .label = ヘルプとフィードバック
+appmenuitem-help =
+    .label = ヘルプ
 appmenuitem-exit2 =
     .label =
         { PLATFORM() ->
@@ -284,6 +283,10 @@ profiler-popup-presets-firefox-description = { -brand-shorter-name } のプロ�
 profiler-popup-presets-firefox-label =
   .label = { -brand-shorter-name }
 
+profiler-popup-presets-benchmark-description = Speedometer などのベンチマークにおける { -brand-shorter-name } のパフォーマンスを、低いオーバーヘッドで調査するためのプリセットです。
+profiler-popup-presets-benchmark-label =
+  .label = ベンチマーク
+
 profiler-popup-presets-graphics-description = { -brand-shorter-name } のグラフィックのバグを調査するためのプリセットです。
 profiler-popup-presets-graphics-label =
   .label = グラフィック
@@ -363,9 +366,9 @@ appmenu-search-history =
 
 ## Help panel
 
-# Menu header for combination of "Help" menu and report broken site
-appmenu-help-and-report-header =
-    .title = ヘルプとフィードバック
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = ヘルプ
 appmenu-about =
     .label = { -brand-shorter-name } について
     .accesskey = A

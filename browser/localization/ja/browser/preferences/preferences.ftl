@@ -274,6 +274,10 @@ ask-on-close-multiple-tabs =
     .label = 複数のタブを閉じるときに確認する
     .accesskey = m
 
+ask-on-close-multiple-tabs-pbmode =
+  .label = プライベートウィンドウで複数のタブを閉じる前に確認する
+  .accesskey = v
+
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -487,12 +491,6 @@ browser-language-fallback-label =
   .description = 優先言語のローカライズが不完全な場合に使用されます。
 browser-language-install-error =
   .message = { -brand-short-name } は現在言語を更新できません。インターネットに接続されているか確認してから、もう一度お試しください。
-
-fx-translate-web-pages = { -translations-brand-name }
-
-translate-exceptions =
-    .label = 例外サイト…
-    .accesskey = x
 
 settings-translations-header =
     .label = 翻訳

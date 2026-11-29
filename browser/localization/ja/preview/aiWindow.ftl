@@ -274,12 +274,21 @@ smartwindow-agent-monitor-page-not-watchable =
 # Fallback name used for $monitorName when the watched page has no title.
 smartwindow-agent-monitor-default-name = ページの監視
 
+# Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
 # the page address; keep it and the element (with its name) unchanged.
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
-#   $schedule (string) - Readable check cadence, e.g. "daily at 9:00 AM"
-smartwindow-agent-monitor-watching = { $monitorName } を { $schedule } に確認します。タスクに一致するコンテンツが見つかったら通知します。このタスクはいつでも <a data-l10n-name="tasks">about:smartwindowtasks</a> で表示または編集できます。
+#   $time (date) - The scheduled check time
+smartwindow-agent-monitor-watching-daily = 毎日 { DATETIME($time, hour: "numeric", minute: "2-digit") } に { $monitorName } をチェックします。タスクに一致するコンテンツが見つかったらお知らせします。このタスクはいつでも <a data-l10n-name="tasks">about:smartwindowtasks</a> から表示や編集ができます。
+
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-agent-monitor-watching-weekly = 毎週 { DATETIME($time, weekday: "long") } の { DATETIME($time, hour: "numeric", minute: "2-digit") } に { $monitorName } をチェックします。タスクに一致するコンテンツが見つかったらお知らせします。このタスクはいつでも <a data-l10n-name="tasks">about:smartwindowtasks</a> から表示や編集ができます。
 
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
@@ -287,16 +296,7 @@ smartwindow-agent-monitor-watching = { $monitorName } を { $schedule } に確�
 smartwindow-agent-monitor-deleted = { $monitorName } の監視を停止し、このタスクを削除しました。
 
 # Shown in place of the card when the user cancels creating a task from the chat.
-smartwindow-agent-monitor-canceled = キャンセルしました。他にお手伝いできることはありますか？
-
-# Check watch schedule, added { $schedule } in the chat message.
-# Variables:
-#   $time (date) - The scheduled check time
-smartwindow-agent-monitor-schedule-daily = 毎日の { DATETIME($time, hour: "numeric", minute: "2-digit") } に
-
-# Variables:
-#   $time (date) - The scheduled check day and time
-smartwindow-agent-monitor-schedule-weekly = 毎週 { DATETIME($time, weekday: "long") } の { DATETIME($time, hour: "numeric", minute: "2-digit") } に
+smartwindow-agent-monitor-canceled = キャンセルしました。他にお手伝いできることはありますか?
 
 # Status chip and change-history rows shown on a monitor card in chat.
 smartwindow-agent-monitor-status-watching = 監視中
@@ -432,86 +432,6 @@ smartbar-command-watch-description = ページの変更時に通知を受け取�
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = その他の種類のタスクもまもなく追加されます
-
-## Smart Form Fill
-
-ai-smart-form-fill-autocomplete-label = Smart Form Fill
-ai-smart-form-fill-autocomplete-loading = 読み込み中
-ai-smart-form-fill-autocomplete-sources-label = ソースから入力
-ai-smart-form-fill-autocomplete-choose-tabs = 自動入力の候補を取得するには、このフォームに関連するページを開くか選択してください
-ai-smart-form-fill-autocomplete-open-tabs = 自動入力の候補を取得するには、このフォームに関連するページを開いてください
-ai-smart-form-fill-close-review =
-    .label = 閉じる
-
-# Variables:
-#   $tabs (number) - The number of tabs used as a source for autofill
-ai-smart-form-fill-autocomplete-tabs-count =
-    { $tabs ->
-        [one] { $tabs } 個のタブ
-       *[other] { $tabs } 個のタブ
-    }
-
-# Sources are what tabs the Smart Form Fill should use to generate field values
-ai-smart-form-fill-edit-sources = ソースを編集
-ai-smart-form-fill-suggested-tabs = おすすめのタブ
-ai-smart-form-fill-other-tabs = その他のタブ
-
-# Variables:
-#   $tabTitle (string) - Title of the tab controlled by the toggle
-ai-smart-form-fill-tab-select-toggle =
-    .aria-label = “{ $tabTitle }” のタブ選択を切り替え
-
-ai-smart-form-fill-cancel-tab-select =
-    .label = キャンセル
-
-ai-smart-form-fill-accept-tab-select =
-    .label = 完了
-
-ai-smart-form-fill-fill-form =
-    .label = フォームに入力
-
-ai-smart-form-fill-review-heading = サジェストを確認
-
-# Variables:
-#   $count (number) - The number of generated form field suggestions
-ai-smart-form-fill-review-description =
-    { $count ->
-        [one] { $count } 個のフィールドの候補が見つかりました。正しくない項目は編集または削除してください。
-       *[other] { $count } 個のフィールドの候補が見つかりました。正しくない項目は編集または削除してください。
-    }
-
-ai-smart-form-fill-field =
-    .label = フィールド
-
-ai-smart-form-fill-jump-to-bottom =
-    .tooltiptext = 最下部に移動
-    .aria-label = 候補の最下部に移動
-
-ai-smart-form-fill-cancel-review =
-    .label = キャンセル
-
-ai-smart-form-fill-finding-suggestions = 候補を検索中
-
-ai-smart-form-fill-stop-finding-suggestions =
-    .aria-label = 候補の検索を停止
-
-ai-smart-form-fill-success-heading = 候補をフォームに追加しました
-ai-smart-form-fill-success-description = フォームを確認し、送信前に残りのフィールドを入力してください。
-
-ai-smart-form-fill-no-changes-heading = 変更は適用されませんでした
-ai-smart-form-fill-no-changes-description = Smart Form Fill はどのフィールドも入力しませんでした。フォームを確認してもう一度お試しください。
-
-ai-smart-form-fill-no-suggestions-heading = 候補が見つかりませんでした
-ai-smart-form-fill-no-suggestions-description = Smart Form Fill はこのフォームの候補を生成できませんでした。
-
-ai-smart-form-fill-error-try-again-heading = 候補をフォームに追加できませんでした
-ai-smart-form-fill-error-try-again-description = 問題が発生しました。もう一度候補の追加をお試しください。
-
-ai-smart-form-fill-error-heading = 候補を追加できませんでした
-ai-smart-form-fill-error-description = 問題が発生しました。もう一度試すには、フォームのフィールドを選択して [ソースから入力] を選択してください。
-
-ai-smart-form-fill-try-again =
-    .label = もう一度試す
 
 ## Smart Page generated pages
 
@@ -650,3 +570,102 @@ ai-clarifying-question-close =
 smart-actions-toolbar =
     .aria-label = スマートアクション
 smart-actions-loading = このページを確認しています…
+
+## Smart Window digest starter dismiss button
+## Shown on hover over a digest starter pill. Turns off the digest and
+## removes its pill from the starter row.
+## Variables:
+##   $text (String) - The label of the pill, which is the digest's title, for example "Morning News"
+
+aiwindow-starter-digest-dismiss =
+    .aria-label = { $text } を非表示
+
+## Smart Window digest modal
+## The dialog that holds the digest form.
+
+smartwindow-digest-modal-create =
+    .aria-label = ダイジェストを作成
+smartwindow-digest-modal-edit =
+    .aria-label = ダイジェストを編集
+smartwindow-digest-modal-close =
+    .aria-label = 閉じる
+
+## Smart Window digest toast
+## Shown after the user creates a digest. Variables:
+##   $title (String) - The digest's topic, for example "Nutrition research".
+
+smartwindow-digest-toast-created-daily =
+    .heading = “{ $title }” のデイリーダイジェストを作成しました
+    .message = 新しいタブで確認できます。
+smartwindow-digest-toast-created-weekly =
+    .heading = “{ $title }” のウィークリーダイジェストを作成しました
+    .message = 新しいタブで確認できます。
+smartwindow-digest-toast-created =
+    .heading = “{ $title }” のダイジェストを作成しました
+    .message = 新しいタブで確認できます。
+smartwindow-digest-toast-view =
+    .label = ダイジェストを表示
+
+## Shown when creating or editing a digest fails.
+
+smartwindow-digest-toast-error-create =
+    .heading = ダイジェストを作成できませんでした
+    .message = 問題が発生しました。もう一度やり直してください。
+smartwindow-digest-toast-error-edit =
+    .heading = 変更を保存できませんでした
+    .message = 問題が発生しました。もう一度やり直してください。
+
+## Smart Window digest form
+## Used to create a digest, or edit an existing one. A digest is a summary
+## about a topic that is refreshed on a schedule the user sets.
+
+smartwindow-digest-form-create-heading = ダイジェストを作成
+smartwindow-digest-form-edit-heading = ダイジェストを編集
+smartwindow-digest-form-create-subheading = 設定したスケジュールに合わせて、このトピックのまとめを受け取ることができます。
+smartwindow-digest-form-edit-subheading = ダイジェストの設定を変更します。
+# Label above the digest's topic, which is generated and can't be edited
+smartwindow-digest-form-topic-label = トピック
+smartwindow-digest-form-description =
+    .label = カバーする内容
+    .placeholder = フォローしたい内容や、関心のある最新情報について記述してください。
+# Info button beside the digest's topic. Opens a popup explaining where the
+# digest's topic came from.
+smartwindow-digest-form-memory-tooltip-trigger =
+    .aria-label = このトピックの由来
+# Shown in the popup opened by the info button beside the digest's topic. The
+# link opens Smart Window's memory settings.
+smartwindow-digest-form-memory-tooltip = このトピックは <a data-l10n-name="memories-link">あなたのメモリ</a> に基づいています
+smartwindow-digest-form-sources =
+    .label = 優先するソース
+    .placeholder = ウェブサイトを追加
+smartwindow-digest-form-frequency =
+    .label = 更新頻度
+smartwindow-digest-form-frequency-daily =
+    .label = 毎日
+smartwindow-digest-form-frequency-weekly =
+    .label = 毎週
+# The digest only updates when the user asks for it
+smartwindow-digest-form-frequency-on-demand =
+    .label = オンデマンド
+# Shown beside the frequency dropdown when Weekly is selected
+smartwindow-digest-form-day =
+    .label = 曜日
+smartwindow-digest-form-time =
+    .label = 時間
+smartwindow-digest-form-length =
+    .label = ダイジェストの長さ
+smartwindow-digest-form-length-standard =
+    .label = 標準
+smartwindow-digest-form-length-short =
+    .label = 短め
+smartwindow-digest-form-required-note = * 必須
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-digest-form-cancel =
+    .label = キャンセル
+smartwindow-digest-form-create =
+    .label = 作成
+smartwindow-digest-form-save =
+    .label = 変更を保存
+smartwindow-digest-form-error-description = ダイジェストでカバーする内容を入力してください。
+smartwindow-digest-form-error-url = 有効なウェブサイトのアドレスを入力してください。

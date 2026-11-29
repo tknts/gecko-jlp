@@ -68,3 +68,13 @@ appmenu-tab-hide-controlled =
     .buttonaccesskey = K
     .secondarybuttonlabel =拡張機能を無効化
     .secondarybuttonaccesskey = D
+
+## Descriptions of the doorhangers shown when an extension changes a setting.
+## The <img data-l10n-name="addon-icon"/> element is the icon of the extension.
+## Variables:
+##   $addonName (String): name of the extension.
+
+appmenu-new-tab-controlled-message = 拡張機能の <img data-l10n-name="addon-icon"/> { $addonName } が、新しいタブを開いたときに表示されるページを変更しました。
+appmenu-homepage-controlled-message = 拡張機能の <img data-l10n-name="addon-icon"/> { $addonName } が、ホームページや新しいウィンドウを開いたときの表示を変更しました。
+# The <img data-l10n-name="all-tabs-icon"/> element is the icon of the all tabs button.
+appmenu-tab-hide-controlled-message = 拡張機能の <img data-l10n-name="addon-icon"/> { $addonName } が、一部のタブを非表示にしています。すべてのタブには <img data-l10n-name="all-tabs-icon"/> からいつでもアクセスできます。

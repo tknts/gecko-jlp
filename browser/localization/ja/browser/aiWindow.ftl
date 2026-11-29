@@ -4,8 +4,8 @@
 
 ## Chrome
 
-main-context-menu-open-link-new-smart-window =
-    .label = リンクを新しい { -smart-window-brand-name } で開く
+main-context-menu-open-link-new-smart-window-2 =
+    .label = 新しい { -smart-window-brand-name } で開く
     .accesskey = S
 
 appmenuitem-new-ai-window =
@@ -406,15 +406,6 @@ aiwindow-starter-browsing-history = 履歴からタブを探して
 aiwindow-starter-browsing-summarize = タブを要約して
 aiwindow-starter-browsing-compare = タブを比較して
 
-## Smart Window digest starter dismiss button
-## Shown on hover over a digest starter pill. Turns off the digest and
-## removes its pill from the starter row.
-## Variables:
-##   $text (String) - The label of the pill, which is the digest's title, for example "Morning News"
-
-aiwindow-starter-digest-dismiss =
-    .aria-label = { $text } を閉じる
-
 ## Conversation Starter Scroll Buttons
 ## Scrolls the conversation-starter pill row toward its start/end.
 
@@ -463,3 +454,93 @@ smartwindow-onboarding-default-window =
     .description = { -brand-short-name } の起動時、再起動時、または他のアプリからリンクを開いたときに使用します。
 smartwindow-onboarding-save =
     .label = 保存して次へ進む
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = ソースから入力
+ai-smart-form-fill-autocomplete-loading = 読み込み中
+ai-smart-form-fill-autocomplete-sources-label = ソースから入力
+ai-smart-form-fill-autocomplete-choose-tabs = このフォームに関連するページを開くか選択して、自動入力の提案を取得します
+ai-smart-form-fill-autocomplete-open-tabs = このフォームに関連するページを開いて、自動入力の提案を取得します
+ai-smart-form-fill-close-review-button =
+    .label = 閉じる
+
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } 個のタブ
+       *[other] { $tabs } 個のタブ
+    }
+
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = ソースを編集
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = ソースを編集
+ai-smart-form-fill-suggested-tabs-heading = おすすめのタブ
+ai-smart-form-fill-other-tabs-heading = その他のタブ
+
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = “{ $tabTitle }” のタブ選択を切り替える
+
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = キャンセル
+
+ai-smart-form-fill-accept-tab-select-button =
+    .label = 完了
+
+ai-smart-form-fill-fill-form-button =
+    .label = フォームに入力
+
+ai-smart-form-fill-review-heading = 提案を確認
+
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] { $count } 個のフィールドの提案が見つかりました。正しくない項目は編集または削除してください。
+       *[other] { $count } 個のフィールドの提案が見つかりました。正しくない項目は編集または削除してください。
+    }
+
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = フィールド
+
+ai-smart-form-fill-jump-to-bottom =
+    .tooltiptext = 最下部に移動
+    .aria-label = 提案の最下部に移動
+
+ai-smart-form-fill-cancel-review-button =
+    .label = キャンセル
+
+ai-smart-form-fill-finding-suggestions = 提案を検索中
+
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = 提案の検索を停止
+
+ai-smart-form-fill-success-heading = 提案をフォームに追加しました
+ai-smart-form-fill-success-description = 送信前にフォームを確認し、残りのフィールドを入力してください。
+
+ai-smart-form-fill-no-changes-heading = フォームに追加されませんでした
+ai-smart-form-fill-no-changes-description = 一部のフィールドが変更されたか、すでに値が入力されています。もう一度試すには、フィールドをクリアして選択し、[ソースから入力] を選択してください。
+
+ai-smart-form-fill-no-suggestions-heading = 提案が見つかりませんでした
+ai-smart-form-fill-no-suggestions-description = このフォームを読み込めなかったか、ソースに一致する適切な情報が見つかりませんでした。別のソースを使用すると解決する場合があります。
+
+ai-smart-form-fill-error-try-again-heading = 提案をフォームに追加できませんでした
+ai-smart-form-fill-error-try-again-description = 問題が発生しました。もう一度提案の追加を試してください。
+
+ai-smart-form-fill-error-heading = 提案を追加できませんでした
+ai-smart-form-fill-error-description = 問題が発生しました。もう一度試すには、フォームフィールドを選択して [ソースから入力] を選択してください。
+
+ai-smart-form-fill-try-again-button =
+    .label = もう一度試す
