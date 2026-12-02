@@ -46,10 +46,6 @@ search-input-box2 =
     .style = width: 15.4em
     .placeholder = 設定を検索
 
-managed-notice = お使いのブラウザーはあなたの所属する組織によって管理されています。
-managed-notice-info-icon =
-    .alt = 情報
-
 managed-notice-nav =
     .label = お使いのブラウザーはあなたの所属する組織によって管理されています。
 
@@ -166,9 +162,34 @@ extension-controlling-proxy-config = <img data-l10n-name ="icon"/> <strong>{ $na
 extension-controlled-enable = 拡張機能を有効にするには、<img data-l10n-name="menu-icon"/> メニューの <img data-l10n-name="addons-icon"/> [拡張機能] に移動してください。
 
 extension-controlled-enable-2 = この拡張機能を再度有効にするには、<a data-l10n-name="addons-link">[拡張機能とテーマ]</a> にアクセスしてください。
-# This string is shown to notify the user that their home page or new tab preferences
+
+# Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> がこの設定を管理しています。
+
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> にはコンテナータブが必要です。
+
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> がこの設定を管理しています。
+
+# This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
-extension-controlling-homepage = { $name } がホームページ設定の一部を制御しています。
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方法を管理しています。
+
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> が DNS over HTTPS の設定を管理しています。
 
 ## Preferences UI Search Results
 
@@ -275,8 +296,8 @@ ask-on-close-multiple-tabs =
     .accesskey = m
 
 ask-on-close-multiple-tabs-pbmode =
-  .label = プライベートウィンドウで複数のタブを閉じる前に確認する
-  .accesskey = v
+    .label = プライベートウィンドウで複数のタブを閉じる前に確認する
+    .accesskey = v
 
 # This string is used for the confirm before quitting preference.
 # Variables:
@@ -303,8 +324,6 @@ browser-containers-enabled-2 =
     .label = コンテナ タブを使用する
     .accesskey = n
 
-browser-containers-learn-more = さらに詳しく
-
 browser-containers-settings-2 =
     .label = 設定を管理
     .accesskey = i
@@ -330,18 +349,35 @@ containers-disable-alert-ok-button =
 
 containers-disable-alert-cancel-button = 有効のままにする
 
-containers-remove-alert-title = このコンテナを削除しますか?
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = { $name } コンテナの削除?
 
 # Variables:
-#   $count (number) - Number of tabs that will be closed.
-containers-remove-alert-msg =
-    { $count ->
-        [one] 今すぐこのコンテナを削除すると、{ $count } 個のコンテナ タブが閉じられます。本当にこのコンテナを削除しますか？
-       *[other] 今すぐこのコンテナを削除すると、{ $count } 個のコンテナタブが閉じられます。本当にこのコンテナを削除しますか?
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } はこのコンテナで開いているタブを閉じ、Cookie とサイトデータを消去します。利用していたサイトからはログアウトされます。
+       *[other] { -brand-short-name } はこのコンテナで開いている { $tabCount } 個のタブを閉じ、Cookie とサイトデータを消去します。利用していたサイトからはログアウトされます。
     }
+containers-delete-alert-msg = { -brand-short-name } はこのコンテナの Cookie とサイトデータを消去します。利用していたサイトからはログアウトされます。
 
-containers-remove-ok-button = このコンテナを削除
-containers-remove-cancel-button = このコンテナを残す
+containers-delete-alert-ok-button = 削除
+
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = このコンテナの閲覧履歴は、削除を選択しない限り、コンテナ外に保持されます。
+
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] このコンテナの閲覧履歴も削除する ({ $pageCount } ページ)
+       *[other] このコンテナの閲覧履歴も削除する ({ $pageCount } ページ)
+    }
 
 settings-tabs-show-image-in-preview =
     .label = タブにカーソルを合わせたときに画像プレビューを表示する
@@ -384,16 +420,10 @@ preferences-web-appearance-choice-dark2 =
   .label = ダーク
   .title = ウェブサイトの背景とコンテンツに暗い外観を使用します。
 
-web-appearance-group =
-  .aria-label = ウェブサイトの外観
-
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning3 =
     .message = コントラストの設定がウェブサイトの外観よりも優先されています。
-
-preferences-web-appearance-link =
-    .label = [拡張機能とテーマ] で { -brand-short-name } のテーマを管理
 
 preferences-contrast-control-group =
     .label = ウェブサイトのコントラスト
@@ -691,8 +721,6 @@ play-drm-content =
     .label = DRM 制御のコンテンツを再生する
     .accesskey = P
 
-play-drm-content-learn-more = さらに詳しく
-
 ## About Firefox
 
 about-firefox-header =
@@ -794,22 +822,9 @@ performance-use-recommended-settings-checkbox-2 =
     .description = これらの設定はお使いのハードウェアとオペレーティングシステムに合わせて調整されます。
     .accesskey = U
 
-performance-settings-learn-more = さらに詳しく
-
 performance-allow-hw-accel =
     .label = ハードウェアアクセラレーションを使用する (可能な場合)
     .accesskey = r
-
-performance-limit-content-process-option = コンテンツプロセスの制限
-    .accesskey = l
-
-performance-limit-content-process-enabled-desc = 複数のタブを使用する場合、コンテンツプロセスを追加するとパフォーマンスが向上しますが、メモリ消費量も増加します。
-performance-limit-content-process-blocked-desc = コンテンツプロセス数の変更は、マルチプロセス対応の { -brand-short-name } でのみ可能です。<a data-l10n-name="learn-more">マルチプロセスが有効になっているか確認する方法</a>
-
-# Variables:
-#   $num (number) - Default value of the `dom.ipc.processCount` pref.
-performance-default-content-process-count =
-    .label = { $num } (初期設定)
 
 ## General Section - Browsing
 
@@ -1066,9 +1081,6 @@ addressbar-locbar-openpage-option =
 addressbar-locbar-shortcuts-option =
     .label = ショートカット
     .accesskey = S
-addressbar-locbar-topsites-option =
-    .label = トップサイト
-    .accesskey = T
 addressbar-locbar-showrecentsearches-option-2 =
     .label = 最近の検索ワード
     .accesskey = r
@@ -1261,8 +1273,6 @@ sync-sign-in =
 sync-cwts-migration-notification =
     .message = 同期するデータの選択は、このデバイスのみに適用されるようになりました。
 
-prefs-syncing-on = 同期: オン
-
 prefs-syncing-on-2 =
     .label = 同期がオンです
 
@@ -1400,10 +1410,6 @@ sync-device-name-save =
 sync-connect-another-device-2 =
     .label = 別のデバイスを接続
 
-## Privacy Section
-
-privacy-header = ブラウザーのプライバシー
-
 ## Privacy Section - Passwords
 
 forms-passwords-header =
@@ -1435,16 +1441,9 @@ privacy-panel-breach-alerts =
     .label = データ流出に関する通知を表示する
     .accesskey = s
 
-# Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
-forms-fill-usernames-and-passwords =
-    .label = ユーザー名とパスワードを自動的に入力します
-    .accesskey = F
 forms-fill-usernames-and-passwords-2 =
     .label = 保存されているユーザー名とパスワードを自動的に入力します
     .accesskey = f
-forms-saved-passwords =
-    .label = 保存されたパスワード
-    .accesskey = d
 forms-saved-passwords-2 =
     .label = 保存されているパスワードを管理
     .accesskey = d
@@ -1453,9 +1452,6 @@ forms-saved-passwords-searchkeywords = Logins for the following sites are stored
 # Header for additional protections when managing password settings.
 forms-additional-protections-header =
     .label = 追加の保護
-forms-primary-pw-use =
-    .label = プライマリーパスワードを使用する
-    .accesskey = U
 forms-primary-pw-use-2 =
     .label = プライマリーパスワードを使用する
     .description = 保存されたパスワードを保護するために、セキュリティレイヤーを追加します。
@@ -1468,15 +1464,8 @@ forms-primary-pw-change-2 =
 # Label for button to disable primary password.
 forms-primary-pw-turn-off =
     .label = オフにする
-# This operation requires the user to authenticate with the operating system (device sign-in)
-forms-os-reauth =
-    .label = パスワードの自動入力と管理にデバイスのサインインを要求する
 forms-os-reauth-2 =
     .label = パスワードの管理にデバイスへのサインインを必要とする
-forms-primary-pw-change =
-    .label = プライマリーパスワードを変更する…
-    .accesskey = P
-
 forms-primary-pw-fips-title = 現在 FIPS モードになっています。FIPS には空でないプライマリパスワードが必要です。
 forms-master-pw-fips-desc = パスワードの変更に失敗しました
 forms-windows-sso =
@@ -1506,8 +1495,6 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 payments-group =
     .label = 支払い方法
 
-autofill-payment-methods-header =
-    .aria-label = 支払い方法
 autofill-payment-methods-checkbox-message-2 =
     .label = 支払い情報を保存して自動入力する
     .accesskey = p
@@ -1734,9 +1721,6 @@ sitedata-cookies-exceptions3 =
 
 content-blocking-learn-more = さらに詳しく
 
-content-blocking-cryptominers = クリプトマイナー (暗号通貨採掘)
-content-blocking-fingerprinters = フィンガープリント (デジタル指紋)
-
 content-blocking-baseline-exceptions-3 =
     .label = サイトの主要な問題を修正する (推奨)
     .description = トラッカーを含む可能性のある必須要素のみをブロック解除することで、サイトと機能の読み込みを助けます。ほとんどの一般的な問題に対応します。
@@ -1750,8 +1734,6 @@ content-blocking-baseline-uncheck-warning-dialog-title = 修正をオフにし�
 content-blocking-baseline-uncheck-warning-dialog-body = この設定は、最も一般的なサイトの問題を修正するのに役立ちます。これをオフにすると、一部のサイトが機能しない可能性があり、{ -brand-short-name } はそれらの問題のトラブルシューティングを支援できません。
 content-blocking-baseline-uncheck-warning-dialog-ok-button = 修正をオフにする
 content-blocking-baseline-uncheck-warning-dialog-cancel-button = 修正をオンのままにする
-
-content-blocking-reload-description = これらの変更を適用するには、タブの再読み込みが必要です。
 
 content-blocking-tracking-protection-option-all-windows =
   .label = すべてのウィンドウ
@@ -1946,15 +1928,6 @@ addon-recommendations3 =
     .label = パーソナライズされた拡張機能のおすすめを許可する
     .description = ブラウジング体験を向上させるための拡張機能のおすすめを表示します。
 
-# This message is displayed above disabled data sharing options in developer builds
-# or builds with no Telemetry support available.
-collection-health-report-disabled2 = このビルド構成では、データの報告は無効化されています。
-
-collection-backlogged-crash-reports2 =
-    .label = クラッシュレポートを自動的に送信する
-    .accesskey = c
-collection-backlogged-crash-reports-description = これは { -vendor-short-name } がブラウザーの問題を診断し、修正するために役立ちます。レポートには個人情報や機密データが含まれる場合があります。
-
 ## Privacy Section - Security
 ##
 ## It is important that wording follows the guidelines outlined on this page:
@@ -1967,8 +1940,6 @@ browsing-protection-group2 =
 security-enable-safe-browsing =
     .label = 危険で詐欺的なコンテンツをブロックする
     .accesskey = B
-security-enable-safe-browsing-link = さらに詳しく
-
 security-safe-browsing-warning =
     .message = この設定をオフにすると、詐欺、悪意のあるサイト、および危険なダウンロードに対する保護が低下します。
 
@@ -2017,8 +1988,6 @@ httpsonly-group =
 httpsonly-label2 =
     .aria-label = { httpsonly-group.label }
 
-httpsonly-learn-more2 = HTTPS-Only の仕組み
-
 httpsonly-radio-enabled =
     .label = すべてのウィンドウで HTTPS-Only モードを有効にする
 
@@ -2037,14 +2006,8 @@ dns-over-https-group2 =
 
 preferences-doh-description2 = Domain Name System (DNS) over HTTPS は、暗号化された接続を介してドメイン名のリクエストを送信することで、安全な DNS を提供し、他の人がアクセスしようとしているウェブサイトを見ることを困難にします。
 
-# Variables:
-#   $status (string) - The status of the DoH connection
-preferences-doh-status = 状態: { $status }
-
 preferences-doh-radio-group =
     .aria-label = 次の方法を使用して DNS over HTTPS を有効にする:
-
-preferences-doh-select-resolver = プロパイダーの選択:
 
 preferences-doh-overview-default =
     .label = デフォルトの保護

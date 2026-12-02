@@ -30,12 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
         }
     .accesskey = o
 
-toolbar-context-turn-on-vertical-tabs =
+toolbar-context-turn-on-vertical-tabs2 =
     .label = タブの垂直表示をオン
-toolbar-context-turn-off-vertical-tabs =
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
     .label = タブの垂直表示をオフ
-toolbar-context-customize-sidebar =
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
     .label = サイドバーのカスタマイズ
+    .accesskey = d
 
 toolbar-context-menu-manage-extension =
     .label = 拡張機能を管理

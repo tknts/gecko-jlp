@@ -662,6 +662,11 @@ onboarding-refresh-ai-killswitch-block-notice-link = 詳細を確認する
 
 onboarding-refresh-primary-button-save-start = 保存してブラウジングを開始する
 
+## Model choice screen
+
+onboarding-refresh-model-choice-title = サイドバーの AI で使用するモデルを選ぶ
+onboarding-refresh-dont-use-model-choice = { -brand-short-name } のサイドバーで AI を使用しない
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = スマート ウィンドウとクラシック ウィンドウはいつでも切り替えられます。

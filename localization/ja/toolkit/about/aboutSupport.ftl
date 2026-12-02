@@ -286,9 +286,6 @@ pending-reports =
        *[other] すべてのクラッシュレポート ({ $reports } 件の未送信のクラッシュを含む)
     }
 
-raw-data-copied = 生データをクリップボードにコピーしました
-text-copied = テキストをクリップボードにコピーしました
-
 ## The verb "blocked" here refers to a graphics feature such as "Direct2D" or "OpenGL layers".
 
 blocked-driver = グラフィックドライバーのバージョンが対応していないためブロックされています。
@@ -310,7 +307,6 @@ main-thread-no-omtc = メインスレッド、OMTC なし
 yes = はい
 no = いいえ
 unknown = 不明
-virtual-monitor-disp = 仮想デスクトップ
 
 ## The following strings indicate if an API key has been found.
 ## In some development versions, it's expected for some API keys that they are
@@ -360,10 +356,6 @@ reset-on-next-restart = 次回再起動時にリセット
 gpu-process-kill-button = GPU プロセスを強制終了
 gpu-device-reset = デバイス リセット
 gpu-device-reset-button = デバイス リセットをトリガー
-uses-tiling = タイリングを使用
-content-uses-tiling = タイリングを使用 (コンテンツ)
-off-main-thread-paint-enabled = メイン スレッド外描画を有効化
-off-main-thread-paint-worker-count = メイン スレッド外描画ワーカー数
 target-frame-rate = 目標フレームレート
 
 min-lib-versions = 想定される最低バージョン
@@ -424,12 +416,6 @@ drag-enabled = スクロールバーのドラッグ有効
 keyboard-enabled = キーボード有効
 autoscroll-enabled = 自動スクロール有効
 zooming-enabled = スムースピンチズーム有効
-
-## Variables
-## $preferenceKey (string) - String ID of preference
-
-wheel-warning = 非同期ホイール入力は未サポートの設定により無効化されます: { $preferenceKey }
-touch-warning = 非同期タッチ入力は未サポートの設定により無効化されます: { $preferenceKey }
 
 ## Strings representing the status of the Enterprise Policies engine.
 

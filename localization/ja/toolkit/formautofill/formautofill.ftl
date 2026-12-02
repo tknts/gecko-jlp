@@ -45,9 +45,6 @@ credit-card-save-payment-method-doorhanger-header = この支払い方法を保�
 # changed security code.
 # “Checkout” refers to the payment stage on websites.
 credit-card-save-payment-method-doorhanger-description = { -brand-short-name } が支払い情報を暗号化して保存するため、次からスムーズに買い物をすることができます。
-credit-card-capture-dismiss-button =
-    .label = 閉じる
-    .accessKey = D
 
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
@@ -148,13 +145,6 @@ autofill-card-network-mastercard = MasterCard
 autofill-card-network-mir = MIR
 autofill-card-network-unionpay = Union Pay
 autofill-card-network-visa = Visa
-
-# Used in autofill drop down suggestion to indicate what other categories Form Autofill will attempt to fill.
-autofill-category-address = 住所
-autofill-category-name = 名前
-autofill-category-organization = 所属組織
-autofill-category-tel = 電話番号
-autofill-category-email = メールアドレス
 
 # This string is used in drop down suggestion when users try to autofill credit
 # card on an insecure website (without https).

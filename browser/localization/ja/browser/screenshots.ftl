@@ -8,6 +8,12 @@ screenshot-toolbar-button =
   .label = スクリーンショット
   .tooltiptext = スクリーンショットを撮影します
 
+# Used instead of screenshot-toolbar-button while taking a screenshot has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+screenshot-toolbar-button-without-shortcut =
+  .label = スクリーンショット
+  .tooltiptext = スクリーンショットを撮影します
+
 screenshot-shortcut =
   .key = S
 

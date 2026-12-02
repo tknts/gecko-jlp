@@ -29,7 +29,6 @@ about-reader-font-type-monospace = Monospace
 about-reader-toolbar-close = リーダービューを閉じる
 about-reader-toolbar-text-layout-controls = 文字とレイアウト
 about-reader-toolbar-theme-controls = テーマ
-about-reader-toolbar-savetopocket = { -pocket-brand-name } に保存
 
 ## Reader View colors menu
 

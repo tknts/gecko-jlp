@@ -23,16 +23,10 @@ videocontrols-enterfullscreen-button =
     .aria-label = 全画面
 videocontrols-exitfullscreen-button =
     .aria-label = 全画面表示を終了
-videocontrols-casting-button-label =
-    .aria-label = テレビで再生
 # .offlabel is processed by the video control custom element to be used
 # as a text-track label
 videocontrols-closed-caption-off =
     .offlabel = オフ
-
-# This string is used as part of the Picture-in-Picture video toggle button when
-# the mouse is hovering it.
-videocontrols-picture-in-picture-label = ピクチャー・イン・ピクチャー
 
 # This string is used as the label for a variation of the Picture-in-Picture video
 # toggle button when the mouse is hovering over the video.

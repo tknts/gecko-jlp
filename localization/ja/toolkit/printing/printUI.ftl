@@ -11,7 +11,7 @@ printui-save-to-pdf-title = 名前を付けて保存
 printui-sheets-count =
     { $sheetCount ->
         [one] { $sheetCount } 枚の用紙
-        *[other] { $sheetCount } 枚の用紙
+       *[other] { $sheetCount } 枚の用紙
     }
 
 printui-page-range-all = すべて
@@ -21,10 +21,10 @@ printui-page-range-even = 偶数ページ
 printui-page-range-custom = カスタム
 printui-page-range-label = ページ
 printui-page-range-picker =
-    .aria-label = ページ範囲の選択
+  .aria-label = ページ範囲の選択
 printui-page-custom-range-input =
-    .aria-label = カスタムページ範囲の入力
-    .placeholder = 例: 2-6, 9, 12-16
+  .aria-label = カスタムページ範囲の入力
+  .placeholder = 例: 2-6, 9, 12-16
 
 # Section title for the number of copies to print
 printui-copies-label = 部数
@@ -131,9 +131,6 @@ printui-print-progress-indicator-saving = 保存中…
 printui-paper-a5 = A5
 printui-paper-a4 = A4
 printui-paper-a3 = A3
-printui-paper-a2 = A2
-printui-paper-a1 = A1
-printui-paper-a0 = A0
 printui-paper-b5 = B5
 printui-paper-b4 = B4
 printui-paper-jis-b5 = JIS-B5

@@ -38,9 +38,6 @@ autocomplete-more-options-for-entry = { $entry } のその他のオプション
 autocomplete-edit-password = このパスワードを編集
 autocomplete-delete-password = このパスワードを削除
 
-autocomplete-edit-address = この住所を編集
-autocomplete-edit-payment-method = この支払い方法を編集
-
 # Tooltip for the trash button on an address row.
 autocomplete-delete-address = この住所を削除
 # Accessible name for the button. Names the address so screen reader

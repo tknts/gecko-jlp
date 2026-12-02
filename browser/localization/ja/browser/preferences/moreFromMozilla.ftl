@@ -14,18 +14,6 @@ more-from-moz-firefox-mobile =
 
 more-from-moz-learn-more-link = さらに詳しく
 
-## These strings are for the Thunderbird card in about:preferences moreFromMozilla page
-
-more-from-moz-thunderbird-title = { -thunderbird-brand-name }
-more-from-moz-thunderbird-description = あなた好みに整理できる、無料のメール、カレンダー、連絡先。
-more-from-moz-thunderbird-button = { -thunderbird-brand-short-name } を入手
-
-## These strings are for the Mozilla New Products card in about:preferences moreFromMozilla page
-
-more-from-moz-new-products-title = { -vendor-short-name } の新製品
-more-from-moz-new-products-description = { -vendor-short-name } の最新製品をチェックしましょう。
-more-from-moz-new-products-button = 新製品を見る
-
 ## These strings are for the config-based (SRD) moreFromMozilla page using
 ## moz-promo, moz-fieldset (.label/.description), and moz-box-link (.label).
 

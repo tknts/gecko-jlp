@@ -13,6 +13,7 @@ neterror-dns-not-found-title = サーバーが見つかりません
 neterror-malformed-uri-page-title = 無効な URL
 general-body-title = ご注意ください。何かおかしい点が見つかりました。
 problem-with-this-site-title = このサイトに問題があるようです
+neterror-http-auth-scheme-disabled-title = このサイトのサインイン方法は無効になっています
 
 ## Error page actions
 
@@ -88,8 +89,6 @@ neterror-sslkeylogging-warning =
     .message = アプリまたはサービスがこのサイトとの暗号化されたトラフィックを閲覧できる可能性があります。
 
 ## Specific error messages
-
-neterror-generic-error = 何らかの理由により、{ -brand-short-name } はこのファイルを読み込めませんでした。
 
 neterror-load-error-try-again = サイトが一時的に利用できないか、混雑しています。しばらく待ってからもう一度お試しください。
 neterror-load-error-connection = どのページも読み込めない場合は、コンピューターのネットワーク接続を確認してください。
@@ -183,6 +182,8 @@ neterror-unsafe-content-type = ウェブサイトの所有者に連絡して、�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = 接続が安全ではないため、{ -brand-short-name } は { $hostname } を信頼していません。URL を HTTPS に変更してみてください。
+
+neterror-http-auth-scheme-disabled = このサイトにログインする必要がある場合は、システム管理者に連絡してください。
 
 neterror-nss-failure-not-verified = 受信したデータの真正性を検証できなかったため、表示しようとしているページを表示できません。
 neterror-nss-failure-contact-website = ウェブサイトの所有者に連絡して、この問題を報告してください。
@@ -286,6 +287,9 @@ fp-neterror-coop-coep-intro = セキュリティ設定が前のページと一�
 fp-neterror-blocked-by-policy-intro = 組織のポリシーにより、このページまたはウェブサイトへのアクセスがブロックされました。
 fp-neterror-http-auth-disabled-intro = サイトになりすました第三者が、ユーザー名やパスワード、メールアドレスなどを盗み取ろうとする可能性があります。
 fp-neterror-http-auth-disabled-secure-connection = このサイトは安全な接続を必要としており、アクセスするための例外を追加することはできません。
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> が、接続設定で無効になっている認証方式を使用してサインインするよう求めています。
 
 fp-neterror-why-did-this-happen = なぜこの問題が発生したのですか?
 

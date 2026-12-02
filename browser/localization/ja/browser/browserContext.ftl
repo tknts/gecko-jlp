@@ -29,6 +29,17 @@ navbar-tooltip-back-3 =
 toolbar-button-back-3 =
     .label = 戻る
 
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = 前のページへ戻ります
+    .aria-label = 戻る
+
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = 前のページへ戻ります
+
 ## Forward
 
 # Variables
@@ -49,6 +60,17 @@ navbar-tooltip-forward-3 =
 
 toolbar-button-forward-3 =
     .label = 進む
+
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = 次のページへ進みます
+    .aria-label = 進む
+
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = 次のページへ進みます
 
 ## Reload
 
@@ -79,7 +101,7 @@ toolbar-button-stop-2 =
 ## Stop-Reload Button
 
 toolbar-button-stop-reload-2 =
-    .label = 再読み込み
+    .title = 再読み込み
 
 ## Account toolbar Button
 
@@ -178,6 +200,13 @@ main-context-menu-copy-link-simple =
     .accesskey = L
 
 ##
+
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = 選択部分をコピー
+    .accesskey = C
 
 main-context-menu-copy-phone =
     .label = 電話番号をコピー
@@ -394,11 +423,11 @@ main-context-menu-add-engine =
 
 # Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
 main-context-menu-turn-on-actions-menu =
-    .label = アクション メニューを有効にする
+    .label = アクション メニューを有効化
     .accesskey = A
 
-main-context-menu-link-send-to-device =
-    .label = リンクをデバイスへ送信
+main-context-menu-link-send-to-your-devices =
+    .label = デバイスへ送信
     .accesskey = n
 
 main-context-menu-frame =

@@ -2,24 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-clear-site-data-window2 =
-    .title = データの消去
-    .style = min-width: 35em
-
-clear-site-data-description = { -brand-short-name } が保存しているすべての Cookie とサイトデータを消去すると、ウェブサイトからログアウトされ、オフラインで利用可能なウェブ コンテンツも削除される可能性があります。キャッシュデータを消去しても、ログイン情報には影響しません。
-
-clear-site-data-close-key =
-    .key = w
-
-# The parameters in parentheses in this string describe disk usage
-# in the format ($amount $unit), e.g. "Cookies and Site Data (24 KB)"
-# Variables:
-#   $amount (Number) - Amount of site data currently stored on disk
-#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
-clear-site-data-cookies-with-data =
-    .label = Cookie とサイトのデータ ({ $amount } { $unit })
-    .accesskey = S
-
 # This string is a placeholder for while the data used to fill
 # clear-site-data-cookies-with-data is loading. This placeholder is usually
 # only shown for a very short time (< 1s), so it should be very similar
@@ -29,17 +11,6 @@ clear-site-data-cookies-empty =
     .label = Cookie とサイトのデータ
     .accesskey = S
 
-clear-site-data-cookies-info = 消去するとウェブサイトからサインアウトされる可能性があります
-
-# The parameters in parentheses in this string describe disk usage
-# in the format ($amount $unit), e.g. "Cached Web Content (24 KB)"
-# Variables:
-#   $amount (Number) - Amount of cache currently stored on disk
-#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
-clear-site-data-cache-with-data =
-    .label = キャッシュされたウェブ コンテンツ ({ $amount } { $unit })
-    .accesskey = W
-
 # This string is a placeholder for while the data used to fill
 # clear-site-data-cache-with-data is loading. This placeholder is usually
 # only shown for a very short time (< 1s), so it should be very similar
@@ -48,9 +19,3 @@ clear-site-data-cache-with-data =
 clear-site-data-cache-empty =
     .label = キャッシュされたウェブ コンテンツ
     .accesskey = W
-
-clear-site-data-cache-info = Will require websites to reload images and data
-
-clear-site-data-dialog =
-    .buttonlabelaccept = 消去
-    .buttonaccesskeyaccept = l

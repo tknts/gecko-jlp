@@ -481,6 +481,8 @@ smartwindow-aitab-open-new =
     .label = 新しいタブで開く
 
 smartwindow-aitab-response-card-title = { -smart-page-brand-name } の準備ができました
+# Replaces the title above once the page has been deleted.
+smartwindow-aitab-response-card-title-deleted = { -smart-page-brand-name } を削除しました
 smartwindow-aitab-created-an-aitab = { -smart-page-brand-name } を作成しました
 smartwindow-aitab-updated-an-aitab = { -smart-page-brand-name } を更新しました
 smartwindow-aitab-empty-chat-message = { -smart-page-brand-name } を変更したいですか? チャットで話しかけてコンテンツを追加したり削除したりできます。

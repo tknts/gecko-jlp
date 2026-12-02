@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-about-networking-title = 接続について
+about-networking-title = ネットワークについて
 about-networking-http = HTTP
 about-networking-http-clear-cache-button = HTTP キャッシュを消去
 about-networking-sockets = ソケット
@@ -17,49 +17,138 @@ about-networking-alt-svc-origin = オリジン
 about-networking-alt-svc-alternate = 代替サーバー
 about-networking-alt-svc-alpn = ALPN
 about-networking-alt-svc-validated = 検証済み
-about-networking-alt-svc-ttl = 有効期限 (TTL)
-about-networking-alt-svc-origin-attributes-suffix = 分離キー (Isolation Key)
+about-networking-alt-svc-ttl = TTL
+about-networking-alt-svc-origin-attributes-suffix = 隔離キー
 about-networking-ssl-tokens = TLS トークン
-# $count (Number) - Number of cached TLS resumption tokens
-about-networking-ssl-tokens-summary-count = { $count ->
-    [one] { $count } 個のトークン
-   *[other] { $count } 個のトークン
-}
-# $count (Number) - Number of cached tokens that have already expired
-about-networking-ssl-tokens-summary-expired = { $count ->
-    [one] ({ $count } 個期限切れ)
-   *[other] ({ $count } 個期限切れ)
-}
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = トークン
+about-networking-ssl-tokens-summary-compression-term = 圧縮済み
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 # $saved (Number) - Percentage of space saved by compression
-about-networking-ssl-tokens-summary-compression = { $decompressedLength } → { $compressedLength } B ({ $saved }% 削減)
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% 削減
+about-networking-ssl-tokens-summary-certs-term = 証明書
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } 件保存済み ({ $bytes } B)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references = { $references ->
+    [one] { $references } 参照
+   *[other] { $references } 参照
+}
+about-networking-ssl-tokens-summary-capacity-term = キャッシュ
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
 # $percent (Number) - Percentage of the cache capacity currently in use
-about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $percent }%)
-# Certificates are stored inside every cached token, so the same certificate is
-# held many times over.
-# $references (Number) - Total number of stored certificate copies
-# $totalBytes (Number) - Uncompressed size of all stored copies, in bytes
-# $distinct (Number) - Number of unique certificates across all tokens
-# $distinctBytes (Number) - Uncompressed size of the unique certificates, in bytes
-about-networking-ssl-tokens-summary-certs = 保存された証明書: { $references } ({ $totalBytes } B)、重複なし: { $distinct } ({ $distinctBytes } B)
+about-networking-ssl-tokens-summary-capacity-percent = { $percent }% 使用中
+
+## Legend and tooltips of the cache capacity bar. Each certificate is stored
+## once, however many tokens use it, so the tokens' cache space excludes their
+## certificates. In the legend, "@" joins a number of items and the cache space
+## they take.
+
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = その他のトークン: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = 証明書: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = 期限切れ: { $count } @ { $size } KB
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+  .title = 期限切れでない { $protocol } トークン: { $count } 件、{ $bytes } B (容量の { $percent }%)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+  .title = その他の期限切れでないトークン: { $count } 件、{ $bytes } B (容量の { $percent }%)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+  .title = 証明書: { $count } 件、{ $bytes } B (容量の { $percent }%)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+  .title = 期限切れトークン: { $count } 件、{ $bytes } B (容量の { $percent }%)
+
+##
+
+about-networking-ssl-tokens-show-expired =
+  .label = 期限切れのトークンを表示
+about-networking-ssl-tokens-expand-tokens =
+  .label = すべてのトークンを展開
 about-networking-ssl-tokens-partition-key = パーティションキー
-about-networking-ssl-tokens-tokens-column = トークン
 about-networking-ssl-tokens-expires = 有効期限
 about-networking-ssl-tokens-certificate = 証明書
-# $count (Number) - Number of tokens sharing this row's host and certificate
-about-networking-ssl-tokens-token-list = { $count ->
-    [one] { $count } 個のトークン
-   *[other] { $count } 個のトークン
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count = { $count ->
+    [one] { $count } 件のトークン
+   *[other] { $count } 件のトークン
 }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B (容量の { $percent }%)
+    .title = トークン: { $tokenLength } B. エンコード後: { $decompressedLength } → { $compressedLength } B.
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = トークン
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = プロトコル
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = 圧縮
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = なし
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = 不明
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = デコードできません
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = 証明書
+about-networking-ssl-tokens-cert-subject = サブジェクト
+about-networking-ssl-tokens-cert-issuer = 発行者
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = 有効期限
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = 参照
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = サイズ
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+##
+
 about-networking-ssl-tokens-restored =
   .alt = ストレージから復元済み
   .title = ストレージから復元済み
-about-networking-ssl-tokens-new =
-  .alt = このセッションの新規
-  .title = このセッションの新規の項目
 about-networking-ssl-tokens-expired =
   .alt = 期限切れ
   .title = 期限切れの項目

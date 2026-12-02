@@ -33,11 +33,8 @@ about-telemetry-keyed-histogram-section = キー付きヒストグラム
 about-telemetry-events-section = イベント
 about-telemetry-simple-measurements-section = シンプルな測定値
 about-telemetry-addon-details-section = アドオンの詳細
-about-telemetry-late-writes-section = 遅延書き込み
 about-telemetry-raw-payload-section = Raw ペイロード
 about-telemetry-raw = Raw JSON
-about-telemetry-fetch-stack-symbols = スタックの関数名を取得
-about-telemetry-hide-stack-symbols = 生のスタックデータを表示
 # Selects the correct release version
 # Variables:
 #   $channel (string) - Represents the corresponding release data string
@@ -99,8 +96,6 @@ about-telemetry-no-search-results-all = 申し訳ありません。どのセク�
 about-telemetry-no-data-to-display = 申し訳ありません。“{ $sectionName }” に利用可能なデータはありません
 # used as a tooltip for the “current” ping title in the sidebar
 about-telemetry-current-data-sidebar = 現在のデータ
-# used in the “Ping Type” select
-about-telemetry-telemetry-ping-type-all = すべて
 # button label to copy the histogram
 about-telemetry-histogram-copy = コピー
 # these strings are used in the “Slow SQL Statements” section
@@ -112,12 +107,8 @@ about-telemetry-addon-provider = { $addonProvider } プロバイダー
 about-telemetry-keys-header = プロパティ
 about-telemetry-names-header = 名前
 about-telemetry-values-header = 値
-# Variables:
-#   $lateWriteCount (number) - The number of the late writes
-about-telemetry-late-writes-title = 遅延書き込み #{ $lateWriteCount }
 about-telemetry-stack-title = スタック:
 about-telemetry-memory-map-title = メモリーマップ:
-about-telemetry-error-fetching-symbols = シンボル取得中にエラーが発生しました。インターネット接続を確認してから、再度お試しください。
 about-telemetry-time-stamp-header = タイムスタンプ
 about-telemetry-category-header = カテゴリー
 about-telemetry-method-header = メソッド

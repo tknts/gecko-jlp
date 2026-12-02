@@ -11,9 +11,6 @@ containers-window-update-settings3 =
     .title = コンテナ ({ $name }) の設定
     .style = min-width: 32em
 
-containers-window-close =
-    .key = w
-
 containers-name-label2 =
     .label = 名前
     .placeholder = 名前を入力

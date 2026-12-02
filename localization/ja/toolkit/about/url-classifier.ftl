@@ -128,8 +128,6 @@ url-classifier-debug-file = 現在のログファイル
 
 url-classifier-trigger-update = トリガアップデート
 url-classifier-not-available = N/A
-url-classifier-disable-sbjs-log = セーフブラウジング中の JS Log を無効化
-url-classifier-enable-sbjs-log = セーフブラウジング中の JS Log を有効化
 url-classifier-enabled = 有効
 url-classifier-disabled = 無効
 url-classifier-updating = 更新中

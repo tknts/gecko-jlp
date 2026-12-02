@@ -70,41 +70,47 @@ customkeys-reset-all-confirm-body = 作成したすべてのカスタムキー�
 customkeys-reset-all-confirm-button-confirm = デフォルトに戻す
 customkeys-reset-all-confirm-button-cancel = キャンセル
 
-## Added shortcuts:
+# Added shortcuts:
 
 customkeys-file-duplicate-tab = タブを複製
 customkeys-file-copy-tab-url = タブの URL をコピー
 customkeys-file-focus-search = 検索バーにフォーカス
 
-customkeys-history-reopen-tab = 最近閉じたタブを再度開く
-customkeys-history-reopen-window = 最後に閉じたウィンドウを再度開く
-customkeys-history-reopen-tab-current-window = 最後に閉じたタブを現在のウィンドウに再度開く
+customkeys-history-reopen-tab = 直前に閉じたタブを復元
+customkeys-history-reopen-window = 直前に閉じたウィンドウを復元
+customkeys-history-reopen-tab-current-window = 現在のウィンドウで直前に閉じたタブを復元
 
-customkeys-sidebar-toggle = サイドバーを切り替えます
+customkeys-sidebar-toggle = サイドバーの表示 / 非表示を切り替える
 
-customkeys-view-bookmarks-toolbar = ブックマーク ツールバーの切り替え
-customkeys-view-picture-in-picture = ピクチャーインピクチャー
-customkeys-view-add-split-view = 分割表示を追加
-# Separate is a verb
-customkeys-view-separate-split-view = 分割表示を分離
+customkeys-view-bookmarks-toolbar = ブックマーク ツールバーの表示 / 非表示を切り替える
+customkeys-view-picture-in-picture = ピクチャー・イン・ピクチャー
 customkeys-dev-tools = ウェブ開発ツール
-customkeys-dev-inspector = 調査 (DOM とスタイル インスペクター)
+customkeys-dev-inspector = DOM およびスタイル インスペクター
 customkeys-dev-webconsole = ウェブ コンソール
-customkeys-dev-debugger = デバッガー (JavaScript デバッガー)
-customkeys-dev-network = ネットワーク モニター
+customkeys-dev-debugger = JavaScript デバッガー
+customkeys-dev-network = ネットワークモニター
 customkeys-dev-style = スタイル エディター
 customkeys-dev-performance = パフォーマンス
 customkeys-dev-storage = ストレージ インスペクター
 customkeys-dev-dom = DOM
 customkeys-dev-accessibility = アクセシビリティ
-customkeys-dev-profiler-toggle = パフォーマンス プロファイラーの開始/停止
-customkeys-dev-profiler-capture = パフォーマンス プロファイルをキャプチャー
+customkeys-dev-profiler-toggle = パフォーマンス プロファイラーの開始 / 停止
+customkeys-dev-profiler-capture = パフォーマンス プロファイルをキャプチャ
 
 customkeys-edit-find-previous = 前を検索
-customkeys-edit-find-selection = 選択部を検索用に使用
+customkeys-edit-find-selection = 選択部を検索に使用
 
 customkeys-tools-screenshot = スクリーンショットを撮影
-customkeys-tools-lock-windows = プライベート ウインドウをロックする
+customkeys-tools-lock-windows = プライベート ウィンドウをロック
+
+customkeys-category-split-view =
+  .heading = 分割表示
+customkeys-split-view-add-split-view = 分割表示を追加
+# Separate is a verb
+customkeys-split-view-separate-split-view = 分割ビューを離す
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = 分割ビューのタブを入れ替える
+customkeys-split-view-close-tabs-split-view = 分割ビューのタブを閉じる
 
 customkeys-category-navigation-2 =
   .heading = ナビゲーション

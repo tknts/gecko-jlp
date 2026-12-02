@@ -90,9 +90,6 @@ text-action-spell-dictionaries =
     .label = 言語
     .accesskey = L
 
-text-action-search-text-box-clear =
-    .title = 消去
-
 text-action-highlight-selection-2 =
     .label = 選択範囲を強調表示
     .accesskey = h

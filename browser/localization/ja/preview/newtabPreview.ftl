@@ -12,6 +12,21 @@ newtab-widget-placeholder = お楽しみに
 
 newtab-wallpaper-category-title-predecessor = プレデセッサー
 
+# Shown at the end of the "Manage widgets" subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = 最初のカスタムウィジェットを作成しましょう
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = ウィジェットを作成
+
+# Heading of the section at the end of the "Manage widgets" subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = カスタムウィジェット
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = カスタムウィジェットを管理
+
 ## Solitaire widget
 
 # Context menu item linking to the Yahoo website, the provider of the solitaire game.

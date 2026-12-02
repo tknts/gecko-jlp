@@ -16,6 +16,11 @@ fxviewtabrow-tabs-list-tab =
   .title = { $targetURI } を新しいタブで開きます
 
 # Variables:
+#   $containerName (string) - Name of the container of the visit or tab
+fxviewtabrow-container-indicator =
+  .aria-label = コンテナ: { $containerName }
+
+# Variables:
 #   $tabTitle (string) - Title of tab being closed
 fxviewtabrow-close-tab-button =
   .title = { $tabTitle } を閉じる

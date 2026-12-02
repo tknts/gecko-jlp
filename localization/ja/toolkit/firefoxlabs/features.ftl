@@ -8,11 +8,6 @@ experimental-features-media-jxl =
     .label = メディア: JPEG XL
 experimental-features-media-jxl-description = この機能を有効にすると、{ -brand-short-name } は JPEG XL (JXL) 形式をサポートします。JXL は、従来の JPEG からの可逆変換をサポートする高機能な画像フォーマットです。詳細は <a data-l10n-name="bugzilla">バグ 1539075</a> をご覧ください。
 
-# JS JIT Warp project
-experimental-features-js-warp =
-    .label = JavaScript JIT: Warp
-experimental-features-js-warp-description = JavaScript のパフォーマンスとメモリ使用量を改善するためのプロジェクトである Warp を有効にします。
-
 # Search during IME
 experimental-features-ime-search =
     .label = アドレスバー: IME 変換中に結果を表示する
@@ -28,6 +23,8 @@ experimental-features-group-productivity =
   .label = 生産性
 experimental-features-group-newtab-widgets =
   .label = { -firefox-home-brand-name } のウィジェット
+experimental-features-group-privacy =
+  .label = プライバシー
 
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
@@ -117,3 +114,8 @@ experimental-features-tab-context-menu-description = タブを右クリックし
 experimental-features-resource-monitor =
     .label = リソースモニター
 experimental-features-resource-monitor-description = 開いているタブの推定メモリーと CPU 使用量をサイドバーに直接表示し、使用していないタブを解放してリソースを空けることができます。<a data-l10n-name="connect">フィードバックを送信</a>
+
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = ‘クリーンなリンクをコピー’ をデフォルトのコピーオプションに設定する
+experimental-features-copy-clean-link-description = リンクをコピーする際、不要な要素やトラッカーを自動的に取り除きます。‘クリーンなリンクをコピー’ する機能を、標準のコピー動作として設定できます。

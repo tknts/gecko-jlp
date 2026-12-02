@@ -32,6 +32,52 @@ preferences-ai-controls-block-confirmation-custom-widgets = カスタムウィ�
 widget-studio-compose-button =
   .label = ウィジェットを作成
 
+# Moves the focused widget to the homepage.
+# Variables:
+#   $name (String) - The name of the widget.
+widget-studio-move-to-homepage-button =
+  .label = ホームページに移動
+  .aria-label = “{ $name }” をホームページに移動
+
+# Opens the composer to change the focused widget's prompt.
+# Variables:
+#   $name (String) - The name of the widget.
+widget-studio-edit-widget-button =
+  .title = ウィジェットを編集
+  .aria-label = “{ $name }” を編集
+
+# Moves a widget off the homepage and shows it in full in the sidebar.
+# Variables:
+#   $name (String) - The name of the widget.
+widget-studio-move-to-sidebar-button =
+  .label = サイドバーに移動
+  .aria-label = “{ $name }” をサイドバーに移動
+
+## Menu of a widget card in the widgets sidebar.
+
+# Opens the menu of a widget card. .menu-label is the accessible name and
+# tooltip of the card's menu button.
+# Variables:
+#   $name (String) - The name of the widget.
+widget-studio-card-menu-button =
+  .menu-label = “{ $name }” のメニューを開く
+widget-studio-card-menu-edit = 編集
+widget-studio-card-menu-move-to-homepage = ホームページに移動
+widget-studio-card-menu-move-to-sidebar = サイドバーに移動
+# Opens a confirmation dialog to delete the widget.
+widget-studio-card-menu-delete = 削除
+
+## Confirmation dialog shown before deleting a widget.
+
+# Variables:
+#   $name (String) - The name of the widget.
+widget-studio-delete-confirm-title = { $name } を削除しますか?
+widget-studio-delete-confirm-message = ウィジェットとそれに伴うデータが完全に削除されます。
+widget-studio-delete-confirm-button =
+  .label = 削除
+
+##
+
 # Opens Mozilla Connect to share feedback about custom widgets.
 widget-studio-menu-share-feedback = フィードバックを送信
 

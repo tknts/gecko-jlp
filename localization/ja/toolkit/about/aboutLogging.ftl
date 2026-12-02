@@ -68,6 +68,11 @@ about-logging-preset-gfx-description = グラフィックの問題を診断す�
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Microsoft Windows に特有の問題を診断するためのログモジュール
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = 入力方式
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = キーボードや IME (Input Method Editor) に関連する問題を診断するためのログモジュールです。
 about-logging-preset-custom-label = カスタマイズ
 about-logging-preset-custom-description = 手動で選択されたログモジュール
 
@@ -91,8 +96,6 @@ about-logging-file-and-profiler-override = ファイル出力の強制とプロ�
 # Variables:
 #   $errorText (string) - The received error message, inserted as is.
 about-logging-unknown-error = エラーが発生しました: { $errorText }
-
-about-logging-configured-via-url = オプションは URL 経由で設定されています
 
 ## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
 ## set to true. It is false by default, except on Android.

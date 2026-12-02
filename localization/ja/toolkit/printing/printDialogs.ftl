@@ -91,22 +91,3 @@ hf-page-and-total =
     .label = ページ # / #
 hf-custom =
     .label = カスタム…
-print-preview-window =
-    .title = 印刷プレビューの確認
-print-title =
-    .value = タイトル:
-print-preparing =
-    .value = 準備中…
-print-progress =
-    .value = 進行状況:
-print-window =
-    .title = 印刷の処理
-print-complete =
-    .value = 印刷が完了しました。
-
-# Variables
-# $percent (integer) - Number of printed percentage
-print-percent =
-    .value = { $percent }%
-dialog-cancel-label = キャンセル
-dialog-close-label = 閉じる

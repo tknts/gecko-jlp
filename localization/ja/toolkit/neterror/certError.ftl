@@ -220,11 +220,6 @@ fp-certerror-self-signed-important-note = 重要な注意: 企業のイントラ
 #   $date (Date) - Certificate expiration date.
 fp-certerror-expired-why-dangerous-body = サイトは、証明機関が発行した証明書を使用して、そのサイトが本当にそのサイトであることを証明しています。しかし、証明書の有効期限が { DATETIME($date, month: "numeric", day: "numeric", year: "numeric") } に切れているため { -brand-short-name } は、このサイトを信頼しません。
 
-# This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
-# Variables:
-#   $date (Date) - Certificate start date.
-fp-certerror-not-yet-valid-why-dangerous-body = サイトは、証明機関が発行した証明書を使用して、そのサイトが本当にそのサイトであることを証明しています。しかし、証明書の使用開始日時が { DATETIME($date, month: "numeric", day: "numeric", year: "numeric") } のため、{ -brand-short-name } は、このサイトを信頼しません。
-
 # This string appears after the following string: "What can you do about it?" (fp-certerror-what-can-you-do)
 # Variables:
 #   $date (Date) - Clock date.

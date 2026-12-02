@@ -27,7 +27,6 @@ set-password-new =
 set-password-reenter =
     .label = パスワードをもう一度入力:
 set-password-meter = パスワードの品質
-set-password-meter-loading = 読み込んでいます
 primary-password-required-by-policy = ログイン情報やパスワードを保存するため、組織のポリシーによってプライマリー パスワードの設定が義務付けられています。
 primary-password-description = プライマリー パスワードは、このデバイスのログイン情報やパスワードなどの機密情報を保護するために使用されます。プライマリー パスワードを作成すると { -brand-short-name }はパスワードで保護された保存された情報を取得する際に、セッションごとにプライマリー パスワードを入力するよう求められます。
 primary-password-warning = 設定したプライマリーパスワードを忘れないでください。プライマリーパスワードを忘れた場合、このデバイス内に保存されている保護されている情報にアクセスできなくなります。

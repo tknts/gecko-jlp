@@ -4,9 +4,6 @@
 
 contentanalysis-alert-title = コンテンツの解析
 
-# Variables:
-#   $content - Description of the content being warned about, such as "clipboard" or "aFile.txt"
-contentanalysis-slow-agent-notification = コンテンツの解析ツールが “{ $content }” の解析結果を報告するのに時間がかかっています
 contentanalysis-slow-agent-dialog-header = スキャンしています
 
 # Variables:
@@ -62,9 +59,6 @@ contentanalysis-notification-title = コンテンツの解析
 #   $content - Description of the content being reported, such as "clipboard" or "aFile.txt"
 #   $response - The response received from the content analysis agent, such as "REPORT_ONLY"
 contentanalysis-genericresponse-message = コンテンツ解析はリソース { $content } に対して { $response } で応答しました
-# Variables:
-#   $content - Description of the content being blocked, such as "clipboard" or "aFile.txt"
-contentanalysis-block-message = あなたが所属する組織では、このコンテンツをブロックしたデータ損失防止ソフト使用しています。理由: { $content }
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 #   $content - Localized text describing the content being blocked, such as "Paste denied."

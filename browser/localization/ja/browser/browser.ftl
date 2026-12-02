@@ -196,6 +196,14 @@ urlbar-star-edit-bookmark =
 urlbar-star-add-bookmark =
     .tooltiptext = このページをブックマークします ({ $shortcut })
 
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = このブックマークを編集します
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = このページをブックマークします
+
 urlbar-split-view-button =
     .tooltiptext = 分割ビューで表示します
     .aria-label = 分割ビュー
@@ -1091,6 +1099,14 @@ picture-in-picture-urlbar-button-open =
 picture-in-picture-urlbar-button-close =
  .tooltiptext = ピクチャー・イン・ピクチャーを閉じる ({ $shortcut })
 
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+ .tooltiptext = ピクチャー・イン・ピクチャーを開きます
+picture-in-picture-urlbar-button-close-without-shortcut =
+ .tooltiptext = ピクチャー・イン・ピクチャーを閉じます
+
 picture-in-picture-panel-header = ピクチャー・イン・ピクチャー
 picture-in-picture-panel-headline = このウェブサイトはピクチャー・イン・ピクチャーを推奨しません
 picture-in-picture-panel-body = ピクチャー・イン・ピクチャーが有効になっていると、開発者の意図どおりにビデオが表示されない場合があります。
@@ -1325,6 +1341,43 @@ toolbar-button-paste =
   .label = 貼り付け
   .tooltiptext = 貼り付け ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+  .label = ページを保存
+  .tooltiptext = このページを保存します
+
+toolbar-button-open-file-without-shortcut =
+  .label = ファイルを開く
+  .tooltiptext = ファイルを開きます
+
+toolbar-button-new-private-window-without-shortcut =
+  .label = 新しいプライベートウインドウ
+  .tooltiptext = 新しいプライベートブラウジングウインドウを開きます
+
+toolbar-button-history-without-shortcut =
+  .label = 履歴
+  .tooltiptext = 履歴を表示します
+
+toolbar-button-find-without-shortcut =
+  .label = 検索
+  .tooltiptext = このページ内を検索します
+
+toolbar-button-developer-without-shortcut =
+  .label = 開発者
+  .tooltiptext = ウェブ開発ツールを開きます
+
+toolbar-button-zoom-out-without-shortcut =
+  .label = 縮小
+  .tooltiptext = 縮小します
+
+toolbar-button-zoom-reset-without-shortcut-tooltip = ズーム倍率をリセット
+
+toolbar-button-zoom-in-without-shortcut =
+  .label = 拡大
+  .tooltiptext = 拡大します
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing = このサイトの一部のオーディオまたはビデオは DRM によって保護されているため { -brand-short-name } で実行できる内容が制限される場合があります。
@@ -1502,6 +1555,12 @@ navbar-overflow-2 =
 navbar-print =
     .label = 印刷
     .tooltiptext = このページを印刷します… ({ $shortcut })
+
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = 印刷
+    .tooltiptext = このページを印刷します…
 
 navbar-home =
     .label = ホーム

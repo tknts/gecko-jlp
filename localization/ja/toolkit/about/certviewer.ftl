@@ -13,7 +13,6 @@ certificate-viewer-error-title = 何か問題が発生しました。
 
 certificate-viewer-algorithm = アルゴリズム
 certificate-viewer-certificate-authority = 認証局 (CA)
-certificate-viewer-cipher-suite = 暗号スイート
 certificate-viewer-common-name = 一般名
 certificate-viewer-email-address = メールアドレス
 # Variables:
@@ -28,8 +27,6 @@ certificate-viewer-dns-name = DNS 名
 certificate-viewer-ip-address = IP アドレス
 certificate-viewer-other-name = その他の名前
 certificate-viewer-exponent = 指数
-certificate-viewer-id = ID
-certificate-viewer-key-exchange-group = 鍵交換グループ
 certificate-viewer-key-id = 鍵 ID
 certificate-viewer-key-size = 鍵サイズ
 # Inc. means Incorporated, e.g GitHub is incorporated in Delaware
@@ -52,11 +49,9 @@ certificate-viewer-not-before = 有効期限 (から)
 certificate-viewer-organization = 組織
 certificate-viewer-organizational-unit = 組織単位
 certificate-viewer-policy = ポリシー
-certificate-viewer-protocol = プロトコル
 certificate-viewer-public-value = 公開値
 certificate-viewer-purposes = 用途
 certificate-viewer-qualifier = 修飾子
-certificate-viewer-qualifiers = 修飾子一覧
 certificate-viewer-required = 必須
 certificate-viewer-unsupported = &lt;未対応&gt;
 # Inc. means Incorporated, e.g GitHub is incorporated in Delaware
@@ -66,7 +61,6 @@ certificate-viewer-sha-1 = SHA-1
 certificate-viewer-sha-256 = SHA-256
 certificate-viewer-serial-number = シリアル番号
 certificate-viewer-signature-algorithm = 署名アルゴリズム
-certificate-viewer-signature-scheme = 署名スキーム
 certificate-viewer-timestamp = タイムスタンプ
 certificate-viewer-value = 値
 certificate-viewer-version = バージョン
