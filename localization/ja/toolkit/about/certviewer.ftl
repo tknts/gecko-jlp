@@ -6,8 +6,8 @@ certificate-viewer-certificate-section-title = 証明書
 
 ## Error messages
 
-certificate-viewer-error-message = 証明書情報が見つからないか、証明書が破損しています。もう一度試してください。
-certificate-viewer-error-title = 何か問題が発生しました。
+certificate-viewer-error-message = 証明書情報が見つからないか、証明書が破損しています。もう一度やり直してください。
+certificate-viewer-error-title = 問題が発生しました。
 
 ## Certificate information labels
 
@@ -27,8 +27,8 @@ certificate-viewer-dns-name = DNS 名
 certificate-viewer-ip-address = IP アドレス
 certificate-viewer-other-name = その他の名前
 certificate-viewer-exponent = 指数
-certificate-viewer-key-id = 鍵 ID
-certificate-viewer-key-size = 鍵サイズ
+certificate-viewer-key-id = キー ID
+certificate-viewer-key-size = キー サイズ
 # Inc. means Incorporated, e.g GitHub is incorporated in Delaware
 certificate-viewer-inc-locality = 登記地 (市区町村)
 certificate-viewer-locality = 市区町村
@@ -65,6 +65,23 @@ certificate-viewer-timestamp = タイムスタンプ
 certificate-viewer-value = 値
 certificate-viewer-version = バージョン
 certificate-viewer-business-category = 事業区分
+certificate-viewer-street-address = 住所
+certificate-viewer-postal-code = 郵便番号
+certificate-viewer-user-id = ユーザーID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = ドメインコンポーネント
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = 役職
+# The initials of a person's name.
+certificate-viewer-initials = イニシャル
+certificate-viewer-pseudonym = 偽名
+certificate-viewer-description = 説明
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = ディレクトリ名
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = 登録済みID
 certificate-viewer-subject-name = サブジェクト名
 certificate-viewer-issuer-name = 発行者名
 certificate-viewer-validity = 有効期間
@@ -76,7 +93,7 @@ certificate-viewer-basic-constraints = 基本制約
 certificate-viewer-key-usages = 鍵用途
 certificate-viewer-extended-key-usages = 拡張鍵用途
 certificate-viewer-ocsp-stapling = OCSP ステープリング
-certificate-viewer-subject-key-id = サブジェクト鍵 ID
+certificate-viewer-subject-key-id = サブジェクト キー ID
 certificate-viewer-authority-key-id = 認証局鍵 ID
 certificate-viewer-authority-info-aia = 認証局情報 (AIA)
 certificate-viewer-certificate-policies = 証明書ポリシー
@@ -121,4 +138,4 @@ certificate-viewer-unknown-file-name = 証明書
 certificate-viewer-tab-mine = あなたの証明書
 certificate-viewer-tab-people = People
 certificate-viewer-tab-servers = サーバー
-certificate-viewer-tab-ca = 発行者
+certificate-viewer-tab-ca = 認証局

@@ -151,6 +151,15 @@ ipprotection-holiday-promo-description = 内蔵 VPN でプライバシーを保�
 ipprotection-holiday-promo-primary-button = VPN を開く
 ipprotection-holiday-promo-secondary-button = 閉じる
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = 1月31日で無制限の VPN データ通信が終了します
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = 公共の Wi-Fi を利用中ですか、それともお買い物ですか? VPN を使って閲覧中のプライバシーを守りましょう。2月1日からは、通常の月間 { $maxUsage } GB のデータ容量に戻ります。
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -180,6 +189,12 @@ site-rules-status-heading = あなたのルール
 site-rules-description-exclusion = このサイトでは VPN がオフになっています
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = このサイトでは VPN がオンになっています
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = 他のサイトでは VPN がオンです
+  .aria-label = 他のサイトでは VPN がオンです
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = 他のサイトでは VPN がオフです
+  .aria-label = 他のサイトでは VPN がオフです
 
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables

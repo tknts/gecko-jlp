@@ -306,7 +306,9 @@ fp-neterror-coop-coep-why-did-this-happen-body = ウェブサイトは、他の�
 fp-learn-more-about-https-connections = HTTPS 接続について詳細を確認する
 
 fp-neterror-vpn-error-title = VPN に接続できませんでした
-fp-neterror-vpn-error-description = 数分後にもう一度お試しください。
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = もう一度接続してみてください。VPN に接続していない状態では、{ $hostname } にあなたの位置情報が分かってしまいます。
 fp-neterror-vpn-error-continue-button = VPN なしで続行
     .accesskey = C
 

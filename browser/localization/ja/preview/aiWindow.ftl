@@ -16,21 +16,24 @@ smartwindow-monitor-panel-title = タスク
 smartwindow-monitor-panel-new-matches = 新しい一致
 # Label above the list of tasks the user has running
 smartwindow-monitor-panel-watching = 最近
-smartwindow-monitor-panel-empty-title = 監視中のタスクはありません。
-smartwindow-monitor-panel-empty-description = { -brand-short-name } がページを監視し、変更があった瞬間に通知します。確認は { -brand-short-name } が開いている間のみ行われます。始めるには、下の新しいタスクを作成してください。
+smartwindow-monitor-panel-empty-title = 確認の手間を減らす
+smartwindow-monitor-panel-empty-description = 閲覧しているページで監視したい変更内容を記述してください。{ -smart-window-brand-name } が見つかったときにお知らせします。
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-monitor-panel-empty-watch =
+    .label = このページを監視
 # Shown when the task's condition was met on its last check
 smartwindow-monitor-panel-result-match = 一致
 smartwindow-monitor-panel-result-no-match = 一致なし
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-monitor-panel-result-could-not-check = 確認できませんでした
-smartwindow-monitor-panel-create = 新しいタスクを作成
+smartwindow-monitor-panel-create = タスクを作成
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-monitor-panel-create-at-limit = タスクを作成
+    .title = アクティブなタスクの制限数に達しました。別のタスクを追加するには、既存のタスクを一時停止するか削除してください。
 # Panel title while the user is filling in the create form
-smartwindow-monitor-panel-create-title = 新しいタスクを作成
-# Variables:
-#   $used (number) - How many tasks the user has
-#   $max (number) - The maximum number of tasks allowed
-smartwindow-monitor-panel-count = { $used } / { $max }
-smartwindow-monitor-panel-manage = すべてのタスクの管理と表示
+smartwindow-monitor-panel-create-title = タスクを作成
+smartwindow-monitor-panel-manage = タスクを管理
 
 ## AI Tasks
 
@@ -92,8 +95,9 @@ ai-tasks-alert-alert =
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 ai-tasks-alert-pages =
-  .label =  監視するページ (最大 { $maxPages } 件)
-  .placeholder = ウェブページのアドレスを入力または貼り付け
+  .label = 監視するページ
+  .placeholder = https://www.example.com
+  .description = { $maxPages } 件まで追加できます。
 ai-tasks-alert-check-label = 確認の頻度
 ai-tasks-alert-time-label = 時刻
 ai-tasks-alert-day-label = 曜日
@@ -180,12 +184,6 @@ ai-tasks-group-count = { $count } 件
 ai-tasks-group-show-more = 他 { $count } 件を表示
 # Button below an expanded group of tasks that hides all but the first few again.
 ai-tasks-group-show-less = 表示を減らす
-# Variables:
-#   $count (number) - The number of webpages being watched
-ai-tasks-alert-watching-pages = { $count ->
-    [one] { $count } 件のウェブページを監視中
-   *[other] { $count } 件のウェブページを監視中
-}
 
 ## Error Messages - Validation and error messages for alert creation
 
@@ -298,9 +296,7 @@ smartwindow-agent-monitor-deleted = { $monitorName } の監視を停止し、こ
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-agent-monitor-canceled = キャンセルしました。他にお手伝いできることはありますか?
 
-# Status chip and change-history rows shown on a monitor card in chat.
-smartwindow-agent-monitor-status-watching = 監視中
-smartwindow-agent-monitor-status-paused = 一時停止中
+# Change-history row on a monitor card in chat when the check did not meet the task.
 smartwindow-agent-monitor-history-no-match = 確認しましたが、タスクの条件に一致しませんでした。後で再度チェックします。
 
 ## Alert deletion confirmation
@@ -426,8 +422,13 @@ ai-tab-table-rating = { $value } / { $max }
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = タスク
-# The /watch command creates a task that watches a page for changes.
-smartbar-command-watch-label = /watch
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = watch
 smartbar-command-watch-description = ページの変更時に通知を受け取る
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
@@ -592,6 +593,22 @@ smartwindow-digest-modal-edit =
 smartwindow-digest-modal-close =
     .aria-label = 閉じる
 
+## Smart Window confirmation card
+## A card asking the user to confirm an action.
+
+smartwindow-confirmation-cancel =
+    .label = キャンセル
+
+## Smart Window digest delete confirmation
+## The dialog asking the user to confirm deleting a digest.
+
+smartwindow-digest-delete-modal =
+    .aria-label = このダイジェストを削除しますか?
+smartwindow-digest-delete-heading = このダイジェストを削除しますか?
+smartwindow-digest-delete-message = ダイジェストの内容が削除され、すべての定期的な更新が停止され、新しいタブページから削除されます。
+smartwindow-digest-delete-confirm =
+    .label = 削除
+
 ## Smart Window digest toast
 ## Shown after the user creates a digest. Variables:
 ##   $title (String) - The digest's topic, for example "Nutrition research".
@@ -616,6 +633,9 @@ smartwindow-digest-toast-error-create =
 smartwindow-digest-toast-error-edit =
     .heading = 変更を保存できませんでした
     .message = 問題が発生しました。もう一度やり直してください。
+
+# Confirmation shown below the toolbar after the user saves changes to a digest.
+confirmation-hint-digest-updated = ダイジェストが更新されました
 
 ## Smart Window digest form
 ## Used to create a digest, or edit an existing one. A digest is a summary

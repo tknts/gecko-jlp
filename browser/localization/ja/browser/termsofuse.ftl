@@ -10,8 +10,12 @@ existing-user-tou-message = <strong>重要な告知</strong> { -brand-short-name
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = { -brand-short-name } の最新機能に合わせて、<a data-l10n-name="privacy-notice-link">プライバシーに関する通知</a>を更新しました。
 
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = さらに詳しく
+
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = さらに詳しく
+    .accesskey = L
 
 # Text for primary button
 existing-user-tou-accept = 同意する

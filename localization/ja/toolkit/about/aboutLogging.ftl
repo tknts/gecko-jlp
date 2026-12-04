@@ -138,6 +138,7 @@ about-logging-uploaded-profile-name = プロファイル { DATETIME($date, dateS
 
 about-logging-uploaded-profiles-title = アップロード済みプロファイル
 about-logging-no-uploaded-profiles = まだプロファイルはアップロードされていません。
+about-logging-share-uploaded-profile = 共有
 about-logging-delete-uploaded-profile = 削除
 about-logging-view-uploaded-profile = プロファイルを表示
 about-logging-delete-profile-confirm-title = プロファイルの削除

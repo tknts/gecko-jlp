@@ -222,12 +222,6 @@ action-log-searching-web-with-exa = <a data-l10n-name="exa-link">Exa</a> を使�
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = <a data-l10n-name="exa-link">Exa</a> を使用してウェブを検索しました
-# Shown instead of action-log-searched-web-with-exa when Exa both searched the
-# web and wrote the reply shown to the user, rather than the assistant answering
-# from the search results. Exa is the name of a third-party web search API and a
-# brand name that should not be translated. The <a> wraps "Exa" as a link to a
-# support article explaining the third-party web search integration.
-action-log-searched-and-answered-with-exa = <a data-l10n-name="exa-link">Exa</a> を使用して検索し、回答しました
 action-log-checking-memories = メモリを確認中
 action-log-checked-memories = メモリを確認しました
 action-log-searching-settings = 設定を検索中
