@@ -149,7 +149,7 @@ experimental-features-group-custom-widgets =
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = カスタムウィジェット
-experimental-features-custom-widgets-description = 作りたいものを説明するだけで、{ -firefox-home-brand-name } やサイドバー用のウィジェットを自分で作成できます。習慣トラッカー、文字数カウンター、ジョーク生成ツールなどを自由に作成できます。ウィジェットはデバイス内にのみ保存されます。プロンプト、ウィジェット、ウィジェットデータは保存されず、AI の学習にも使用されません。<a data-l10n-name="connect">フィードバックを送信</a>
+experimental-features-custom-widgets-description = 習慣トラッカーや単語カウンターなど、欲しいものを説明するだけで、ホームページやサイドバー用のウィジェットを作成できます。プライバシー保護のため、Mozilla がウィジェットにアクセスすることはありません。<br/><a data-l10n-name="learn-more">詳細情報</a><br/><a data-l10n-name="connect">フィードバックを送信</a>
 
 # Labels the placeholder of a widget being made.
 widget-placeholder-building =
@@ -217,6 +217,18 @@ widget-generation-error-unsupported =
 widget-generation-error-policy =
     .heading = このリクエストには対応できません
     .message = 別の内容で試してください。
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+custom-widgets-notification-created =
+    .title = ウィジェットの準備ができました
+    .body = カスタムウィジェットを開いて確認してください。
+custom-widgets-notification-failed =
+    .title = ウィジェットを作成できませんでした
+    .body = カスタムウィジェットを開いてもう一度お試しください。
 
 ## Prompt shown in Widget Studio when nobody is signed in.
 

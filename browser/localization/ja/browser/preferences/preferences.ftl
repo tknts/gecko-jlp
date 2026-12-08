@@ -2021,8 +2021,13 @@ preferences-doh-overview-off =
     .label = オフ
     .description = デフォルトの DNS リゾルバーを使用します。
 
-preferences-doh-advanced-button =
+preferences-doh-advanced-button-on =
     .label = 詳細設定
+    .description = DNS over HTTPS は有効です。
+
+preferences-doh-advanced-button-off =
+    .label = 詳細設定
+    .description = DNS over HTTPS は無効です。
 
 preferences-doh-advanced-section =
     .label = 詳細設定
@@ -2049,6 +2054,18 @@ preferences-doh-fallback-label =
 
 preferences-doh-status-item-off =
     .message = DNS over HTTPS はオフです
+
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS がオフです
+
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = { $region } では、DNS over HTTPS の自動設定はまだ利用できません。
+preferences-doh-off-reason-region-unknown = { -brand-short-name } で地域を特定できませんでした。
+preferences-doh-off-reason-user = 下記の設定でオフを選択しています。
+preferences-doh-off-reason-manual = about:config の設定が自動設定よりも優先されています。
+preferences-doh-off-reason-pending = { -brand-short-name } でネットワークを確認しています。
 
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
@@ -2091,6 +2108,20 @@ preferences-doh-custom-provider-label =
 
 preferences-doh-header2 =
   .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = お使いのネットワークで Google セーフサーチが有効にされています。
+preferences-doh-heuristic-youtube = お使いのネットワークで YouTube の制限付きモードが有効にされています。
+preferences-doh-heuristic-zscaler-canary = お使いのネットワークで Zscaler Shift が使用されています。
+preferences-doh-heuristic-canary = お使いのネットワークにより、{ -brand-short-name } での HTTPS 経由の DNS の使用が制限されています。
+preferences-doh-heuristic-browser-parent = ペアレンタルコントロールが有効になっています。
+preferences-doh-heuristic-policy = { -brand-short-name } は組織によって管理されています。
+preferences-doh-heuristic-vpn = VPN が使用されています。
+preferences-doh-heuristic-proxy = プロキシーが使用されています。
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = お使いのシステムに名前解決ポリシーテーブル (NRPT) のルールが存在します。
 
 ## Connection and software security section
 

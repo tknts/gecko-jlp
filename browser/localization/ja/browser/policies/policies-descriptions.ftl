@@ -23,7 +23,7 @@ policy-AppUpdatePin = { -brand-short-name } が指定されたバージョン以
 
 policy-AppUpdateURL = アプリケーションのカスタム更新URL を設定します。
 
-policy-Authentication = 対応しているウェブサイトに対して統合認証を設定し、無効にするHTTP認証スキームを指定します。
+policy-Authentication2 = 対応しているウェブサイトの統合認証と、無効にする HTTP 認証スキームを設定します。
 
 policy-AutofillAddressEnabled = 住所の自動入力を有効にします。
 
@@ -55,6 +55,8 @@ policy-ClearOnShutdown = { -brand-short-name } の終了時に閲覧データを
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = TLS 用の CNSA 2.0 ML-KEM-1024 鍵合意を有効にする
+
+policy-CompressionDictionaryTransportEnabled = HTTP 圧縮辞書の有効化または無効化
 
 policy-ContentAnalysis = データ損失防止エージェントへの接続を切り替えます。
 

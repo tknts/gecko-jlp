@@ -27,6 +27,26 @@ newtab-widget-manage-custom-widgets-title = カスタムウィジェット
 newtab-widget-manage-custom-widgets-button =
     .label = カスタムウィジェットを管理
 
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = このウィジェットについて
+
+newtab-widget-about-title = カスタムウィジェットについて
+newtab-widget-about-description-label = ウィジェットの説明
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = 作成日
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = 更新日
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
+newtab-widget-about-ai-note = AI は間違いを犯すことがあります。ウィジェットが期待どおりに動作するか確認してください。
+newtab-widget-about-close-button = 閉じる
+
 ## Solitaire widget
 
 # Context menu item linking to the Yahoo website, the provider of the solitaire game.

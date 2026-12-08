@@ -21,11 +21,11 @@ about-unloads-learn-more =
     この機能とこのページの詳細については <a data-l10n-name="doc-link">タブの解放</a> 
     をご覧ください。
 
-about-unloads-last-updated =
+about-unloads-last-updated2 =
     Last updated: { DATETIME($date,
         year: "numeric", month: "numeric", day: "numeric",
         hour: "numeric", minute: "numeric", second: "numeric",
-        hour12: "false") }
+        hourCycle: "h23") }
 about-unloads-button-unload = アンロード
   .title = Unload tab with the highest priority
 about-unloads-no-unloadable-tab = There are no unloadable tabs.
@@ -42,10 +42,10 @@ about-unloads-column-memory = メモリ
 about-unloads-column-processes = プロセス ID
   .title = タブのコンテンツをホストしているプロセスの ID
 
-about-unloads-last-accessed = { DATETIME($date,
+about-unloads-last-accessed2 = { DATETIME($date,
         year: "numeric", month: "numeric", day: "numeric",
         hour: "numeric", minute: "numeric", second: "numeric",
-        hour12: "false") }
+        hourCycle: "h23") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
   .title = { NUMBER($mem, maxFractionalUnits: 2) } MB

@@ -203,6 +203,21 @@ main-context-menu-translate-link-text-to-language =
     .label = リンクのテキストを { $language } に翻訳
     .accesskey = n
 
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = ページを翻訳…
+    .accesskey = l
+
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = ページを { $language } に翻訳
+    .accesskey = l
+
 # Text displayed in the select translations panel header.
 select-translations-panel-header = 翻訳
 

@@ -10,9 +10,9 @@ cfr-doorhanger-feature-heading = おすすめの機能
 ##
 
 cfr-doorhanger-extension-sumo-link =
-  .tooltiptext = サポート記事を表示します
+  .tooltiptext = 表示されている理由
 
-cfr-doorhanger-extension-cancel-button = キャンセル
+cfr-doorhanger-extension-cancel-button = 今はしない
   .accesskey = N
 
 cfr-doorhanger-extension-ok-button = 今すぐ追加
@@ -36,15 +36,15 @@ cfr-doorhanger-extension-author = 作成者: { $name }
 cfr-doorhanger-extension-notification = おすすめ
 # .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-extension-notification2 = おすすめ
-  .tooltiptext = おすすめ拡張機能です
-  .a11y-announcement = おすすめの拡張機能があります
+  .tooltiptext = おすすめの拡張機能です
+  .a11y-announcement = おすすめの拡張機能を利用できます
 
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 # .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-feature-notification = おすすめ
   .tooltiptext = おすすめの機能です
-  .a11y-announcement = おすすめの機能があります
+  .a11y-announcement = おすすめの機能を利用できます
 
 ## Add-on statistics
 ## These strings are used to display the total number of
@@ -55,15 +55,15 @@ cfr-doorhanger-feature-notification = おすすめ
 cfr-doorhanger-extension-rating =
   .tooltiptext =
     { $total ->
-        [one] ひとつ星
-       *[other] { $total } つ星
+        [one] 評価: { $total } 星
+       *[other] 評価: { $total } つ星
     }
 # Variables:
 #   $total (Number) - The total number of users using the add-on
 cfr-doorhanger-extension-total-users =
   { $total ->
-      [one] { $total } ユーザー
-     *[other] { $total } ユーザー
+      [one] ユーザー数: { $total } 人
+     *[other] ユーザー数: { $total } 人
   }
 
 ## Mozilla Account messages
@@ -103,17 +103,17 @@ cfr-whatsnew-release-notes-link-text = リリースノートを読む
 #   $date (Datetime) - The date we began recording the count of blocked trackers
 cfr-doorhanger-milestone-heading2 =
   { $blockedCount ->
-    *[other] { -brand-short-name } は { DATETIME($date, month: "long", year: "numeric") } 以降に <b>{ $blockedCount } 個</b> 以上のトラッカーをブロックしました!
+    *[other] { -brand-short-name } は { DATETIME($date, month: "long", year: "numeric") } 以降に <b>{ $blockedCount }</b> 個以上のトラッカーをブロックしました!
   }
-cfr-doorhanger-milestone-ok-button = すべて確認
+cfr-doorhanger-milestone-ok-button = すべてを見る
   .accesskey = S
 cfr-doorhanger-milestone-close-button = 閉じる
   .accesskey = C
 
 ## DOH Message
 
-cfr-doorhanger-doh-body = あなたのプライバシーは重要です。{ -brand-short-name } はブラウジング中のユーザーを保護するパートナーサービスを利用して DNS リクエストを可能な限り安全にルーティングします。
-cfr-doorhanger-doh-header = より安全で暗号化された DNS ルックアップ
+cfr-doorhanger-doh-body = プライバシーは大切です。{ -brand-short-name } は、ブラウジング中の安全を守るため、可能な限り安全なパートナーサービスの DNS ルーティングを使用します。
+cfr-doorhanger-doh-header = より安全な暗号化された DNS ルックアップ
 cfr-doorhanger-doh-primary-button-2 = OK
   .accesskey = O
 cfr-doorhanger-doh-secondary-button = 無効化
@@ -121,8 +121,8 @@ cfr-doorhanger-doh-secondary-button = 無効化
 
 ## Full Video Support CFR message
 
-cfr-doorhanger-video-support-body = このバージョンの { -brand-short-name } では、このサイトの動画を正しく再生できない場合があります。動画を完全にサポートするには { -brand-short-name } を今すぐ更新してください。
-cfr-doorhanger-video-support-header = { -brand-short-name } を更新して動画を再生
+cfr-doorhanger-video-support-body = このサイトの動画は、お使いのバージョンの { -brand-short-name } では正しく再生されない可能性があります。すべての動画を再生するには、今すぐ { -brand-short-name } を更新してください。
+cfr-doorhanger-video-support-header = 動画を再生するには { -brand-short-name } 更新してください
 cfr-doorhanger-video-support-primary-button = 今すぐ更新
   .accesskey = U
 
@@ -133,9 +133,9 @@ cfr-doorhanger-video-support-primary-button = 今すぐ更新
 ## to the Mozilla VPN page and a link to dismiss the dialog.
 
 # This header text can be explicitly wrapped.
-spotlight-public-wifi-vpn-header = 公共 Wi-Fi を使うかのように
-spotlight-public-wifi-vpn-body = あなたの位置情報とブラウジングアクティビティを秘匿したいなら、仮想プライベートネットワーク (VPN) を検討してください。空港やコーヒーショップなど公共の場所でブラウジングする際に、あなたを保護するのに役立ちます。
-spotlight-public-wifi-vpn-primary-button = { -mozilla-vpn-brand-name } でプライバシーを確保
+spotlight-public-wifi-vpn-header = 公衆 Wi-Fi を利用中のようです
+spotlight-public-wifi-vpn-body = 現在地や閲覧履歴を隠すために、仮想プライベートネットワーク (VPN) の利用をご検討ください。空港やカフェなどの公共の場所で安全にウェブを閲覧するのに役立ちます。
+spotlight-public-wifi-vpn-primary-button = { -mozilla-vpn-brand-name } でプライバシーを保護
   .accesskey = S
 spotlight-public-wifi-vpn-link = 後で
   .accesskey = N
@@ -165,8 +165,8 @@ spotlight-pin-secondary-button = 後で
 ## The button labels are fitted into narrow fixed-width buttons by
 ## Windows and therefore must be as narrow as possible.
 
-mr2022-background-update-toast-title = 新しい { -brand-short-name }。わずかなトラッカーで、よりプライベートに。妥協はありません。
-mr2022-background-update-toast-text = 最新の { -brand-short-name } を今すぐお試しください。これまでで最も強力なトラッキング防止機能にアップグレードされました。
+mr2022-background-update-toast-title = 新しい { -brand-short-name }。より少ないトラッカーで、より高いプライベートに。妥協はありません。
+mr2022-background-update-toast-text = これまでで最強のアンチトラッキング保護を備えた最新の { -brand-short-name } を今すぐお試しください。
 
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it
@@ -204,19 +204,19 @@ set-default-pdf-handler-primary = 了解しました
 # where to place your signature.
 # If this expression doesn’t have a direct translation, please
 # translate this alternative string: "Add your signature anywhere!"
-annotations-default-pdf-handler-headline = 好きな場所に署名を追加しましょう！
+annotations-default-pdf-handler-headline = 好きな場所に署名を追加しましょう!
 
 # “Go-to” is an idiomatic English expression referring to something that is used often.
-annotations-default-pdf-handler-body = 署名を手書き、入力、またはアップロードして、正確に好きな場所に配置できます。次回の使用のために、よく使う署名を保存できます.
+annotations-default-pdf-handler-body = 署名を描画、入力、またはアップロードして、好きな場所に配置しましょう。よく使う署名は保存しておけば次回からすぐに使えます。
 annotations-make-default-pdf-handler-title = { -brand-short-name } を既定の PDF エディターにしますか?
-annotations-make-default-pdf-handler-subtitle = PDF を開くたびに、当社のツールにアクセスできるようになります.
+annotations-make-default-pdf-handler-subtitle = PDF を開くたびに便利なツールを利用できます。
 annotations-make-default-pdf-primary-cta-label = 既定に設定
 annotations-make-default-pdf-next-label = 次へ
 
 ## FxA sync CFR
 
-fxa-sync-cfr-header = 将来的に新しいデバイスを使う予定はありますか?
-fxa-sync-cfr-body = 新しい { -brand-product-name } ブラウザーを開くたびに、最新のブックマーク、パスワード、タブが同期されるようにしましょう。
+fxa-sync-cfr-header = 新しいデバイスの予定はありますか?
+fxa-sync-cfr-body = 新しい { -brand-product-name } ブラウザーを開いたとき、いつでも最新のブックマーク、パスワード、タブを引き継げるようにしましょう。
 fxa-sync-cfr-primary = さらに詳しく
   .accesskey = L
 fxa-sync-cfr-secondary = 後で知らせる
@@ -228,7 +228,7 @@ device-migration-fxa-spotlight-heavy-user-header = データのバックアッ�
 device-migration-fxa-spotlight-heavy-user-body = ブックマークやパスワードなどの重要な情報がすべてのデバイスで更新され、保護されていることを確認してください。
 device-migration-fxa-spotlight-heavy-user-primary-button = 始めましょう
 
-device-migration-fxa-spotlight-older-device-header = { -brand-product-name } による安心
+device-migration-fxa-spotlight-older-device-header = { -brand-product-name } による安心の保護
 device-migration-fxa-spotlight-older-device-body = アカウントにより接続された、あらゆるデバイス上で重要な情報が常に最新の状態に保たれ、保護されます。
 device-migration-fxa-spotlight-older-device-primary-button = アカウントを作成する
 
@@ -243,9 +243,9 @@ device-migration-fxa-spotlight-sync-primary-button = 今すぐ始める
 ## Set as Default PDF Reader Infobar
 
 # The question portion of the following message should have the <strong> and </strong> tags surrounding it.
-pdf-default-notification-message = <strong>{ -brand-short-name } を既定の PDF リーダーにしますか?</strong> { -brand-short-name } を使用して、コンピューターに保存されている PDF を読んだり編集したりできます。
+pdf-default-notification-message = <strong>{ -brand-short-name } を既定の PDF リーダーにしますか?</strong> コンピューターに保存された PDF の閲覧や編集に { -brand-short-name } を使用できます。
 pdf-default-notification-set-default-button =
-    .label = デフォルトとして設定
+    .label = 既定として設定
 pdf-default-notification-decline-button =
     .label = 今はしない
 
@@ -269,7 +269,7 @@ launch-on-login-autostart-infobar-turn-off-button = 無効にする
 # In English, this is a figure of speech meaning 'stop something from following you'.
 # If the localization of this message is challenging, consider using a simplified
 # alternative as a reference for translation: 'Keep unwanted trackers away'.
-tail-fox-spotlight-title = 面倒なトラッカーをブロック
+tail-fox-spotlight-title = 厄介なトラッカーを遠ざけよう
 tail-fox-spotlight-subtitle = 迷惑な広告トラッカーにさようなら。もっと安全で高速なインターネット体験を。
 tail-fox-spotlight-primary-button = リンクを { -brand-short-name } で開く
 tail-fox-spotlight-secondary-button = 今はしない
@@ -294,8 +294,8 @@ root-certificate-succession-infobar-secondary-button =
 
 ## Root Certificate Succession Windows Background Notification
 
-root-certificate-windows-background-notification-title = 重要な { -brand-short-name } の重要な更新が行われいません
-root-certificate-windows-background-notification-subtitle = 更新しないと、ブラウザーの一部がすぐに動作しなくなります。今すぐに最新の保護機能と機能を入手しましょう。
+root-certificate-windows-background-notification-title = { -brand-short-name } の重要な更新が行われいません
+root-certificate-windows-background-notification-subtitle = 更新を行わないと、まもなくブラウザーの一部機能が動作しなくなります。最新の保護機能や新機能を利用するために、今すぐ更新しましょう。
 root-certificate-windows-background-notification-learn-more-button = さらに詳しく
 root-certificate-windows-background-notification-update-button = { -brand-short-name } を更新
 
@@ -305,8 +305,8 @@ fxa-menu-message-close-button =
     .title = 閉じる
     .aria-label = メッセージを閉じる
 
-fxa-menu-message-sign-up-button = サインアップ
-fxa-menu-message-sign-in-button = サインイン
+fxa-menu-message-sign-up-button = 登録
+fxa-menu-message-sign-in-button = ログイン
 fxa-menu-message-sync-button = 同期を開始
 
 fxa-menu-message-sync-devices-primary-text = すべてのデバイスと同期
@@ -529,7 +529,7 @@ restore-session-startup-suggestion-button = 方法を確認
 ## is shown in a row with its name, web address and an “Add” button.
 
 taskbar-tabs-spotlight-title = お気に入りのサイトをアプリのように開きます
-taskbar-tabs-spotlight-subtitle =  ワンクリックで、よく使うサイトを { -brand-short-name } の保護機能が適用された専用ウィンドウで開く。
+taskbar-tabs-spotlight-subtitle = ワンクリックで、よく使うサイトを { -brand-short-name } の保護機能が適用された専用ウィンドウで開く。
 # Heading above the list of suggested websites.
 taskbar-tabs-spotlight-sites-heading = タスクバーに追加するサイトを選択
 # Button shown in each row of the list of websites. Clicking it adds the
