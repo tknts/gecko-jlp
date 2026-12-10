@@ -2,11 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
-downloads-window =
-  .title = ダウンロード
+about-downloads-title = ダウンロード
 downloads-panel =
   .aria-label = ダウンロード
 
@@ -80,10 +79,10 @@ downloads-cmd-show-panel-2 =
       [macos] Finder に表示
      *[other] フォルダーで表示
   }
-downloads-cmd-show-description-2 =
-  .value = { PLATFORM() ->
-      [macos] Finder に表示
-     *[other] フォルダーで表示
+downloads-cmd-show-description-3 =
+  { PLATFORM() ->
+      [macos] Finder に表示します
+     *[other] フォルダーで表示します
   }
 
 downloads-cmd-retry =
@@ -141,13 +140,11 @@ downloads-cmd-choose-open-panel =
 
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
-downloads-show-more-information =
-    .value = 詳細な情報を表示
+downloads-show-more-information-2 = 詳細な情報を表示
 
 # Displayed when hovering a complete download, indicates that it's possible to
 # open the file using an app available in the system.
-downloads-open-file =
-    .value = 開く
+downloads-open-file-2 = 開く
 
 ## Displayed when the user clicked on a download in process. Indicates that the
 ## downloading file will be opened after certain amount of time using an app
@@ -157,30 +154,22 @@ downloads-open-file =
 ##   $seconds (number) - Amount of seconds left till the file opens.
 ##   $minutes (number) - Amount of minutes till the file opens.
 
-downloading-file-opens-in-hours-and-minutes-2 =
-  .value = { $hours }時間 { $minutes }分後に開きます…
-downloading-file-opens-in-minutes-2 =
-  .value = { $minutes }分後に開きます…
-downloading-file-opens-in-minutes-and-seconds-2 =
-  .value = { $minutes }分 { $seconds }秒後に開きます…
-downloading-file-opens-in-seconds-2 =
-  .value = { $seconds }秒後で開きます…
-downloading-file-opens-in-some-time-2 =
-  .value = 完了したら開きます…
-downloading-file-click-to-open =
-  .value = 完了したら開く
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }時間 { $minutes }分後に開きます…
+downloading-file-opens-in-minutes-3 = { $minutes }分後に開きます…
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }分 { $seconds }秒後に開きます…
+downloading-file-opens-in-seconds-3 = { $seconds }秒後に開きます…
+downloading-file-opens-in-some-time-3 = 完了時に開きます…
+downloading-file-click-to-open-2 = 完了時に開く
 
 ##
 
 # Displayed when hovering a download which is able to be retried by users,
 # indicates that it's possible to download this file again.
-downloads-retry-download =
-    .value = もう一度ダウンロード
+downloads-retry-download-2 = もう一度ダウンロード
 
 # Displayed when hovering a download which is able to be cancelled by users,
 # indicates that it's possible to cancel and stop the download.
-downloads-cancel-download =
-    .value = ダウンロードをキャンセル
+downloads-cancel-download-2 = ダウンロードをキャンセル
 
 # This string is shown at the bottom of the Downloads Panel when all the
 # downloads fit in the available space, or when there are no downloads in

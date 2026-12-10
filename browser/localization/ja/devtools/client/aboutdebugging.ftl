@@ -152,7 +152,7 @@ about-debugging-setup-usb-step-enable-debug-firefox2 = Android デバイス上�
 about-debugging-setup-usb-step-plug-device = Android デバイスをコンピュータに接続します。
 
 # Text shown in the USB section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
 about-debugging-setup-usb-troubleshoot = USB デバイスへの接続に問題がありますか? <a>トラブルシューティング</a>
 
 # Network section of the Setup page
@@ -160,7 +160,7 @@ about-debugging-setup-network =
   .title = ネットワーク ロケーション
 
 # Text shown in the Network section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-over-the-network
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-over-the-network
 about-debugging-setup-network-troubleshoot = ネットワークロケーション経由の接続に問題がありますか? <a>トラブルシューティング</a>
 
 # Text of a button displayed after the network locations "Host" input.
@@ -179,7 +179,7 @@ about-debugging-network-locations-remove-button = 削除
 # Text used as error message if the format of the input value was invalid in the network locations form of the Setup page.
 # Variables:
 #   $host-value (string) - The input value submitted by the user in the network locations form
-about-debugging-network-location-form-invalid = 無効なホスト “{ $host-value }” です。期待される形式は “hostname:portnumber”です。
+about-debugging-network-location-form-invalid = 無効なホスト “{ $host-value }” です。期待される形式は “hostname:portnumber” です。
 
 # Text used as error message if the input value was already registered in the network locations form of the Setup page.
 # Variables:
@@ -225,11 +225,11 @@ about-debugging-runtime-profile-button2 = パフォーマンスをプロファ�
 
 # This string is displayed in the runtime page if the current configuration of the
 # target runtime is incompatible with service workers. "Learn more" points to:
-# https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible
+# https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible
 about-debugging-runtime-service-workers-not-compatible = お使いのブラウザ設定は Service Worker と互換性がありません。<a>詳細はこちら</a>
 
 # This string is displayed in the runtime page if the remote browser version is too old.
-# "Troubleshooting" link points to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/
+# "Troubleshooting" link points to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/
 # { $runtimeVersion } is the version of the remote browser (for instance "67.0a1")
 # { $minVersion } is the minimum version that is compatible with the current Firefox instance (same format)
 about-debugging-browser-version-too-old = 接続されたブラウザのバージョンが古くなっています ({ $runtimeVersion })。サポートされる最小バージョンは ({ $minVersion }) です。これはサポートされていない構成であり、[開発者ツール] が正常に動作しない原因になります。接続されたブラウザを更新してください。<a>トラブルシューティング</a>

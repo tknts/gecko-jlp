@@ -24,8 +24,8 @@ autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } が保�
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } が保存された支払い方法情報を削除しようとしています。
 
 # The button leads users to Form Autofill browser preferences.
-credit-card-doorhanger-options-button =
-    .title = フォームの自動入力のオプション
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = フォーム自動補完のオプション
 
 ## The credit card capture doorhanger
 
@@ -76,7 +76,7 @@ credit-card-capture-update-button =
 ## Used on the doorhanger when a saved card is submitted with changed details
 ## and security codes can be saved.
 
-credit-card-update-payment-method-doorhanger-header = 支払い方法を更新しますか?
+credit-card-update-saved-payment-method-doorhanger-header = 保存されている支払い方法を更新しますか?
 # Saves the submitted details as a new payment method instead of updating
 # the saved one.
 credit-card-capture-save-as-new-payment-method-button =

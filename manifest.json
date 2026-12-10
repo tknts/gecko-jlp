@@ -10,10 +10,10 @@
   },
   "name": "Language: Japanese (JP)",
   "description": "Unofficial Nightly Language Pack for Japanese (JP) (ja)",
-  "version": "164.0.20261207.214853",
+  "version": "164.0.20261209.191449",
   "languages": {
     "ja": {
-      "version": "20261207214853",
+      "version": "20261209191449",
       "chrome_resources": {
         "app-marketplace-icons": "browser/chrome/browser/locale/ja/app-marketplace-icons/",
         "branding": "browser/chrome/ja/locale/branding/",

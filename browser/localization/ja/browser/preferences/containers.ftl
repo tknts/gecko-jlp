@@ -29,6 +29,8 @@ containers-dialog2 =
 
 containers-site-window =
     .title = ウェブサイトの追加
+containers-site-window-edit =
+    .title = ウェブサイトの編集
 
 containers-site-label =
     .label = ウェブサイト
@@ -36,6 +38,10 @@ containers-site-label =
 
 containers-site-container-label =
     .label = コンテナ
+
+containers-site-include-subdomains =
+    .label = サブドメインを含める
+    .description = 例: blog.mozilla.org
 
 containers-site-dialog =
     .buttonlabelaccept = 保存

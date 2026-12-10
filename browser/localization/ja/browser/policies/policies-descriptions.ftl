@@ -147,6 +147,12 @@ policy-EncryptedMediaExtensions = Encrypted Media Extensions の使用を切り�
 
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = 指定のドメイン上で特定のファイル形式の拡張子に基づくダウンロードの警告を無効にします。
 
+policy-ExtensionInstallAllowlist = 拡張機能インストールブロックリストで “*” によりすべての拡張機能がブロックされている状態から、例外として許可する拡張機能 ID です。
+
+policy-ExtensionInstallBlocklist = インストールを禁止する拡張機能 ID です。“*” を使用するとすべての拡張機能がブロックされます。
+
+policy-ExtensionInstallForcelist = 自動的にインストールされ、無効化や削除ができない拡張機能 ID です。
+
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

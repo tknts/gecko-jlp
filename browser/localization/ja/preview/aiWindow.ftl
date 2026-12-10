@@ -399,17 +399,6 @@ tab-context-create-aitab =
 tab-group-editor-action-create-aitab =
     .label = { -smart-page-brand-name } を作成
 
-# Chat message that starts the conversation created by a "Create Smart Page" menu
-# entry, written in the user's voice. The URLs of the chosen tabs are appended
-# on the lines below it.
-# Variables:
-#   $tabCount (Number) - How many tabs the page is built from.
-ai-tab-create-page-prompt =
-    { $tabCount ->
-        [one] このタブから { -smart-page-brand-name } を作成:
-       *[other] これらのタブから { -smart-page-brand-name } を作成:
-    }
-
 # A rating cell in a generated table, for example "4.5 / 5". Both numbers
 # arrive already formatted for the locale.
 # Variables:
@@ -433,6 +422,11 @@ smartbar-command-watch-description = ページの変更時に通知を受け取�
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = その他の種類のタスクもまもなく追加されます
+# Comma separated list of keywords that start the research command, which
+# researches a topic the user types after it. Follows the same rules as
+# smartbar-command-watch-keywords, with "research" as the English keyword.
+smartbar-command-research-keywords = research
+smartbar-command-research-description = 選択肢を比較し、情報源付きのレポートを作成します
 
 ## Smart Page generated pages
 
@@ -479,6 +473,20 @@ smartwindow-aitab-open-current =
     .label = ここで開く
 # "Open in new tab" opens a new browser tab with the AITab url in it
 smartwindow-aitab-open-new =
+    .label = 新しいタブで開く
+
+# When the user asked for a Smart Page, this is displayed on the tab while
+# the Smart Page is created.
+smartwindow-aitab-creating-notification = ページを作成しています。準備ができたらお知らせします。
+smartwindow-aitab-creating-notification-stop =
+    .label = 停止
+# Replaces the infobar above once the page has been created.
+# Variables:
+#   $title (String) - The title of the created page.
+smartwindow-aitab-ready-notification = { $title } の準備ができました
+smartwindow-aitab-ready-notification-open-current =
+    .label = このタブで開く
+smartwindow-aitab-ready-notification-open-new =
     .label = 新しいタブで開く
 
 smartwindow-aitab-response-card-title = { -smart-page-brand-name } の準備ができました

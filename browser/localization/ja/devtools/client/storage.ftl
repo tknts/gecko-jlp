@@ -11,27 +11,27 @@ storage-filter-key = CmdOrCtrl+F
 storage-table-empty-text = 選択されたホストにデータはありません
 
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = ホストを選択して Cookie を表示および編集します。<a data-l10n-name="learn-more-link">詳細</a>
 
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = ホストを選択してローカルストレージを表示および編集します。<a data-l10n-name="learn-more-link">詳細</a>
 
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = ホストを選択してセッションストレージを表示および編集します。<a data-l10n-name="learn-more-link">詳細</a>
 
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = データベースを選択して IndexedDB エントリを表示および削除します。<a data-l10n-name="learn-more-link">詳細</a>
 
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = ストレージを選択してキャッシュストレージのエントリを表示および削除します。<a data-l10n-name="learn-more-link">詳細</a>
 
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = ホストを選択して拡張機能ストレージを表示および編集します。<a data-l10n-name="learn-more-link">詳細</a>
 
 # Placeholder for the searchbox that allows you to filter the table items

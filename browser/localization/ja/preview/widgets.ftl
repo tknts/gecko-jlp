@@ -19,6 +19,12 @@ preferences-ai-controls-custom-widgets-group =
     .label = カスタムウィジェット
     .description = ホームページやサイドバーに追加するウィジェットを作成します。プロンプト、ウィジェット、ウィジェットデータは保存されません。
 
+# Badge next to the "Custom widgets" heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. "LABS" is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+
 # Label of the dropdown in the AI controls section of Settings that makes
 # custom widgets available, enabled or blocked.
 preferences-ai-controls-custom-widgets-control =
@@ -84,6 +90,22 @@ widget-studio-menu-share-feedback = フィードバックを送信
 # Opens the support page about custom widgets.
 widget-studio-menu-about = カスタムウィジェットについて
 
+## Picker at the top of the widgets sidebar, which switches between all widgets
+## and only the widgets on the homepage. The empty-state messages show when the
+## chosen list has no widgets.
+
+# Accessible name of the picker, which has no visible label.
+widget-studio-view-picker =
+  .aria-label = 表示するウィジェット
+widget-studio-view-all =
+  .label = すべて
+widget-studio-view-homepage =
+  .label = ホームページ
+widget-studio-empty-title = ホームページをもっと便利に
+widget-studio-empty-description = ホームページに表示したいカスタムウィジェットを追加しましょう。
+
+##
+
 # Text field describing the widget to make.
 widget-composer-input =
   .placeholder = ウィジェットの説明を入力
@@ -99,7 +121,7 @@ widget-composer-disclaimer = ウィジェットは AI によって構築され�
 
 ## Tip shown once, above the text field for describing a widget, the first
 ## time someone types in it. It can be dismissed. The heading is followed by a
-## bulleted list (the first two messages) and a closing line.
+## bulleted list of the three messages below.
 
 widget-composer-tip =
     .heading = 詳細を指定するとより良いウィジェットになります
@@ -119,26 +141,14 @@ widget-composer-examples-intro = これらの例から始めるか、独自の�
 ## button is pressed, so it is the full prompt for the widget.
 
 widget-composer-example-plants =
-  .label = 水やりスケジュール
-  .prompt = 植物のリスト、それぞれの水やりの頻度、今日水やりを終えた植物にチェックを入れられる水やりスケジュールを作成してください。
-widget-composer-example-fitness =
-  .label = 毎日のフィットネストラッカー
-  .prompt = ワークアウトの種類と毎日の時間を記録し、週の合計を確認できる毎日のフィットネストラッカーを作成してください。
-widget-composer-example-trivia =
-  .label = 映画トリビアクイズ
-  .prompt = 4択の問題を10問、現在のスコア、毎回新しい問題のセットが出題される映画トリビアクイズを作成してください。
+  .label = 植物の水やりスケジュール
+  .prompt = モンステラ（7 日ごと）、バジル（2 日ごと）、サボテン（3 週間ごと）の今日水やりが必要な 3 種類の植物から始まる、植物の水やりスケジュールを作成してください。植物の追加、編集、削除や、水やりした植物のチェックができます。
 widget-composer-example-books =
   .label = 読書記録
-  .prompt = タイトルを追加し、現在のページを追跡し、星評価をつけて読了した本にマークを付けられる読書記録を作成してください。
-widget-composer-example-recipe =
-  .label = レシピ分量計算ツール
-  .prompt = 材料と分量を入力し、必要な分量を選択すると、それに応じて分量が調整されるレシピ分量計算ツールを作成してください。
-widget-composer-example-packing =
-  .label = 持ち物チェックリスト
-  .prompt = 衣類、洗面用具、書類のセクションがあり、アイテムを追加してチェックを入れられる旅行用の持ち物チェックリストを作成してください。
+  .prompt = 「高慢と偏見」（全 432 ページ中 120 ページ）と、5 つ星で読み終えた「ホビット」から始まる読書記録を作成してください。本の追加、編集、削除、ページの更新、読み終えた本の評価ができます。
 widget-composer-example-word =
   .label = きょうの単語
-  .prompt = 毎日新しい単語とその意味、例文を表示するきょうの単語ウィジェットを作成してください。
+  .prompt = 30 語の組み込みリストから毎日新しい単語を 1 つ選び、その意味と例文を表示し、過去 1 週間の単語に戻るための矢印が付いた、きょうの単語ウィジェットを作成してください。
 
 ##
 
@@ -251,3 +261,9 @@ widget-studio-sign-in-calendar-title =
     }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = 今月
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = ウィジェットを作成または編集するには、再度ログインしてください。

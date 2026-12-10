@@ -1183,13 +1183,18 @@ containers-sites-add-button =
     .label = ウェブサイトを追加
     .accesskey = w
 
-# The dropdown that picks which container a site opens in.
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = サブドメインを含める
+
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
-containers-site-container-select = { $site } のコンテナ
-
-containers-site-remove-button =
-    .title = 削除
+containers-site-edit-button =
+    .title = { $site } の編集
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = { $site } の削除
 
 ## Account and sync
 
@@ -1794,18 +1799,53 @@ notifications-list-header-state = 通知を許可
 notifications-list-header-empty =
     .label = ウェブサイト
 
-# Read-only state shown on each row of the website notifications list, in the
-# column headed "Allow notifications". "Always" is used where notifications can
-# also be delivered while Firefox is closed.
-notifications-state-always = 常に許可
-# Read-only state shown on each row of the website notifications list, in the
-# column headed "Allow notifications". "Allow" is used where notifications
-# cannot be delivered while Firefox is closed.
-notifications-state-allow = 許可
-# Read-only state shown on each row of the website notifications list, in the
-# column headed "Allow notifications", for websites blocked from sending
-# notifications.
-notifications-state-never = 許可しない
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } の通知
+
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .title = 削除
+    .aria-label = { $site } を削除
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = 常に許可
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = { -brand-short-name } の起動中のみ許可
+notifications-option-never =
+    .label = 許可しない
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = 許可
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } の設定を常に常に許可に変更しました
+notifications-announce-allow = { $site } の設定を許可に変更しました
+notifications-announce-when-open = { $site } の設定を { -brand-short-name } の起動中のみ許可に変更しました
+notifications-announce-never = { $site } の設定を許可しないに変更しました
+notifications-announce-removed = { $site } を削除しました
+
+## Privacy Section - Permissions
 
 # Shown as a row under the list header when no website has a stored
 # notification decision.

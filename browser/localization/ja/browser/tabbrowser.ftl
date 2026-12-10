@@ -151,10 +151,16 @@ tabbrowser-confirm-caretbrowsing-checkbox = 次回からこのダイアログ �
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-all-duplicate-tabs-title = 重複したタブを閉じますか?
-tabbrowser-confirm-close-all-duplicate-tabs-text = このウィンドウ内の重複したタブは閉じられます。最後にアクティブだったタブは開いたままになります。
+tabbrowser-confirm-close-all-duplicate-tabs-title = 重複するタブを閉じますか?
+tabbrowser-confirm-close-all-duplicate-tabs-text = このウインドウにある重複したタブを閉じます。最後にアクティブだったタブはそのまま残ります。
 
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = タブを閉じる
+
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = このページを表示するには、{ -brand-short-name } が以前に行った操作 (検索や注文の確認など) を再度実行するための情報を送信する必要があります。
+tabbrowser-confirm-repost-resend-button = 再送信
 
 ##
 
@@ -480,6 +486,10 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = 続きを読む
 tab-note-panel-add-note-new-badge =
     .label = 新しい機能
+
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = このタブは共有されています
 
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.

@@ -379,6 +379,7 @@ sandbox-proc-type-content = コンテンツ
 sandbox-proc-type-file = ファイルコンテンツ
 sandbox-proc-type-media-plugin = メディアプラグイン
 sandbox-proc-type-data-decoder = データデコーダー
+sandbox-proc-type-utility = ユーティリティ
 
 startup-cache-title = 起動時キャッシュ
 startup-cache-disk-cache-path = ディスク キャッシュのパス

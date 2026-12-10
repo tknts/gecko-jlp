@@ -80,6 +80,10 @@ neterror-search-cta-learn-more = さらに詳しく
 
 neterror-pref-reset = ネットワークのセキュリティ設定が原因である可能性があります。初期設定に戻しますか？
 
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } はこのアドレスを開けません。
+
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
 ## session keys that can be used to decrypt encrypted network traffic.
@@ -87,6 +91,68 @@ neterror-pref-reset = ネットワークのセキュリティ設定が原因で�
 neterror-sslkeylogging-warning =
     .heading = この接続はプライベートではありません
     .message = アプリまたはサービスがこのサイトとの暗号化されたトラフィックを閲覧できる可能性があります。
+
+# The neterror-short-desc-* messages use generic wording, since they're shared
+# by all applications. Applications can show their own messages instead (see
+# toolkit/content/neterror/aboutNetErrorAppConfig.mjs): Firefox does this in
+# browser/locales/en-US/browser/aboutNetError.ftl.
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = URL が正しいか確認して再度お試しください。
+neterror-short-desc-redirect-loop = この URL のリダイレクト制限回数を超えました。要求されたページを読み込めません。ブロックされている Cookie が原因である可能性があります。
+neterror-short-desc-client-socket-misconfiguration = クライアントの設定が間違っているため、サーバーとの通信方法が分かりません。
+neterror-short-desc-net-reset = ドキュメントにデータが含まれていません。
+neterror-short-desc-not-cached = このドキュメントはすでに利用できません。
+neterror-short-desc-net-offline = オフライン状態ではこのドキュメントを表示できません。オンラインにするには、[ファイル] メニューの [オフライン作業] のチェックを外してください。
+neterror-short-desc-is-printing = 印刷中または印刷プレビュー表示中はドキュメントを変更できません。
+neterror-short-desc-proxy-resolve-failure = 設定したプロキシーサーバーが見つかりません。プロキシーの設定を確認して再度お試しください。
+neterror-short-desc-proxy-connect-failure = 設定したプロキシーサーバーへの接続が拒否されました。プロキシーの設定を確認して再度お試しください。
+neterror-short-desc-unsafe-content-type = 表示しようとしているページは、安全に開くことができないファイル形式が含まれているため表示できません。この問題についてウェブサイトの管理者にお問い合わせください。
+neterror-short-desc-addon-blocked = お客様の安全のためサイトがブロックされました。
+neterror-short-desc-csp-blocked = このページには、このような方法での読み込みを禁止するコンテンツセキュリティポリシーがあります。
+neterror-short-desc-xfo-blocked = このページには、このコンテキストでの読み込みを禁止する X-Frame-Options ポリシーがあります。
+neterror-short-desc-inadequate-security = ウェブサイトが不適切なセキュリティレベルでのネゴシエーションを試みました。
+neterror-short-desc-network-protocol-error = { -brand-short-name } で修復不可能なネットワークプロトコル違反が発生しました。
+neterror-short-desc-http-auth-scheme-disabled = サイトから要求された認証方式は接続設定によって無効化されています。
+neterror-short-desc-basic-http-auth-disabled = サイトを装った第三者があなたの情報を盗み出そうとしている可能性があります。接続設定が正しく行われていない可能性もあります。
+neterror-short-desc-denied-port-access = セキュリティ上の理由により、指定されたポート番号へのアクセスは無効化されています。
+neterror-short-desc-coop-coep = セキュリティ設定が前のページと一致しないため、このページは読み込まれませんでした。
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ファイル ({ $url }) が見つかりません。場所を確認して再度お試しください。
+neterror-short-desc-file-access-denied = { $url } のファイルを読み込めません。
+neterror-short-desc-http-error-page = { $url } からエラーが返されました。
+neterror-short-desc-server-error = { $url } に一時的な問題が発生しているか、移動した可能性があります。
+neterror-short-desc-corrupted-content = { $url } のサイトで修復不可能なネットワークプロトコル違反が発生しました。
+neterror-short-desc-invalid-header-value = { $url } から、ウェブセキュリティ標準で許可されていない空の文字を含むヘッダーが返されました。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } が見つかりません。名前を確認して再度お試しください。
+neterror-short-desc-net-timeout = { $hostname } への接続試行がタイムアウトしました。
+neterror-short-desc-malware-blocked = { $hostname } のサイトは攻撃サイトとして報告されており、セキュリティ設定に基づいてブロックされました。
+neterror-short-desc-harmful-blocked = { $hostname } のサイトは潜在的に有害なサイトとして報告されており、セキュリティ設定に基づいてブロックされました。
+neterror-short-desc-unwanted-blocked = { $hostname } のサイトは望ましくないソフトウェアを配信しているとして報告されており、セキュリティ設定に基づいてブロックされました。
+neterror-short-desc-deceptive-blocked = { $hostname } のこのウェブページは詐欺サイトとして報告されており、セキュリティ設定に基づいてブロックされました。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } への接続が拒否されました。
+neterror-short-desc-net-interrupt = { $hostAndPort } への接続が予期せぬ形で切断されました。一部のデータが転送されている可能性があります。
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = 次のいずれか ({ $protocols }) は登録されていないプロトコルであるか、このコンテキストでは許可されていません。
 
 ## Specific error messages
 
