@@ -21,6 +21,7 @@ about-logging-copy-as-url = 現在の設定を URL としてコピーします
 about-logging-url-copied = ログの設定をプリセット URL としてクリップボードにコピーします
 about-logging-buttons-disabled = 環境変数によって構成されたロギングでは、動的構成は使用できません。
 about-logging-some-elements-disabled = URL 経由で構成されたロギングでは、一部の構成オプションは使用できません
+about-logging-log-modules-required = ログのプリセットを選択するか、ログモジュールを入力してログ記録を開始してください。
 about-logging-info = 情報:
 about-logging-log-modules-selection = ログモジュールの選択
 about-logging-new-log-modules = 新しいログモジュール:

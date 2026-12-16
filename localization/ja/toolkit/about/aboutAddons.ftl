@@ -22,21 +22,6 @@ list-empty-get-language-packs-message =
 
 ##
 
-list-empty-installed =
-    .value = この種類のアドオンはインストールされていません
-
-list-empty-available-updates =
-    .value = 更新は見つかりませんでした
-
-list-empty-recent-updates =
-    .value = 最近更新されたアドオンはありません
-
-list-empty-find-updates =
-    .label = 更新を確認
-
-list-empty-button =
-    .label = アドオンについてさらに詳しく
-
 help-button = アドオンのサポート
 sidebar-help-button-title =
     .title = アドオンのサポート
@@ -44,18 +29,6 @@ sidebar-help-button-title =
 addons-settings-button = { -brand-short-name } の設定
 sidebar-settings-button-title =
     .title = { -brand-short-name } の設定
-
-show-unsigned-extensions-button =
-    .label = 一部の拡張機能を検証できませんでした
-
-show-all-extensions-button =
-    .label = すべての拡張機能を表示
-
-detail-version =
-    .label = バージョン
-
-detail-last-updated =
-    .label = 最終更新
 
 addon-detail-description-expand = もっと表示
 addon-detail-description-collapse = 表示を減らす
@@ -65,21 +38,6 @@ detail-contributions-description = このアドオンの開発者は少額の寄
 detail-contributions-button = 寄付
     .title = このアドオン開発への寄付
     .accesskey = C
-
-detail-update-type =
-    .value = 自動更新
-
-detail-update-default =
-    .label = 既定
-    .tooltiptext = 自動更新が既定の場合のみ、自動的にインストールします
-
-detail-update-automatic =
-    .label = オン
-    .tooltiptext = 更新を自動的にインストールします
-
-detail-update-manual =
-    .label = オフ
-    .tooltiptext = 更新を手動でインストールします
 
 # Used as a description for the option to allow or block an add-on in private windows.
 detail-private-browsing-label = プライベートウィンドウでの実行
@@ -92,85 +50,6 @@ detail-private-disallowed-description2 = この拡張機能はプライベート
 # Some special add-ons are privileged, run in private windows automatically, and this permission can't be revoked
 detail-private-required-label = プライベートウィンドウへのアクセスが必要です
 detail-private-required-description2 = この拡張機能はプライベートブラウジング中にユーザーのオンラインアクティビティにアクセスできます。<a data-l10n-name="learn-more">さらに詳しく</a>
-
-detail-private-browsing-on =
-    .label = 許可する
-    .tooltiptext = プライベートブラウジングモードでも有効にします
-
-detail-private-browsing-off =
-    .label = 許可しない
-    .tooltiptext = プライベートブラウジングモードでは無効にします
-
-detail-home =
-    .label = ホームページ
-
-detail-home-value =
-    .value = { detail-home.label }
-
-detail-repository =
-    .label = アドオンのプロファイル
-
-detail-repository-value =
-    .value = { detail-repository.label }
-
-detail-check-for-updates =
-    .label = 更新を確認
-    .accesskey = U
-    .tooltiptext = このアドオンの更新を確認します
-
-detail-show-preferences =
-    .label =
-        { PLATFORM() ->
-            [windows] オプション
-           *[other] 設定
-        }
-    .accesskey =
-        { PLATFORM() ->
-            [windows] O
-           *[other] P
-        }
-    .tooltiptext =
-        { PLATFORM() ->
-            [windows] このアドオンの設定を変更します
-           *[other] このアドオンの設定を変更します
-        }
-
-detail-rating =
-    .value = 評価
-
-addon-restart-now =
-    .label = 今すぐ再起動する
-
-disabled-unsigned-heading =
-    .value = 一部のアドオンが無効化されています
-
-disabled-unsigned-description =
-    次のアドオンは { -brand-short-name } での使用が検証されていません。
-    <label data-l10n-name="find-addons">代わりのアドオンを探す</label> か、検証されたアドオンを入手できるように開発者に依頼してください。
-
-disabled-unsigned-learn-more = ユーザーのオンライン上の安全を保つ私たちの活動について学んでください。
-
-disabled-unsigned-devinfo =
-    アドオンの検証に興味のある開発者の方は <label data-l10n-name="learn-more">マニュアル</label> をお読みください。
-
-
-plugin-deprecation-description =
-    { -brand-short-name } によるサポートが終了したプラグインは表示されません。<label data-l10n-name="learn-more">さらに詳しく</label>
-
-legacy-warning-show-legacy = 古い形式の拡張機能を表示
-
-legacy-extensions =
-    .value = 古い形式の拡張機能
-
-legacy-extensions-description =
-    これらの拡張機能は現在の { -brand-short-name } の基準を満たさないため、無効化されています。 <label data-l10n-name="legacy-learn-more">アドオンシステムの変更についてさらに詳しく</label>
-
-private-browsing-description2 =
-    { -brand-short-name } がプライベートブラウジングでの拡張機能の動作を変更しています。
-    { -brand-short-name } に新たに追加された拡張機能はプライベートウィンドウではデフォルトで実行されません。
-    拡張機能の設定で許可しない限り、プライベートブラウジング中は拡張機能が動作せず、ユーザーのオンライン行動にもアクセスできません。
-    この変更は、ユーザーのプライベートブラウジングの秘密を守るために行われました。
-    <label data-l10n-name="private-browsing-learn-more">拡張機能の設定を管理する方法について学ぶ</label>
 
 aboutaddons-sidebar =
     .heading = アドオン
@@ -615,11 +494,6 @@ addon-data-collection-learnmore = データ収集について、さらに詳し�
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = 権限とデータ
 
-# This is a description for extension that use this AI model
-# Variables:
-#   $extensionName (String) - Name of the extension
-mlmodel-extension-label = 拡張機能 { $extensionName } によって使用されます
-
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
 mlmodel-about-inference = { -brand-short-name } は about:inference でこれを使用します
@@ -646,8 +520,6 @@ mlmodel-remove-addon-button =
 # Label for the aggregated value of all files for a model
 mlmodel-addon-detail-totalsize-label = ファイル容量
 mlmodel-addon-detail-last-used-label = 最終使用日時
-# This is a section label to describe what extensions or features use a specific local AI model
-mlmodel-addon-detail-used-by-label = 使用元
 # This is a section label to describe the link to the model card on the Hugging Face website
 mlmodel-addon-detail-model-card = モデルカード
 # This is a label for the Model Card link to Hugging face

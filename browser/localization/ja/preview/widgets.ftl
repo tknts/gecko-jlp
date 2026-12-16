@@ -70,6 +70,9 @@ widget-studio-card-menu-button =
 widget-studio-card-menu-edit = 編集
 widget-studio-card-menu-move-to-homepage = ホームページに移動
 widget-studio-card-menu-move-to-sidebar = サイドバーに移動
+widget-studio-card-menu-change-size = サイズの変更
+widget-studio-card-menu-size-medium = 中
+widget-studio-card-menu-size-large = 大
 # Opens a confirmation dialog to delete the widget.
 widget-studio-card-menu-delete = 削除
 
@@ -90,17 +93,25 @@ widget-studio-menu-share-feedback = フィードバックを送信
 # Opens the support page about custom widgets.
 widget-studio-menu-about = カスタムウィジェットについて
 
-## Picker at the top of the widgets sidebar, which switches between all widgets
-## and only the widgets on the homepage. The empty-state messages show when the
-## chosen list has no widgets.
+## Headings of the two collapsible sections of the Custom Widgets sidebar:
+## widgets that are on the homepage, and widgets that are only in the sidebar.
+## Variables:
+##   $count (Number) - Number of widgets in the section.
 
-# Accessible name of the picker, which has no visible label.
-widget-studio-view-picker =
-  .aria-label = 表示するウィジェット
-widget-studio-view-all =
-  .label = すべて
-widget-studio-view-homepage =
-  .label = ホームページ
+widget-studio-group-homepage =
+  .heading = ホームページ ({ $count })
+widget-studio-group-sidebar =
+  .heading = サイドバー ({ $count })
+
+## Shown inside the "On homepage" section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-title = ホームページを活用しましょう
+widget-studio-empty-description = ホームページに表示したいカスタムウィジェットを追加してください。
+
+## Shown inside the "In sidebar" section of the Custom Widgets sidebar when
+## the section has no widgets.
+
 widget-studio-empty-title = ホームページをもっと便利に
 widget-studio-empty-description = ホームページに表示したいカスタムウィジェットを追加しましょう。
 
@@ -142,10 +153,10 @@ widget-composer-examples-intro = これらの例から始めるか、独自の�
 
 widget-composer-example-plants =
   .label = 植物の水やりスケジュール
-  .prompt = モンステラ（7 日ごと）、バジル（2 日ごと）、サボテン（3 週間ごと）の今日水やりが必要な 3 種類の植物から始まる、植物の水やりスケジュールを作成してください。植物の追加、編集、削除や、水やりした植物のチェックができます。
+  .prompt = モンステラ (7 日ごと)、バジル (2 日ごと)、サボテン (3 週間ごと) の今日水やりが必要な 3 種類の植物から始まる、植物の水やりスケジュールを作成してください。植物の追加、編集、削除や、水やりした植物のチェックができます。
 widget-composer-example-books =
   .label = 読書記録
-  .prompt = 「高慢と偏見」（全 432 ページ中 120 ページ）と、5 つ星で読み終えた「ホビット」から始まる読書記録を作成してください。本の追加、編集、削除、ページの更新、読み終えた本の評価ができます。
+  .prompt = 「高慢と偏見」 (全 432 ページ中 120 ページ) と、5 つ星で読み終えた「ホビット」から始まる読書記録を作成してください。本の追加、編集、削除、ページの更新、読み終えた本の評価ができます。
 widget-composer-example-word =
   .label = きょうの単語
   .prompt = 30 語の組み込みリストから毎日新しい単語を 1 つ選び、その意味と例文を表示し、過去 1 週間の単語に戻るための矢印が付いた、きょうの単語ウィジェットを作成してください。
@@ -178,8 +189,13 @@ widget-placeholder-cancel-button =
 widget-placeholder-edit-button =
   .label = もう一度試す
 
-## Errors shown on the placeholder of a widget that couldn’t be created. Each
-## has a heading that says what went wrong and a message that says what to do.
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+  .label = キャンセル
+
+## Errors shown on the placeholder of a widget that couldn’t be created, or
+## above the text field for describing a widget. Each has an optional heading
+## that says what went wrong and a message that says what to do.
 
 # Custom widgets are turned off in AI Controls. “AI controls” in the heading
 # refers to the AI controls section of Settings.
@@ -200,25 +216,40 @@ widget-generation-error-service =
 
 # The account reached its daily limit.
 widget-generation-error-budget =
-    .heading = 1日のウィジェット作成上限に達しました
-    .message = 明日もう一度試してください。
+    .message = ウィジェットの1日あたりの上限に達しました。明日、再度お試しください。
 
 # Too many widgets were requested in a short time.
 widget-generation-error-rate-limit =
     .heading = ウィジェットの作成が一時停止されています
     .message = 数分後にもう一度試してください。
 
-# The network blocks the widget service.
+# The network blocks the widget service. “VPN” is a virtual private network.
 widget-generation-error-network =
     .heading = ウィジェットサービスに接続できません
-    .message = ネットワーク接続を確認してください。
+    .message = ネットワーク接続を確認するか、 VPN をオフにしてください。
+
+# The device isn’t connected to the internet.
+widget-generation-error-offline =
+    .heading = オフラインのようです
+    .message = 接続を確認してから、もう一度お試しください。
+
+# The widget couldn’t be made from the AI’s response. Sending the same request
+# again can work.
+widget-generation-error-output =
+    .heading = ウィジェットを作成できませんでした
+    .message = もう一度試すか、別の表現で説明してください。
 
 # The widget couldn’t be made from the prompt.
 widget-generation-error-generation =
     .heading = このウィジェットを作成できませんでした
     .message = 別の表現で説明するか、表示内容や動作に関する詳細を追加してもう一度試してください。
 
-# The request needs more than a widget can do, or doesn’t describe a widget.
+# The widget description is longer than the widget service accepts.
+widget-generation-error-prompt-too-long =
+    .heading = 入力された説明が長すぎます
+    .message = 説明を短くして、もう一度やり直してください。
+
+# The request needs more than a widget can do.
 widget-generation-error-unsupported =
     .heading = そのリクエストはウィジェットでは処理できません
     .message = 別のアイデアを試してください。

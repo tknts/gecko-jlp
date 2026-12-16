@@ -824,7 +824,7 @@ urlbar-result-realtime-opt-in-dismiss-all2 = これらのサジェストを表�
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = サジェストに株価を表示しない
-    .accesskey = n
+    .accesskey = o
 
 # This a11y label is read by screen readers when an item in the row is selected.
 urlbar-result-aria-group-market =
@@ -883,7 +883,7 @@ urlbar-result-dates-ends-today = { $name } · 本日終了
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = フライト状況の提案を表示しない
-    .accesskey = n
+    .accesskey = o
 
 urlbar-result-flight-status-status-ontime = 定刻通り
 urlbar-result-flight-status-status-inflight = 飛行中
@@ -936,7 +936,7 @@ urlbar-result-sports-game-date-with-time = { $date } { $time }
 urlbar-result-sports-status-live = ライブ
 urlbar-result-sports-status-final = 試合終了
 urlbar-result-menu-dont-show-sports = スポーツのサジェストを表示しない
-    .accesskey = n
+    .accesskey = o
 
 # This accessibility label is read by screen readers when an item in the row is
 # selected.

@@ -332,13 +332,6 @@ ip-protection-site-rules-delete-button =
   .title = 削除
   .aria-label = { $website } のルールを削除
 
-ip-protection-autostart =
-  .label = VPN を自動的にオンにする
-ip-protection-autostart-checkbox =
-  .label = { -brand-short-name } の起動時
-ip-protection-autostart-private-checkbox =
-  .label = プライベートウィンドウを使用している時
-
 ## IP Protection dialogs
 
 ip-protection-exceptions-dialog-window =
@@ -405,7 +398,7 @@ ip-protection-bandwidth-left-this-month-gb = 今月の残りデータ量は { $m
 # Variables
 #   $usageLeft (string) - The amount of data a user has left in a month (in GB)
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ip-protection-bandwidth-left-gb-1 = 残り <span data-l10n-name="usage">{ $usageLeft } GB</span>（{ $maxUsage } GB 中）
+ip-protection-bandwidth-left-gb-1 = 残り <span data-l10n-name="usage">{ $usageLeft } GB</span> ({ $maxUsage } GB 中)
 
 # Variables
 #   $usageLeft (number) - The amount of data a user has left in a month (in MB)

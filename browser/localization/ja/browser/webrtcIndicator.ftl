@@ -210,7 +210,6 @@ webrtc-remember-allow-checkbox = 設定を記憶する
 webrtc-remember-allow-checkbox-camera = すべてのカメラで記憶する
 webrtc-remember-allow-checkbox-microphone = すべてのマイクで記憶する
 webrtc-remember-allow-checkbox-camera-and-microphone = すべてのカメラとマイクで記憶する
-webrtc-mute-notifications-checkbox = 共有中はウェブサイトの通知を停止する
 
 webrtc-reason-for-no-permanent-allow-screen = { -brand-short-name } は、画面への永続的なアクセスを許可できません。
 webrtc-reason-for-no-permanent-allow-audio = どのタブを共有するかを確認せずに、タブの音声への永続的なアクセスを { -brand-short-name } は許可できません。

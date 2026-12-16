@@ -161,7 +161,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = { $extension } を追加しますか? この拡張機能は、{ $hostname } に次の機能を付与します:
 webext-site-perms-header-unsigned-with-perms = { $extension } を追加しますか? この拡張機能は未検証です。悪意のある拡張機能は、個人情報を盗んだり、コンピューターを危険にさらしたりする恐れがあります。ソースを信頼する場合のみ追加してください。この拡張機能は、{ $hostname } に次の権限を付与します:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI デバイスへのアクセス
 webext-site-perms-midi-sysex = SysEx をサポートする MIDI デバイスへのアクセス

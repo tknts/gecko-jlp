@@ -70,11 +70,12 @@ customkeys-reset-all-confirm-body = 作成したすべてのカスタムキー�
 customkeys-reset-all-confirm-button-confirm = デフォルトに戻す
 customkeys-reset-all-confirm-button-cancel = キャンセル
 
-# Added shortcuts:
+## Added shortcuts:
 
 customkeys-file-duplicate-tab = タブを複製
 customkeys-file-copy-tab-url = タブの URL をコピー
-customkeys-file-focus-search = 検索バーにフォーカス
+customkeys-file-unload-tab = タブをアンロード
+customkeys-file-focus-search = 検索バーへフォーカス
 
 customkeys-history-reopen-tab = 直前に閉じたタブを復元
 customkeys-history-reopen-window = 直前に閉じたウィンドウを復元

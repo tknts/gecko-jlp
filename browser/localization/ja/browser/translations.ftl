@@ -123,56 +123,6 @@ translations-panel-choose-language =
 translations-panel-restore-button =
   .label = 原文を表示
 
-## Firefox Translations language management in about:preferences.
-
-translations-manage-header = 翻訳
-translations-manage-settings-button =
-    .label = 設定…
-    .accesskey = t
-translations-manage-intro-2 = 言語とサイト翻訳の設定を行い、オフライン翻訳用にダウンロードされた言語を管理します。
-translations-manage-download-description = オフライン翻訳用の言語をダウンロードする
-translations-manage-language-download-button =
-    .label = ダウンロード
-translations-manage-language-download-all-button =
-    .label = すべてダウンロード
-    .accesskey = D
-translations-manage-language-remove-button =
-    .label = 削除
-translations-manage-language-remove-all-button =
-    .label = すべて削除
-    .accesskey = e
-translations-manage-error-download = 言語ファイルのダウンロード中に問題が発生しました。もう一度試してください。
-translations-manage-error-remove = 言語ファイルの削除中に問題が発生しました。もう一度試してください。
-translations-manage-error-list = 利用可能な翻訳言語のリストの取得に失敗しました。もう一度試してください。
-
-translations-settings-title =
-    .title = 翻訳の設定
-    .style = min-width: 36em
-translations-settings-close-key =
-    .key = w
-translations-settings-always-translate-langs-description = 以下の言語は自動的に翻訳されます
-translations-settings-never-translate-langs-description = 以下の言語は翻訳されません
-translations-settings-never-translate-sites-description = 以下のサイトでは翻訳されません
-translations-settings-languages-column =
-    .label = 言語
-translations-settings-remove-language-button =
-    .label = 言語を削除
-    .accesskey = R
-translations-settings-remove-all-languages-button =
-    .label = すべての言語を削除
-    .accesskey = e
-translations-settings-sites-column =
-    .label = ウェブサイト
-translations-settings-remove-site-button =
-    .label = サイトを削除
-    .accesskey = S
-translations-settings-remove-all-sites-button =
-    .label = すべてのサイトを削除
-    .accesskey = m
-translations-settings-close-dialog =
-    .buttonlabelaccept = 閉じる
-    .buttonaccesskeyaccept = C
-
 # Text displayed in the right-click context menu for translating
 # selected text to a yet-to-be-determined language.
 main-context-menu-translate-selection =

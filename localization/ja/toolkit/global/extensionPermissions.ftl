@@ -28,7 +28,6 @@ webext-perms-description-sessions = 最近閉じたタブを使用します
 webext-perms-description-tabs = ブラウザーのタブを使用します
 webext-perms-description-tabHide = ブラウザーのタブの表示を変更します
 webext-perms-description-topSites = ブラウザーの履歴を使用します
-webext-perms-description-trialML = デバイスに AI モデルをダウンロードして実行する
 webext-perms-description-userScripts = 未検証のサードパーティスクリプトによるデータへのアクセスを許可する
 webext-perms-description-webNavigation = ナビゲーション中にブラウザーのアクティビティにアクセスする
 

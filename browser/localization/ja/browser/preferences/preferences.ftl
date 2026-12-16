@@ -135,7 +135,7 @@ restart-later = 後で再起動
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> がこの設定を制御しています。
 
 # This string is shown to notify the user that their notifications permission
@@ -163,7 +163,7 @@ extension-controlled-enable = 拡張機能を有効にするには、<img data-l
 
 extension-controlled-enable-2 = この拡張機能を再度有効にするには、<a data-l10n-name="addons-link">[拡張機能とテーマ]</a> にアクセスしてください。
 
-# Extension Control Messages
+## Extension Control Messages
 ##
 ## These strings are used to inform the user
 ## about changes made by extensions to browser settings.
@@ -464,11 +464,7 @@ preferences-zoom-text-only =
     .accesskey = t
 
 preferences-text-zoom-override-warning2 =
-    .message =“文字のみズーム”が有効でデフォルトのズーム倍率が 100% でない場合、一部のサイトでコンテンツが正しく表示されないことがあります。
-
-language-header = 言語
-
-choose-language-description = ページの表示に使用する優先言語を選択してください
+    .message =“文字のみズーム” が有効でデフォルトのズーム倍率が 100% でない場合、一部のサイトでコンテンツが正しく表示されないことがあります。
 
 website-language-heading =
   .label = ウェブサイトの言語
@@ -500,14 +496,6 @@ website-remove-language-button =
   .aria-label = { $locale } を削除
   .title = { $locale } を削除
 
-choose-button =
-    .label = 選択…
-    .accesskey = o
-
-choose-browser-language-description = { -brand-short-name } のメニュー、メッセージ、通知の表示に使用する言語を選択してください。
-manage-browser-languages-button =
-  .label = 代替言語を設定…
-  .accesskey = l
 confirm-browser-language-change-description = これらの変更を適用するには { -brand-short-name } を再起動してください
 confirm-browser-language-change-button = 適用して再起動
 
@@ -1969,9 +1957,6 @@ addon-recommendations3 =
     .description = ブラウジング体験を向上させるための拡張機能のおすすめを表示します。
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 browsing-protection-group2 =
     .label = 詐欺コンテンツと危険なソフトウェアからの保護

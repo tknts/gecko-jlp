@@ -57,6 +57,15 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = { $method } データをコピー
     .accesskey = D
+network-request-list-copy-data-as-text =
+    .label = テキストとしてコピー
+    .accesskey = T
+network-request-list-copy-data-as-b64 =
+    .label = Base64 としてコピー
+    .accesskey = B
+network-request-list-copy-data-as-hex =
+    .label = HEX としてコピー
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
@@ -144,4 +153,3 @@ network-request-list-use-as-fetch-in-console =
 
 network-har-request-bodies-not-included = リクエストボディは含まれません。
 network-har-response-bodies-not-included = レスポンスボディは含まれません。
-

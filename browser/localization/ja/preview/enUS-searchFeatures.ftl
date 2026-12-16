@@ -18,10 +18,10 @@
 ## These strings are used as labels of menu items in the result menu.
 
 firefox-suggest-command-dont-show-mdn2 = { -mdn-brand-short-name } のサジェストを表示しない
-    .accesskey = n
-firefox-suggest-command-not-interested2 = 興味がありません
+    .accesskey = o
+
 firefox-suggest-command-dont-show-addons2 = { -brand-product-name } 拡張機能のサジェストを表示しない
-    .accesskey = n
+    .accesskey = o
 
 ## These strings are used for Yelp suggestions in the urlbar.
 
@@ -185,7 +185,7 @@ urlbar-group-temporal-seasonal =
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-temporal-seasonal = 季節に関連する検索候補を表示しない
-  .accesskey = n
+  .accesskey = o
 
 # A checkbox in the address bar settings that controls whether seasonal search
 # suggestions are shown.

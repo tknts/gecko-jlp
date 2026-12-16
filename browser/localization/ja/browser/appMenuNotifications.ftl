@@ -2,24 +2,29 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+### These notifications can appear while the user is typing. For their access keys,
+### avoid the letters your locale uses for the menubar (menubar.ftl), the find bar
+### (findbar.ftl) and location-open-shortcut-alt (browserSets.ftl), so those
+### shortcuts can't press a notification button by accident.
+
 appmenu-update-available2 =
     .label = 更新が利用できます
     .buttonlabel = 更新をダウンロード
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .secondarybuttonlabel = 後で
     .secondarybuttonaccesskey = m
 appmenu-update-available-message2 = { -brand-shorter-name } の最新バージョンをダウンロード。
 appmenu-update-manual2 =
     .label = 更新が利用できます
     .buttonlabel = ダウンロード
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .secondarybuttonlabel = 今は行わない
     .secondarybuttonaccesskey = m
 appmenu-update-manual-message2 = { -brand-shorter-name } を自動的に更新できませんでした。新しいバージョンをダウンロードしてください — 保存された情報やカスタマイズは維持されます。
 appmenu-update-unsupported2 =
     .label = 更新できませんでした
     .buttonlabel = さらに詳しく
-    .buttonaccesskey = L
+    .buttonaccesskey = r
     .secondarybuttonlabel = 閉じる
     .secondarybuttonaccesskey = m
 appmenu-update-unsupported-message2 = お使いのオペレーティングシステムでは、最新バージョンの { -brand-shorter-name } は使用できません。
@@ -67,7 +72,7 @@ appmenu-tab-hide-controlled =
     .buttonlabel = タブの非表示を維持
     .buttonaccesskey = K
     .secondarybuttonlabel =拡張機能を無効化
-    .secondarybuttonaccesskey = D
+    .secondarybuttonaccesskey = x
 
 ## Descriptions of the doorhangers shown when an extension changes a setting.
 ## The <img data-l10n-name="addon-icon"/> element is the icon of the extension.

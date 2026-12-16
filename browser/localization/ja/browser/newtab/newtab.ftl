@@ -547,12 +547,17 @@ newtab-wallpaper-firefox-sky-light = やわらかな空の下の明るい丘
 newtab-wallpaper-firefox-wrexham = 赤い背景のレクサム AFC のエンブレム
 
 ## Seasonal Firefox wallpaper descriptions used for screen readers.
-## Each description is shared by the light and dark version of the wallpaper.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
 
-newtab-wallpaper-firefox-seasonal-summer = サングラスをかけ、プールで浮き輪に浮かぶ Kit
-newtab-wallpaper-firefox-seasonal-new-year = 街のスカイラインの上に花火が打ち上がる中、パーティーホーンを鳴らす Kit
-newtab-wallpaper-firefox-seasonal-winter = ニット帽をかぶり、雪景色の中でキツネ型の雪だるまを見つめる Kit
+newtab-wallpaper-firefox-seasonal-summer-light = 昼間、サングラスをかけてプールで浮き輪に浮かぶ Kit
+newtab-wallpaper-firefox-seasonal-summer-dark = 夜間、サングラスをかけてプールで浮き輪に浮かぶ Kit
+newtab-wallpaper-firefox-seasonal-new-year-light = 明るい空の下、街のスカイラインの上に打ち上がる花火に向かってパーティーホーンを鳴らす Kit
+newtab-wallpaper-firefox-seasonal-new-year-dark = 夜空に浮かぶ街のスカイラインの上で花火が打ち上がる中、パーティーホーンを鳴らす Kit
+newtab-wallpaper-firefox-seasonal-winter-light = 昼間、ニット帽をかぶり、雪の中できつねの形をした雪だるまを見つめる Kit
+newtab-wallpaper-firefox-seasonal-winter-dark = 夜間、ニット帽をかぶり、雪の中できつねの形をした雪だるまを見つめる Kit
 
 ## Wallpaper attribution and feature highlight
 
@@ -601,36 +606,18 @@ newtab-weather-location-search-results =
 # "Current" refers to the user's physical/geographic location detected via geolocation.
 newtab-weather-change-location-search-use-current =
     .label = 現在地を使用する
-newtab-weather-menu-weather-display = 天気の表示設定
-newtab-weather-todays-forecast = 今日の予報
-newtab-weather-see-full-forecast = 詳細な予報を見る
-# Display options are:
-# - Simple: Displays a current weather condition icon and the current temperature
-# - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
-newtab-weather-menu-weather-display-option-simple = シンプル
-newtab-weather-menu-change-weather-display-simple = シンプル表示に切り替え
-newtab-weather-menu-weather-display-option-detailed = 詳細
-newtab-weather-menu-change-weather-display-detailed = 詳細表示に切り替える
-newtab-weather-menu-temperature-units = 温度の単位
-newtab-weather-menu-temperature-option-fahrenheit = 華氏
-newtab-weather-menu-temperature-option-celsius = 摂氏
+newtab-weather-todays-forecast = 本日の予報
+newtab-weather-see-full-forecast = すべての予報を見る
 newtab-weather-menu-change-temperature-units-fahrenheit = 華氏に切り替える
-newtab-weather-menu-change-temperature-units-celsius = 摂に切り替える
-newtab-weather-menu-learn-more = さらに詳しく
-newtab-weather-menu-detect-my-location = 現在地を検出
+newtab-weather-menu-change-temperature-units-celsius = 摂氏に切り替える
+newtab-weather-menu-learn-more = 詳細情報
+newtab-weather-menu-detect-my-location = 現在地を検出する
 # This message is shown if user is working offline
 newtab-weather-error-not-available = 現在、気象データは利用できません。
-newtab-weather-opt-in-see-weather = 現在地の天気予報を表示しますか？
-newtab-weather-opt-in-not-now =
-    .label = 今はしない
-newtab-weather-opt-in-yes =
-    .label = はい
 newtab-weather-opt-in-headline = お住まいの地域の天気予報を表示します
 newtab-weather-opt-in-use-location =
     .label = 現在地を使用する
 newtab-weather-opt-in-choose-location = 地域を選択
-# We'll be showing static (fake) weather data if the user has not opted in to using their location
-newtab-weather-static-city = ニューヨーク
 # "Highest" here refers to the highest temperature of the day
 newtab-weather-high =
     .aria-label = 最高気温
@@ -1554,9 +1541,10 @@ newtab-privacy-message-milestone-total =
     }
 newtab-privacy-message-milestone-total-cta = 保護状態を表示
 
-# Shown when today's blocked-tracker count reaches the display cap ("100+").
-newtab-privacy-message-daily-cap = (今日 100 個以上のトラッカーをブロックしました。) トラッカーが減れば、プライバシーが向上します。
-newtab-privacy-message-daily-cap-cta = 保護状態を表示
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = トラッカーを減らすと、プライバシーがより守られます。
+newtab-privacy-message-daily-cap-cta = 保護機能を表示
 
 # Variables:
 #   $count (number) - Consecutive days the user has had trackers blocked

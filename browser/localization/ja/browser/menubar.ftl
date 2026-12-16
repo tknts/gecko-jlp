@@ -96,6 +96,8 @@ menu-file-close =
 menu-file-close-window =
     .label = ウィンドウを閉じる
     .accesskey = d
+menu-file-close-all-windows =
+    .label = すべてのウィンドウを閉じる
 menu-file-save-page =
     .label = 名前の変更…
     .accesskey = A
@@ -135,6 +137,18 @@ menu-edit-find-again =
 menu-edit-bidi-switch-text-direction =
     .label = テキストの方向を切り替える
     .accesskey = w
+
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-find-submenu =
+    .label = 検索
+menu-edit-find-next =
+    .label = 次を検索
+menu-edit-find-previous =
+    .label = 前を検索
+menu-edit-use-selection-for-find =
+    .label = 選択範囲を検索
 
 ## View Menu
 
@@ -178,7 +192,7 @@ menu-view-page-style-no-style =
     .label = スタイルシートなし
     .accesskey = n
 menu-view-page-basic-style =
-    .label =  標準のページ スタイル
+    .label = 標準のページ スタイル
     .accesskey = B
 menu-view-repair-text-encoding =
     .label = 文字エンコーディングを修復
