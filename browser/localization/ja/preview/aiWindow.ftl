@@ -56,6 +56,51 @@ ai-tab-table-rating = { $value } / { $max }
 smartbar-command-research-keywords = research
 smartbar-command-research-description = 選択肢を比較し、情報源付きのレポートを作成します
 
+## Research in chat
+## Replies and the research card shown in the chat after the user runs the
+## research command.
+
+# Reply shown right after a research report starts, above the research card.
+smartwindow-research-chat-started = バックグラウンドで調査を開始しました。見つかった内容をレポートにまとめます。
+
+# Reply shown when the user runs the research command without a topic.
+# Variables:
+#   $command (String) - The research command as the user types it, including
+#     the leading "/". It's the first keyword from
+#     smartbar-command-research-keywords, e.g. "/research".
+smartwindow-research-chat-no-topic = { $command } の後ろに調査したい内容を入力してください。
+
+# Reply shown when too many research reports are already running. The link
+# text is the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of research reports that can run at once
+smartwindow-research-chat-limit-reached =
+    { $count ->
+        [one] 現在の上限である { $count } 件の調査レポートが実行中です。完了してからもう一度お試しください。<a data-l10n-name="tasks">about:smartwindowtasks</a> で確認できます。
+       *[other] 現在の上限である { $count } 件の調査レポートが実行中です。いずれかが完了してからもう一度お試しください。<a data-l10n-name="tasks">about:smartwindowtasks</a> で確認できます。
+    }
+
+# Reply shown when a research report couldn't start for any other reason.
+smartwindow-research-chat-failed = 調査レポートを開始できませんでした。しばらくしてからもう一度お試しください。
+
+# Label of the action log row in the research card, shown once a report has
+# started. Expanding the row lists the tab the report reads, if any.
+smartwindow-research-card-started-log = 調査レポートを開始しました
+
+# Row in the research card's action log, above the tabs sent with the
+# research request.
+# Variables:
+#   $count (number) - Number of tabs sent
+smartwindow-research-card-tabs-log =
+    { $count ->
+        [1] このタブを含めました
+       *[other] { $count } 個のタブを含めました
+    }
+
+# Shown in the research card under the action log. The link text is the page
+# address; keep it and the element (with its name) unchanged.
+smartwindow-research-card-tasks-note = 開始されたレポートの内容はこのチャットから変更できません。確認するには <a data-l10n-name="tasks">about:smartwindowtasks</a> に移動してください。
+
 ## Smart Page generated pages
 
 # Shown above the title of a generated page that was created today.
@@ -72,7 +117,7 @@ aitab-page-refresh-sources =
 
 # Replaces the refresh label while the sources are being re-fetched.
 aitab-page-refreshing-sources =
-    .label = ソースを更新中
+    .label = ソースを更新しています
 
 # Icon-only button that deletes the generated page.
 aitab-page-delete =
@@ -128,7 +173,7 @@ smartwindow-aitab-response-card-title = { -smart-page-brand-name } の準備が�
 smartwindow-aitab-response-card-title-deleted = { -smart-page-brand-name } を削除しました
 smartwindow-aitab-created-an-aitab = { -smart-page-brand-name } を作成しました
 smartwindow-aitab-updated-an-aitab = { -smart-page-brand-name } を更新しました
-smartwindow-aitab-empty-chat-message = { -smart-page-brand-name } を変更したいですか? チャットで話しかけてコンテンツを追加したり削除したりできます。
+smartwindow-aitab-empty-chat-message = { -smart-page-brand-name } を変更したいですか? チャットでコンテンツの追加や削除を依頼してください。
 
 # Variables:
 #   $tags (Number) - Number of sources used to create the AITab
@@ -155,13 +200,13 @@ aiwindow-resume-card-menu =
     .aria-label = { $text } のその他のオプション
 aiwindow-resume-card-open-tabs = タブを開く
 aiwindow-resume-card-snooze = 明日また通知する
-aiwindow-resume-card-dismiss-menu = 非表示
+aiwindow-resume-card-dismiss-menu = 閉じる
 
 ## Resume section
 ## Toggles between showing a couple of "Pick up where you left off" resume
 ## cards and showing all of them.
 
-aiwindow-resume-section-heading = 中断した場所から再開
+aiwindow-resume-section-heading = 前回の続きから再開
 # Variables:
 #   $count (Number) - Total number of resume cards in the section
 aiwindow-resume-section-show-more = すべて表示 ({ $count })
@@ -201,12 +246,222 @@ ai-clarifying-question-send =
 ai-clarifying-question-close =
     .title = 質問を閉じる
 
-## Smart actions toolbar
-## Suggestions for the current page, shown under the navigation toolbar.
+## Page Suggestions
+## Suggested next steps for the current page, shown above the webpage.
 
 smart-actions-toolbar =
-    .aria-label = スマートアクション
-smart-actions-loading = このページを確認しています…
+    .aria-label = ページのおすすめ
+
+## Page actions that start a task watching the page for changes. Each
+## -condition message fills in what the task's form watches for.
+## Variables:
+##   $price (String) - The page's price in the user's locale, like "$129"
+
+smart-actions-watch-product =
+    .label = この商品を監視
+    .tooltiptext = 価格の低下など、この商品の変更をチェックするタスクを作成します
+smart-actions-watch-product-condition = 価格が下がったとき
+smart-actions-watch-price =
+    .label = { $price } 未満への値下げを監視
+    .tooltiptext = この商品のより安い価格をチェックするタスクを作成します
+smart-actions-watch-price-condition = 価格が { $price } を下回ったとき
+smart-actions-watch-restock =
+    .label = 再入荷時に通知
+    .tooltiptext = この商品の再入荷をチェックするタスクを作成します
+smart-actions-watch-restock-condition = 再入荷したとき
+smart-actions-watch-trip-price =
+    .label = { $price } 未満への値下げを監視
+    .tooltiptext = この旅行のより安い価格や新しい日程をチェックするタスクを作成します
+smart-actions-watch-trip-price-condition = 価格が { $price } を下回るか、新しい日程が追加されたとき
+smart-actions-watch-stay =
+    .label = この宿泊先を監視
+    .tooltiptext = この宿泊施設のより安い価格をチェックするタスクを作成します
+smart-actions-watch-stay-condition = 指定した日程の価格が下がったとき
+smart-actions-watch-event =
+    .label = このイベントを監視
+    .tooltiptext = 新しい日程やチケットなど、このイベントの変更をチェックするタスクを作成します
+smart-actions-watch-event-condition = 日程、チケット、または場所が変更されたとき
+smart-actions-watch-live =
+    .label = 更新を監視
+    .tooltiptext = このストーリーの新しい更新をチェックするタスクを作成します
+smart-actions-watch-live-condition = 新しい更新があったとき
+smart-actions-watch-profile =
+    .label = 新しいアクティビティを監視
+    .tooltiptext = このプロフィールの新しい投稿やプロジェクトをチェックするタスクを作成します
+smart-actions-watch-profile-condition = 新しい投稿や公開があったとき
+# Variables:
+#   $version (String) - The app's version as its page declares it, like "2.4.1"
+smart-actions-watch-release =
+    .label = { $version } 以降のバージョンを監視
+    .tooltiptext = このアプリの新しいバージョンをチェックするタスクを作成します
+# Variables:
+#   $version (String) - The app's version as its page declares it, like "2.4.1"
+smart-actions-watch-release-condition = { $version } より新しいバージョンがリリースされたとき
+
+## Page actions that create a Smart Page.
+
+# Variables:
+#   $count (Number) - Number of open tabs about the same kind of thing, like
+#   products or recipes, that the page compares, at least 2
+smart-actions-compare =
+    .label =
+        { $count ->
+           *[other] 類似のタブ { $count } 件を比較
+        }
+    .tooltiptext = このページのように開いているタブを比較する { -smart-page-brand-name } を作成します
+# Shown with exactly one other open tab like this one.
+# Variables:
+#   $name (String) - That tab's brand as its page declares it, like "Gazelle".
+#   Otherwise the first word of the other product's name, like "Ultimate", or
+#   its site, like "amazon.com".
+smart-actions-compare-with =
+    .label = { $name } と比較
+    .tooltiptext = このページと { $name } のタブを比較する { -smart-page-brand-name } を作成します
+smart-actions-smart-page-recipe =
+    .label = レシピの { -smart-page-brand-name } を作成
+    .tooltiptext = このレシピから { -smart-page-brand-name } を作成します
+smart-actions-smart-page-recipe-focus = このレシピの分かりやすいバージョン
+
+## The one Smart Page a page's declared details make most useful. Each -focus
+## message isn't shown on the button: it's sent to the assistant as what to
+## make, and can show as the page's title.
+## Variables:
+##   $brand (String) - A product's brand
+##   $count (Number) - How many steps or stops the page lists
+##   $hours (Number) - How many hours it takes, rounded to the half hour, like
+##     1.5 or 2, or 0 when it's under an hour and a half
+##   $minutes (Number) - Minutes the recipe says it takes
+##   $org (String) - Who is hiring, like "Mozilla"
+##   $os (String) - This device's platform: macosx, win or linux
+##   $servings (Number) - How many the recipe serves
+##   $venue (String) - Where an event happens, like "Red Rocks"
+
+smart-actions-smart-page-cook-along =
+    .label =
+        { $hours ->
+            [0] 一緒に料理: { $minutes } 分で完了
+           *[other] 一緒に料理: { $hours } 時間で完了
+        }
+    .tooltiptext = 手順を追って料理を進められる { -smart-page-brand-name } を作成します
+smart-actions-smart-page-cook-along-focus =
+    { $minutes ->
+       *[other] タイマー付きでステップごとに料理を進められるレシピガイド、{ $minutes } 分で完了
+    }
+smart-actions-smart-page-scale =
+    .label = 分量を調整 ( { $servings } 人分)
+    .tooltiptext = より少ない人数または多い人数向けに分量を調整した { -smart-page-brand-name } を作成します
+smart-actions-smart-page-scale-focus =
+    { $servings ->
+       *[other] { $servings } 人分のレシピの分量を半分または倍にしたもの
+    }
+smart-actions-smart-page-step-by-step =
+    .label =
+        { $count ->
+           *[other] ステップバイステップ: { $count } ステップ
+        }
+    .tooltiptext = ステップごとに確認できる { -smart-page-brand-name } を作成します
+smart-actions-smart-page-step-by-step-focus =
+    { $count ->
+       *[other] 注意点を含め、1つずつ進められる全 { $count } ステップ
+    }
+smart-actions-smart-page-day-by-day =
+    .label =
+        { $count ->
+           *[other] 日程別スケジュール: { $count } か所
+        }
+    .tooltiptext = この旅行の立ち寄り先を日別にまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-day-by-day-focus =
+    { $count ->
+       *[other] 各スポットで見どころを含め、日別にまとめた全 { $count } か所の立ち寄り先
+    }
+smart-actions-smart-page-packing-list =
+    .label = この旅行の持ち物リスト
+    .tooltiptext = 持ち物をまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-packing-list-focus = この旅行のアクティビティや場所に応じた持ち物リスト
+smart-actions-smart-page-night-out =
+    .label = { $venue } での夜の計画を立てる
+    .tooltiptext = このイベントの計画をまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-night-out-focus = { $venue } での夜の過ごし方プラン: 到着時間、周辺の食事、帰宅方法
+smart-actions-smart-page-day-out =
+    .label = { $venue } での1日の計画を立てる
+    .tooltiptext = このイベントの計画をまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-day-out-focus = { $venue } での1日の過ごし方プラン: 到着時間、周辺の食事、帰宅方法
+smart-actions-smart-page-interview =
+    .label = { $org } の面接対策
+    .tooltiptext = この仕事の面接準備のための { -smart-page-brand-name } を作成します
+smart-actions-smart-page-interview-focus = { $org } のこの職種に関する面接準備: 想定質問と復習すべきポイント
+smart-actions-smart-page-setup =
+    .label =
+        { $os ->
+            [macosx] macOS のセットアップ手順
+            [win] Windows のセットアップ手順
+           *[other] Linux のセットアップ手順
+        }
+    .tooltiptext = このデバイスのセットアップ手順をまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-setup-focus =
+    { $os ->
+        [macosx] macOS にインストールしてセットアップする手順
+        [win] Windows にインストールしてセットアップする手順
+       *[other] Linux にインストールしてセットアップする手順
+    }
+smart-actions-smart-page-spec-sheet-brand =
+    .label = { $brand } 仕様書
+    .tooltiptext = この商品の仕様をまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-spec-sheet-brand-focus = 各仕様の意味を解説した、この { $brand } 商品の仕様書
+smart-actions-smart-page-spec-sheet =
+    .label = 仕様書
+    .tooltiptext = この商品の仕様をまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-spec-sheet-focus = 各仕様の意味を解説した、この商品の仕様書
+
+## Grouping the open tabs about the same kind of thing as the current page.
+
+# Variables:
+#   $name (String) - What all the tabs' pages declare, like the product line
+#     "Tarmac" or the brand "Specialized"
+smart-actions-group-named =
+    .label = { $name } のタブをグループ化
+    .tooltiptext = このページと関連するタブをタブグループにまとめます
+smart-actions-group-recipes =
+    .label = レシピのタブをグループ化
+    .tooltiptext = { smart-actions-group-named.tooltiptext }
+smart-actions-group-trips =
+    .label = 旅行のタブをグループ化
+    .tooltiptext = { smart-actions-group-named.tooltiptext }
+smart-actions-group-stays =
+    .label = 宿泊先のタブをグループ化
+    .tooltiptext = { smart-actions-group-named.tooltiptext }
+smart-actions-group-products =
+    .label = 商品のタブをグループ化
+    .tooltiptext = { smart-actions-group-named.tooltiptext }
+# The group's name when the assistant gives it none.
+smart-actions-group-name = 関連するタブ
+
+## Page actions that move around the page or its history.
+
+smart-actions-jump-recipe =
+    .label = レシピへ移動
+    .tooltiptext = レシピまでスクロールします
+smart-actions-jump-steps =
+    .label = ステップへ移動
+    .tooltiptext = 最初のステップまでスクロールします
+smart-actions-back-to-results =
+    .label = 検索結果に戻る
+    .tooltiptext = このページの元となった検索結果に戻ります
+
+## Labels and tooltips for the button asking for page suggestions, which
+## changes in place as the request state changes.
+
+smart-actions-suggest =
+    .label = 次のステップを提案
+    .tooltiptext = このページで次に何をすべきか { -smart-window-brand-name } に尋ねます
+smart-actions-suggest-loading =
+    .label = 提案を準備中…
+smart-actions-suggest-error =
+    .label = 提案を取得できませんでした。もう一度お試しください
+    .tooltiptext = もう一度 { -smart-window-brand-name } に尋ねます
+smart-actions-suggest-empty =
+    .label = このページに関する提案はありません
+    .tooltiptext = もう一度 { -smart-window-brand-name } に尋ねます
 
 ## Smart Window digest modal
 ## The dialog that holds the digest form.

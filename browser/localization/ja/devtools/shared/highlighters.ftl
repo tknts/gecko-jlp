@@ -68,3 +68,44 @@ simple-highlighters-settings-button = 設定を開く
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = コピーしました
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = コントラスト:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = コントラスト (大きなテキスト):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = 計算できません
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = “href” 属性を持つ “area” 要素には “alt” 属性を使用してラベル付けしてください。
+accessibility-infobar-text-label-issue-dialog = ダイアログにはラベル付けが必要です。
+accessibility-infobar-text-label-issue-document-title = ドキュメントにはタイトルが必要です。
+accessibility-infobar-text-label-issue-embed = 埋め込みコンテンツにはラベル付けが必要です。
+accessibility-infobar-text-label-issue-figure = キャプション付きの図にはラベル付けが必要です。
+accessibility-infobar-text-label-issue-fieldset = “fieldset” 要素にはラベル付けが必要です。
+accessibility-infobar-text-label-issue-fieldset-legend = “fieldset” のラベル付けには “legend” 要素を使用してください。
+accessibility-infobar-text-label-issue-form = フォーム要素にはラベル付けが必要です。
+accessibility-infobar-text-label-issue-form-visible = フォーム要素には視覚的なテキストラベルが必要です。
+accessibility-infobar-text-label-issue-frame = “frame” 要素にはラベル付けが必要です。
+accessibility-infobar-text-label-issue-glyph = “mglyph” 要素のラベル付けには “alt” 属性を使用してください。
+accessibility-infobar-text-label-issue-heading = 見出しにはラベル付けが必要です。
+accessibility-infobar-text-label-issue-heading-content = 見出しには視覚的なテキストコンテンツが必要です。
+accessibility-infobar-text-label-issue-iframe = “iframe” コンテンツの説明には “title” 属性を使用してください。
+accessibility-infobar-text-label-issue-image = 画像を含むコンテンツにはラベル付けが必要です。
+accessibility-infobar-text-label-issue-interactive = インタラクティブ要素にはラベル付けが必要です。
+accessibility-infobar-text-label-issue-optgroup-label = “optgroup” のラベル付けには “label” 属性を使用してください。
+accessibility-infobar-text-label-issue-toolbar = ツールバーが複数ある場合はそれぞれにラベル付けが必要です。
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = フォーカス可能な要素にはインタラクティブなセマンティクスを持たせてください。
+accessibility-infobar-keyboard-issue-tabindex = 0 より大きい “tabindex” 属性の使用は避けてください。
+accessibility-infobar-keyboard-issue-action = インタラクティブ要素はキーボードから操作できるようにする必要があります。
+accessibility-infobar-keyboard-issue-focusable = インタラクティブ要素はフォーカス可能である必要があります。
+accessibility-infobar-keyboard-issue-focus-visible = フォーカス可能な要素にフォーカスのスタイルが設定されていない可能性があります。
+accessibility-infobar-keyboard-issue-mouse-only = クリック可能な要素はフォーカス可能であり、インタラクティブなセマンティクスを持つ必要があります。
