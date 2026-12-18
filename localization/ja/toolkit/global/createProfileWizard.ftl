@@ -51,3 +51,26 @@ create-profile-choose-folder =
 create-profile-use-default =
   .label = 既定のフォルダーを使用する
   .accesskey = U
+
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = プロファイル フォルダーの選択
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+  { PLATFORM() ->
+    [macos] [完了] をクリックして新しいプロファイルを作成します。
+   *[other] [終了] をクリックして新しいプロファイルを作成します。
+  }
+
+create-profile-name-empty = プロファイル名に空白は使用できません。
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = プロファイル名に “{ $character }” は使用できません。別の名前を選んでください。
+create-profile-name-exists = この名前のプロファイルはすでに存在します。別の名前を選んでください。
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = プロファイルの作成に失敗しました
+create-profile-creation-failed-message = プロファイルを作成できませんでした。選択したフォルダーに書き込み権限がない可能性があります。

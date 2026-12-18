@@ -117,46 +117,6 @@ delete-profile-cancel = キャンセル
 # Button label
 delete-profile-confirm = 削除
 
-## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
-
-profiles-gray-theme = グレー
-profiles-gray-theme-title =
-    .title = グレーのテーマを適用
-profiles-yellow-theme = イエロー
-profiles-yellow-theme-title =
-    .title = イエローのテーマを適用
-profiles-orange-theme = オレンジ
-profiles-orange-theme-title =
-    .title = オレンジのテーマを適用
-profiles-red-theme = レッド
-profiles-red-theme-title =
-    .title = レッドのテーマを適用
-profiles-pink-theme = ピンク
-profiles-pink-theme-title =
-    .title = ピンクのテーマを適用
-profiles-purple-theme = パープル
-profiles-purple-theme-title =
-    .title = パープルのテーマを適用
-profiles-violet-theme = バイオレット
-profiles-violet-theme-title =
-    .title = バイオレットのテーマを適用
-profiles-blue-theme = ブルー
-profiles-blue-theme-title =
-    .title = ブルーのテーマを適用
-profiles-green-theme = グリーン
-profiles-green-theme-title =
-    .title = グリーンのテーマを適用
-profiles-cyan-theme = シアン
-profiles-cyan-theme-title =
-    .title = シアンのテーマを適用
-profiles-custom-theme-title =
-    .title = カスタマイズされたテーマを適用
-
-# The default system theme
-profiles-system-theme = システム
-profiles-system-theme-title =
-    .title = システムと同じテーマを適用
-
 ## Data collection settings changed (multi-profile)
 
 # Full infobar message with inline bold title followed by body text

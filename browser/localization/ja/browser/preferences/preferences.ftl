@@ -124,43 +124,6 @@ should-restart-ok = 今すぐ { -brand-short-name } を再起動
 cancel-no-restart-button = キャンセル
 restart-later = 後で再起動
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
-
-# This string is shown to notify the user that the password manager setting
-# is being controlled by an extension.
-extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> がこの設定を制御しています。
-
-# This string is shown to notify the user that their notifications permission
-# is being controlled by an extension.
-extension-controlling-web-notifications = <img data-l10n-name="icon"/> <strong>{ $name }</strong> がこの設定を制御しています。
-
-# This string is shown to notify the user that Container Tabs
-# are being enabled by an extension.
-extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> はコンテナタブを必要とします。
-
-# This string is shown to notify the user that their content blocking "All Detected Trackers"
-# preferences are being controlled by an extension.
-extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> がこの設定を制御しています。
-
-# This string is shown to notify the user that their proxy configuration preferences
-# are being controlled by an extension.
-extension-controlling-proxy-config = <img data-l10n-name ="icon"/> <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方法を制御しています。
-
-# This string is shown after the user disables an extension to notify the user
-# how to enable an extension that they disabled.
-#
-# <img data-l10n-name="addons-icon"/> will be replaced with Add-ons icon
-# <img data-l10n-name="menu-icon"/> will be replaced with Menu icon
-extension-controlled-enable = 拡張機能を有効にするには、<img data-l10n-name="menu-icon"/> メニューの <img data-l10n-name="addons-icon"/> [拡張機能] に移動してください。
-
 extension-controlled-enable-2 = この拡張機能を再度有効にするには、<a data-l10n-name="addons-link">[拡張機能とテーマ]</a> にアクセスしてください。
 
 ## Extension Control Messages
@@ -171,17 +134,14 @@ extension-controlled-enable-2 = この拡張機能を再度有効にするには
 ## Variables:
 ##   $name (string) - Name of the extension
 
-# This string is shown to notify the user that the password manager setting
-# is being controlled by an extension.
-extension-controlling-password-saving-noicon = <strong>{ $name }</strong> がこの設定を管理しています。
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = この設定は <strong>{ $name }</strong> によって制御されています。
 
 # This string is shown to notify the user that Container Tabs
 # are being enabled by an extension.
-extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> にはコンテナータブが必要です。
-
-# This string is shown to notify the user that their content blocking "All Detected Trackers"
-# preferences are being controlled by an extension.
-extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> がこの設定を管理しています。
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> にはコンテナ タブが必要です。
 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.

@@ -68,14 +68,15 @@ mr1-onboarding-theme-label-alpenglow = アルペングロー
 
 onboarding-theme-primary-button-label = 完了
 
-## Accessible labels for the icon-only play/pause toggle that controls animated
-## illustrations on the onboarding screen. The button replaces the animation
-## with a static image when clicked.
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
 
-onboarding-animation-pause-button =
-  .aria-label = アニメーションの一時停止
-onboarding-animation-play-button =
-  .aria-label = アニメーションの再生
+onboarding-animations-pause-button =
+  .label = アニメーションを一時停止
+onboarding-animations-play-button =
+  .label = アニメーションを再生
 
 ## Please make sure to split the content of the title attribute into lines whose
 ## width corresponds to about 40 Latin characters, to ensure that the tooltip

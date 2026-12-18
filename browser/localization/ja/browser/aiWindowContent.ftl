@@ -222,9 +222,13 @@ action-log-searching-web-with-exa = <a data-l10n-name="exa-link">Exa</a> を使�
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = <a data-l10n-name="exa-link">Exa</a> を使用してウェブを検索しました
-action-log-checking-memories = メモリを確認中
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = クエリ: { $query }
+action-log-checking-memories = メモリを確認しています
 action-log-checked-memories = メモリを確認しました
-action-log-searching-settings = 設定を検索中
+action-log-searching-settings = 設定を検索しています
 action-log-searched-settings = 設定を検索しました
 # Variables
 #   $count (Number) - how many tool steps completed in the turn

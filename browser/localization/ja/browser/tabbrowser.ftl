@@ -286,12 +286,6 @@ tab-group-label-tooltip-expanded = { $tabGroupName } — 展開済み
 tab-group-preview-name =
   .aria-label = 折りたたまれたグループ内のタブ
 
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
-tab-group-preview-open-description = タブ一覧が開いています
-tab-group-preview-closed-description = タブ一覧が閉じています
-
 ##
 
 tab-context-unnamed-group =
