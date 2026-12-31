@@ -521,6 +521,26 @@ identity-description-tls-key-logging-heading = 接続がプライベートでは
 identity-description-tls-key-logging-message = アプリやサービスがこのサイトからの暗号化されたトラフィックを閲覧できる可能性があります。
 identity-more-info-link-text =
     .label = その他の情報
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = 発行者: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = 証明書の宛先: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = 安全ではない接続です
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = 拡張機能 ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = 拡張機能により読み込まれました: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 
@@ -1641,13 +1661,6 @@ data-reporting-notification-message = { -brand-short-name } は、ユーザー�
 data-reporting-notification-button =
     .label = 共有するデータを選択
     .accesskey = C
-
-# Label for the indicator shown in the private browsing window titlebar.
-private-browsing-indicator-label = プライベートブラウジング
-
-# Tooltip for the indicator shown in the private browsing window titlebar.
-private-browsing-indicator-tooltip =
-    .tooltiptext = プライベートブラウジング
 
 # Tooltip for the private browsing indicator button that opens the info panel.
 private-browsing-indicator-button =

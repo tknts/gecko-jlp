@@ -94,8 +94,15 @@ genai-shortcut-copy-confirmation = コピーしました
 genai-shortcut-more-actions-button =
     .tooltiptext = その他のオプション
     .aria-label = その他のオプション
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = 選択したテキストに対する操作
 genai-more-actions-panel =
     .aria-label = 表示するアクションを選択する
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = テキストを選択したときに表示する機能:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = { $provider } に質問
@@ -110,6 +117,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = テキストを選択してもこのメニューは表示されません。もう一度表示するには、[設定] <span data-l10n-name="chevron"></span> [タブとブラウジング] にアクセスしてください。
 genai-more-actions-manage-settings =
     .label = 設定を管理
+genai-more-actions-turn-off =
+    .label = アクションメニューをオフにする
 genai-selection-callout-title = テキストをハイライトしてアクションを選択する
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = テキストを選択して検索またはコピーを行います。<span data-l10n-name="more-actions">•••</span> メニューから表示するアクションを選択できます。
@@ -261,7 +270,7 @@ link-preview-settings-enable =
     .label = リンク プレビューを有効にする
     .description = ショートカットを使用するか、リンクを右クリックすると、ページのタイトルや説明などを表示できます。
 link-preview-settings-key-points =
-    .label =  AI にページの冒頭を読み込ませて要点を生成することを許可
+    .label = AI にページの冒頭を読み込ませて要点を生成することを許可
 link-preview-settings-long-press =
     .label = ショートカット: リンクを 1 秒間クリックして押し続ける (長押し)
 

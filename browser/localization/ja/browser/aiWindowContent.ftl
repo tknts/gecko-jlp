@@ -31,6 +31,34 @@ smartwindow-retry-btn = 再試行
 smartwindow-clear-btn = 新しいチャット
 smartwindow-signin-btn = サインイン
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } は少し休憩が必要です
+smartwindow-assistant-error-rate-limit-body = 現在リクエストが多すぎます。
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] { $seconds } 秒後に再試行します。
+       *[other] { $seconds } 秒後に再試行します。
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = アカウントなしでの AI 機能は一時的に利用できません
+smartwindow-assistant-error-guests-disabled-body = この機能やその他の AI 機能を引き続き利用するには、{ -mozilla-account-brand-name(capitalization: "sentence") } にログインするか、アカウントを作成してください。{ -smart-window-brand-name } でのウェブ閲覧はそのまま続けることができます。
+smartwindow-assistant-error-guest-pool-header = 現在アカウントなしでは AI 機能を利用できません
+smartwindow-assistant-error-guest-pool-body = 時間をおいて再度試すか、{ -mozilla-account-brand-name(capitalization: "sentence") } にログインするか、アカウントを作成して続けてください。
+smartwindow-assistant-error-guest-budget-header = AI の 1 日の制限に達しました
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = アカウントなしの場合、AI 機能には 1 日あたりの利用制限があります。{ DATETIME($resetTime, hour: "numeric", minute: "numeric") } に再度試すか、{ -mozilla-account-brand-name(capitalization: "sentence") } にログインするか、アカウントを作成して続けてください。
+
 ## Assistant Message footer
 
 aiwindow-memories-used = メモリを使用しました

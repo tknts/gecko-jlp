@@ -2,28 +2,20 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-## Auto-on at browser launch in-panel promo
+# Variables
+#   $usageLeft (string) - The amount of data a user has left in a month (in GB)
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-panel-bandwidth-usage =
+  .heading = 今月は残り { $usageLeft } GB / { $maxUsage } GB です
+  .message = 容量が足りませんか? 詳細を確認するにはクリックしてください。
 
-ip-protection-auto-on-promo =
-    .heading = 覚えることをひとつ減らす
-    .message = { -brand-short-name } を起動するたびに VPN を自動で有効にします。
-ip-protection-auto-on-promo-button = 有効にする
-ip-protection-auto-on-promo-success =
-    .heading = { -brand-short-name } の起動時に VPN が有効になります
-    .message = 設定からいつでも変更できます。
+# Variables
+#   $usageLeft (string) - The amount of data a user has left in a month (in MB)
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-panel-bandwidth-usage-mb =
+  .heading = 今月は残り { $usageLeft } MB / { $maxUsage } GB です
+  .message = 容量が足りませんか? 詳細を確認するにはクリックしてください。
 
-## Auto-on at browser launch in about:settings
-
-ip-protection-site-rules-button-2 =
-    .label = VPN ルールの管理
-    .description = VPN を自動で有効または無効にするルールを設定します。
-
-ip-protection-browser-rules-section =
-    .label = ブラウザーのルール
-    .description = { -brand-short-name } 全体での VPN の動作ルールを設定します。ウェブサイトのルールが常に優先されます。
-ip-protection-auto-on-toggle =
-    .label = { -brand-short-name } の起動時に常に VPN を有効にする
-
-## Auto-on confirmation hint displayed when browser is launched with autostart enabled
-
-ip-protection-auto-on-confirmation-hint = VPN は有効です
+# Alt text for the warning icon shown when the user is close to their monthly VPN data limit
+ipprotection-panel-bandwidth-warning-icon =
+  .alt = VPN のデータ利用量上限に近づいています

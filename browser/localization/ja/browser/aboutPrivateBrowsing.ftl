@@ -37,9 +37,6 @@ about-private-browsing-search-banner-description = {
 about-private-browsing-search-banner-close-button =
     .aria-label = 閉じる
 
-about-private-browsing-promo-close-button =
-  .title = 閉じる
-
 ## Strings used in a “pin promotion” message, which prompts users to pin a private window
 
 about-private-browsing-pin-promo-header = ワンクリックで自由自在なプライベートブラウジング
@@ -54,12 +51,6 @@ about-private-browsing-pin-promo-title = デスクトップから直接、Cookie
 about-private-browsing-relay-promo-header = メールマスクで受信トレイのスパムを防ぎます
 about-private-browsing-relay-promo-title = オンラインでのサインアップや買い物、共有の際に、メールマスクを使って実際のメールアドレスを隠しましょう。
 about-private-browsing-relay-promo-link-text = メールマスクを試す
-
-## Strings for the info section of about:privatebrowsing
-
-about-private-browsing-felt-privacy-v1-info-header = このデバイスに履歴を残しません
-about-private-browsing-felt-privacy-v1-info-body = すべてのプライベートウィンドウを閉じると、{ -brand-short-name} は Cookie、履歴、サイトデータを削除します。
-about-private-browsing-felt-privacy-v1-info-link = 誰がアクティビティを見ることができますか?
 
 ## Strings for the Nova redesign of about:privatebrowsing
 

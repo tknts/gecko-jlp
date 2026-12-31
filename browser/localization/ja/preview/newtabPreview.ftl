@@ -12,47 +12,6 @@ newtab-widget-placeholder = お楽しみに
 
 newtab-wallpaper-category-title-predecessor = プレデセッサー
 
-# Shown at the end of the "Manage widgets" subpanel of the Customize panel
-# until someone has a custom widget, next to a button that opens the Custom
-# Widgets sidebar, where people describe a widget and Firefox builds it.
-newtab-widget-manage-first-widget-message = 最初のカスタムウィジェットを作成しましょう
-# Button that opens the Custom Widgets sidebar.
-newtab-widget-manage-first-widget-button =
-    .label = ウィジェットを作成
-
-# Heading of the section at the end of the "Manage widgets" subpanel of the
-# Customize panel once someone has a custom widget.
-newtab-widget-manage-custom-widgets-title = カスタムウィジェット
-# Button that opens the Custom Widgets sidebar.
-newtab-widget-manage-custom-widgets-button =
-    .label = カスタムウィジェットを管理
-
-# Button next to the Widgets section heading on New Tab, shown whenever the
-# Custom Widgets feature is available, whether or not the user has created any
-# custom widgets. Opens the Custom Widgets sidebar.
-newtab-widget-section-create-widget-button =
-    .label = ウィジェットを作成
-
-## “About” dialog showing information on a custom widget.
-
-# Context menu item that opens the About dialog for a custom widget.
-newtab-widget-about-menu-item = このウィジェットについて
-
-newtab-widget-about-title = カスタムウィジェットについて
-newtab-widget-about-description-label = ウィジェットの説明
-# Followed, on a new line, by the widget’s creation date
-newtab-widget-about-created-label = 作成日
-# Variables:
-#   $date (number) - when the widget was created.
-newtab-widget-about-created-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
-# Followed, on a new line, by the widget’s last update date
-newtab-widget-about-updated-label = 更新日
-# Variables:
-#   $date (number) - when the widget was last updated.
-newtab-widget-about-updated-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
-newtab-widget-about-ai-note = AI は間違いを犯すことがあります。ウィジェットが期待どおりに動作するか確認してください。
-newtab-widget-about-close-button = 閉じる
-
 ## Solitaire widget
 
 # Context menu item linking to the Yahoo website, the provider of the solitaire game.

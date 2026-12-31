@@ -119,3 +119,8 @@ experimental-features-resource-monitor-description = 開いているタブの推
 experimental-features-copy-clean-link =
     .label = ‘クリーンなリンクをコピー’ をデフォルトのコピーオプションに設定する
 experimental-features-copy-clean-link-description = リンクをコピーする際、不要な要素やトラッカーを自動的に取り除きます。‘クリーンなリンクをコピー’ する機能を、標準のコピー動作として設定できます。
+
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = カスタムウィジェット
+experimental-features-custom-widgets-description = AI に作りたいものを伝えるだけで、習慣トラッカーや単語カウンターのようなホームページやサイドバー用のウィジェットを作成できます。プライバシー保護のため、Mozilla がウィジェットにアクセスすることはありません。<br/><a data-l10n-name="learn-more">詳細</a><br/><a data-l10n-name="connect">フィードバックを送る</a>

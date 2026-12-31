@@ -564,9 +564,9 @@ newtab-wallpaper-firefox-seasonal-winter-dark = 夜間、ニット帽をかぶ�
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
-newtab-wallpaper-attribution = 写真の撮影者: <a data-l10n-name="name-link">{ $author_string }</a> ({ <a data-l10n-name="webpage-link">{ $webpage_string }</a> })
-newtab-wallpaper-feature-highlight-header = 少しの色どりをプラスしてみましょう
-newtab-wallpaper-feature-highlight-content = 壁紙を使って新しいタブを新鮮な見た目に彩りましょう。
+newtab-wallpaper-attribution = 写真の提供者: <a data-l10n-name="name-link">{ $author_string }</a> on <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+newtab-wallpaper-feature-highlight-header = 彩りをプラスしてみましょう
+newtab-wallpaper-feature-highlight-content = 壁紙で新しいタブを新鮮な見た目に模様替えしましょう。
 newtab-wallpaper-feature-highlight-button = 了解しました
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
@@ -607,7 +607,7 @@ newtab-weather-location-search-results =
 newtab-weather-change-location-search-use-current =
     .label = 現在地を使用する
 newtab-weather-todays-forecast = 本日の予報
-newtab-weather-see-full-forecast = すべての予報を見る
+newtab-weather-see-full-forecast = 詳細な予報を見る
 newtab-weather-menu-change-temperature-units-fahrenheit = 華氏に切り替える
 newtab-weather-menu-change-temperature-units-celsius = 摂氏に切り替える
 newtab-weather-menu-learn-more = 詳細情報
@@ -630,7 +630,7 @@ newtab-weather-low =
 newtab-topic-label-business = ビジネス
 newtab-topic-label-career = キャリア
 newtab-topic-label-education = 教育
-newtab-topic-label-arts = エンターテイメント
+newtab-topic-label-arts = エンターテインメント
 newtab-topic-label-food = フード
 newtab-topic-label-health = 健康
 newtab-topic-label-hobbies = ゲーム
@@ -638,7 +638,7 @@ newtab-topic-label-hobbies = ゲーム
 # and understand their personal finances – from saving money to buying a home. See the
 # “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
 newtab-topic-label-finance = 経済
-newtab-topic-label-society-parenting = 育児
+newtab-topic-label-society-parenting = 子育て
 newtab-topic-label-government = 政治
 newtab-topic-label-education-science = 科学
 # ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
@@ -680,9 +680,6 @@ newtab-section-unfollow-button = フォロー解除
 #   $topic (string) - Topic that the user is following and can unfollow
 newtab-section-unfollow-button-label =
     .aria-label = フォロー中: { $topic } のフォローを解除
-# A modal may appear next to the Follow button, directing users to try out the feature
-newtab-section-follow-highlight-title = フィードの最適化
-newtab-section-follow-highlight-subtitle = 興味のあるトピックをフォローして、好みに合ったコンテンツをもっと表示しましょう。
 
 ## Topic navigation
 ## A row of buttons above the stories, each scrolling the page to that topic's section.
@@ -898,7 +895,7 @@ newtab-widget-lists-empty-cta = 可能性は無限大です。何か追加しま
 newtab-widget-lists-label-new =
     .label = 新規
 newtab-widget-lists-label-beta =
-    .label = ベータ
+    .label = ベータ版
 # When tasks have been previous marked as complete, they will appear in their own separate list beneath incomplete items
 # Variables:
 #   $number (number) - Amount of list items marked complete
@@ -1007,21 +1004,21 @@ newtab-widget-timer-celebration-heading-focus = お疲れ様でした
 # Heading shown inside the Timer widget after a break session ends.
 newtab-widget-timer-celebration-heading-break = 休憩時間が終了しました
 # Message shown inside the Timer widget after a focus session ends.
-newtab-widget-timer-celebration-message-focus = 休憩しませんか？
+newtab-widget-timer-celebration-message-focus = 休憩しませんか?
 # Message shown inside the Timer widget after a break session ends.
-newtab-widget-timer-celebration-message-break = 作業を再開しますか？
+newtab-widget-timer-celebration-message-break = 集中を再開しますか?
 
 newtab-widget-message-title = リストとタイマーで集中力を維持
 # to-dos stands for "things to do".
-newtab-widget-message-copy = ちょっとしたリマインダーから毎日の ToDo リスト、集中セッションからストレッチ休憩まで、タスクを時間通りに進めましょう。
+newtab-widget-message-copy = すばやいリモインダーから毎日のタスク、集中の時間からストレッチの休憩まで、やるべきことに集中して時間通りに行動できます。
 # One spot refers to a dedicated section on new tab to manage and use widgets
-newtab-widget-message-focus-forecasts-title = タスクや天気予報などの一元管理
-newtab-widget-message-focus-forecasts-body = { -brand-product-name } ウィジェットで日常をスムーズに進めましょう。天気予報の確認、タスクの維持、世界中の時間の追跡などをまとめて行えます。
+newtab-widget-message-focus-forecasts-title = タスクや天気予報などを一か所で
+newtab-widget-message-focus-forecasts-body = { -brand-product-name } のウィジェットで一日の流れをスムーズに。天気予報を確認したり、タスクに集中したり、世界中の時間を追跡したりできます。
 
 # Strings for the default promo card
 
-newtab-promo-card-title = { -brand-product-name } を支援する
-newtab-promo-card-body = スポンサー各社は、より良いウェブを構築するという私たちのミッションを支援しています
+newtab-promo-card-title = { -brand-product-name } をサポート
+newtab-promo-card-body = 私たちのスポンサーは、より良いウェブを構築するという私たちのミッションを支援しています
 newtab-promo-card-cta = 詳しくはこちら
 
 # "Make Firefox yours" refers to about:newtab. The call to action here ("Try it now")
@@ -1066,7 +1063,7 @@ newtab-activation-window-message-values-focus-message = { -brand-product-name } 
 newtab-nova-customization-callout-header = { -brand-product-name } に最後の仕上げを加えましょう。
 newtab-nova-customization-callout-message = ライトテーマやダークテーマ、壁紙を探索して、新しい { -brand-product-name } を自分好みにカスタマイズしましょう。
 newtab-nova-customization-callout-primary-button =
-    .label = 外観を選ぶ
+    .label = デザインを選ぶ
 
 ## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
 ## action opens the New Tab customization panel, where wallpapers and colors
@@ -1419,14 +1416,14 @@ newtab-privacy-trackers-blocked-today =
 #   $count (number) - Number of sites where trackers were blocked
 newtab-privacy-across-sites =
     { $count ->
-        [one] { $count } 個のサイトでブロック
-       *[other] { $count } 個のサイトでブロック
+        [one] { $count } サイトでブロック
+       *[other] { $count } サイトでブロック
     }
 
 ## Privacy widget — empty state
 
 # Shown when no trackers have been blocked yet today.
-newtab-privacy-empty-state = { -brand-short-name } はトラッカーを自動的にブロックし、あなたのアクティビティのプライバシーをより多く保護します。
+newtab-privacy-empty-state = { -brand-short-name } はトラッカーを自動的にブロックし、あなたのアクティビティのプライバシーを守ります。
 # "A running tally" is an informal way to say a total that keeps updating as it goes.
 # Here we are referring to the number of trackers blocked, which increases as the user browses.
 # An alternative can be "See a running total here"
@@ -1527,7 +1524,7 @@ newtab-privacy-message-milestone-month-cta = 保護状態を表示
 #   $count (number) - Trackers blocked this year
 newtab-privacy-message-milestone-year =
     { $count ->
-        [one] 今年ブロックされたトラッカー: { $count } 件。プライバシー保護において力強い 1 年となりました。
+        [one] 今年ブロックされたトラッカー: { $count } 件。プライバシーを強力に保護できた 1年でした。
        *[other] 今年ブロックされたトラッカー: { $count } 件。プライバシー保護において力強い 1 年となりました。
     }
 newtab-privacy-message-milestone-year-cta = 保護状態を表示
@@ -1750,6 +1747,50 @@ newtab-widget-wrexhamafc-view-table = 順位表
 newtab-widget-wrexhamafc-view-fixtures = 日程
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = 壁紙
+
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = 最初のカスタムウィジェットを作成しましょう
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = ウィジェットを作成
+
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = カスタムウィジェット
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = カスタムウィジェットを管理
+
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = ウィジェットを作成
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = このウィジェットについて
+
+newtab-widget-about-title = このカスタムウィジェットについて
+newtab-widget-about-description-label = このウィジェットの説明
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = 作成日
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = 更新日
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
+newtab-widget-about-ai-note = AI は間違うことがあります。ウィジェットが意図通りに動作することを確認してください。
+newtab-widget-about-close-button = 閉じる
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.

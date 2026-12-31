@@ -53,3 +53,8 @@ download-ui-file-executable-security-warning-title = 実行可能ファイルを
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” は実行可能ファイルです。実行可能ファイルには、コンピューターに害を及ぼすウイルスやその他の悪意あるコードが含まれている可能性があります。このファイルを開く際は十分注意してください。“{ $executable }” を起動してもよろしいですか?
+
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ダウンロード
+

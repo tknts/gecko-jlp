@@ -133,6 +133,32 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
   .label = 設定
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+  .heading = VPN を自動で有効にしますか？
+  .message = { -brand-short-name } の起動時に毎回 VPN が有効になります。
+ip-protection-auto-on-promo-button = この設定を使用する
+ip-protection-auto-on-promo-success =
+  .heading = 保存しました。{ -brand-short-name } の起動時に VPN が有効になります
+  .message = 設定からいつでも変更できます。
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+  .label = VPN ルールの管理
+  .description = VPN を自動で有効または無効にするルールを設定します。
+
+ip-protection-browser-rules-section =
+  .label = ブラウザーのルール
+  .description = { -brand-short-name } 全体での VPN の動作ルールを設定します。ウェブサイトのルールが常に優先されます。
+ip-protection-auto-on-toggle =
+  .label = { -brand-short-name } の起動時に常に VPN を有効にする
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = VPN は有効です
+
 ## Status card
 
 ipprotection-connection-status-connected-1 = VPN はオンです
@@ -211,33 +237,19 @@ upgrade-vpn-button = { -mozilla-vpn-brand-name } を試す
 
 ipprotection-connection-status-try-again-button = もう一度試す
 # Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = VPN なしで続行
+ipprotection-connection-error-continue-without-vpn-1 = VPN をオフにする
 # Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = 接続し直しています…
-  .aria-label = 接続し直しています…
+ipprotection-connection-status-trying-again-title-1 = 接続中…
+  .aria-label = 接続中…
 
 ipprotection-connection-status-network-error-title-1 = インターネット接続を確認してください
   .aria-label = インターネット接続を確認してください
 ipprotection-connection-status-network-error-description = インターネットに接続してから、VPN をオンにしてみてください。
 
-ipprotection-connection-status-blocked-error-title-1 = VPN は利用できません
-  .aria-label = VPN は利用できません
+ipprotection-connection-status-blocked-error-title-2 = VPN に接続できませんでした
+  .aria-label = VPN に接続できませんでした
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
 ipprotection-connection-status-blocked-error-description-1 = 現地の法律や制限により、VPN を利用できる場所が制限されています。<a data-l10n-name="learn-more-link">詳細はこちら</a>
-
-# Variables
-#   $usageLeft (string) - The amount of data a user has left in a month (in GB)
-#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-message-bandwidth-warning =
-  .heading = VPN の制限に近づいています
-  .message = 今月の残りデータ量は { $maxUsage } GB 中 { $usageLeft } GB です。
-
-# Variables
-#   $usageLeft (number) - The amount of data a user has left in a month (in MB)
-#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-message-bandwidth-warning-mb =
-  .heading = VPN の制限に近づいています
-  .message = 今月の残りデータ量は { $maxUsage } GB 中 { $usageLeft } MB です。
 
 # Variables
 #   $additionalLocationsCount (number) - The number of additional VPN locations now available
@@ -389,21 +401,11 @@ ip-protection-delete-site-rule-retry =
 
 ip-protection-bandwidth-header-1 = 月間データ量の上限
 
-# Variables
-#   $usageLeft (string) - The amount of data a user has left in a month (in GB)
-#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ip-protection-bandwidth-left-this-month-gb = 今月の残りデータ量は { $maxUsage } GB 中 { $usageLeft } GB です
-
 # The text inside the <span> is emphasized to highlight the amount of data left.
 # Variables
 #   $usageLeft (string) - The amount of data a user has left in a month (in GB)
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ip-protection-bandwidth-left-gb-1 = 残り <span data-l10n-name="usage">{ $usageLeft } GB</span> ({ $maxUsage } GB 中)
-
-# Variables
-#   $usageLeft (number) - The amount of data a user has left in a month (in MB)
-#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ip-protection-bandwidth-left-this-month-mb = 今月の残りデータ量は { $maxUsage } GB 中 { $usageLeft } MB です
 
 # The text inside the <span> is emphasized to highlight the amount of data left.
 # Variables

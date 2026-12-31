@@ -47,8 +47,6 @@ fxviewtabrow-open-in-private-window = 新しいプライベート ウィンド�
 # “Bookmark” is a verb, as in "Bookmark this page" (add to bookmarks).
 fxviewtabrow-add-bookmark = ブックマーク…
     .accesskey = B
-fxviewtabrow-save-to-pocket = { -pocket-brand-name } に保存
-    .accesskey = o
 fxviewtabrow-copy-link = リンクをコピー
     .accesskey = L
 fxviewtabrow-close-tab = タブを閉じる

@@ -55,8 +55,6 @@ tls-key-logging-notice-nav =
 category-list =
     .aria-label = カテゴリー
 
-pane-general-title = 一般
-
 pane-home-startup-title2 = ホームと起動
   .title = ホームと起動
 
@@ -151,6 +149,13 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> が { -br
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> が DNS over HTTPS の設定を管理しています。
 
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension, in the new notifications settings
+# where the message carries no icon.
+# Variables:
+#   $name (string) - Name of the extension controlling the setting.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> がこの設定を管理しています。
+
 ## Preferences UI Search Results
 
 search-results-header = 検索結果
@@ -183,8 +188,12 @@ windows-launch-on-login-open-new-tab =
     .label = 新しいタブも一緒に開く
     .accesskey = n
 
+## Extension-controlled settings
+
 disable-extension =
     .label = 拡張機能を無効化
+
+## Account and sync page - Import browser data and profiles
 
 preferences-data-migration-group =
     .label = ブラウザーのデータをインポート
@@ -218,6 +227,8 @@ preferences-profile-to-copy =
 # to make a copy of that profile.
 preferences-copy-profile-select = プロファイルを選択
 preferences-copy-profile-button = コピー
+
+## Tabs and browsing page
 
 tabs-browsing-section =
   .heading = タブとブラウジング
@@ -362,9 +373,7 @@ browser-layout-vertical-tabs2 =
 page-navigation-group =
     .label = ページナビゲーション
 
-## General Section - Language & Appearance
-
-language-and-appearance-header = 言語と外観
+## Appearance page - Website appearance
 
 appearance-group2 =
   .label = ウェブサイトの外観
@@ -384,6 +393,8 @@ preferences-web-appearance-choice-dark2 =
 # system colors.
 preferences-web-appearance-override-warning3 =
     .message = コントラストの設定がウェブサイトの外観よりも優先されています。
+
+## Accessibility page - Contrast, fonts and zoom
 
 preferences-contrast-control-group =
     .label = ウェブサイトのコントラスト
@@ -425,6 +436,8 @@ preferences-zoom-text-only =
 
 preferences-text-zoom-override-warning2 =
     .message =“文字のみズーム” が有効でデフォルトのズーム倍率が 100% でない場合、一部のサイトでコンテンツが正しく表示されないことがあります。
+
+## Languages page
 
 website-language-heading =
   .label = ウェブサイトの言語
@@ -662,9 +675,6 @@ applications-ask-before-handling2 =
     .label = ファイルを開くか保存するか尋ねる
     .accesskey = A
 
-drm-group =
-  .label = デジタル著作権管理 (DRM) コンテンツ
-
 play-drm-content =
     .label = DRM 制御のコンテンツを再生する
     .accesskey = P
@@ -774,10 +784,7 @@ performance-allow-hw-accel =
     .label = ハードウェアアクセラレーションを使用する (可能な場合)
     .accesskey = r
 
-## General Section - Browsing
-
-browsing-group =
-  .label = ブラウジング
+## Accessibility and Tabs and browsing pages - Browsing, keyboard and media
 
 browsing-use-smooth-scrolling =
     .label = スムーズスクロール機能を使用する
@@ -843,7 +850,7 @@ browsing-cfr-features =
     .label = おすすめの機能を紹介する
     .accesskey = f
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
   .label = プロキシ設定
@@ -1761,6 +1768,18 @@ notifications-site-remove-button =
     .title = 削除
     .aria-label = { $site } を削除
 
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .label = { $site }
+    .description = 組織によって管理されています。
+
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = この設定は、組織によって管理されています。
+
 ## Options of the dropdown on each row of the website notifications list.
 ## If notifications can also be delivered while the browser is closed, the
 ## options are "Always", "When { -brand-short-name } is open" and "Never".
@@ -2123,7 +2142,6 @@ preferences-connection-link-button =
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = デスクトップ
-downloads-folder-name = ダウンロード
 
 ## Appearance page
 

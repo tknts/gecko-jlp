@@ -254,6 +254,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = 同期されたデータはアカウントに残ります。開いている { -smart-window-brand-name(plural-form: "true") } はクラシック ウィンドウに切り替わります。
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = アカウントなしでのアクセスが無効になっているため、AI 機能は一時的に利用できません。
+    .message = 引き続き利用するには、{ -mozilla-account-brand-name(capitalization: "sentence") } にログインするか、アカウントを作成してください。{ -smart-window-brand-name } でのウェブ閲覧は引き続き可能です。
+smartwindow-guests-disabled-notification-sign-in =
+    .label = ログイン
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = { -smart-window-brand-name } へのアクセスの確認中
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } に切り替えます
@@ -415,13 +429,6 @@ aiwindow-starter-scroll-start =
 aiwindow-starter-scroll-end =
     .tooltiptext = 次へスクロールします。
     .aria-label = 次へスクロール
-
-# Dismisses a "pick up where you left off" resume-activity suggestion pill.
-# Variables:
-#   $text (String) - The suggestion headline being dismissed
-aiwindow-starter-dismiss =
-    .title = { $text } の非表示
-    .aria-label = { $text } を非表示にする
 
 ## Single-page onboarding
 

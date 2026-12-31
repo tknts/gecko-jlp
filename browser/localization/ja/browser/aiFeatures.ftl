@@ -8,6 +8,29 @@ smart-window-block-description-both = これにより、{ -smart-window-brand-na
 smart-window-block-description-chats = これにより、{ -smart-window-brand-name } のチャットが削除されます。
 smart-window-block-description-memories = これにより、{ -smart-window-brand-name } のメモリが削除されます。
 
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .label = カスタムウィジェット
+    .description = ホームページやサイドバーに追加するウィジェットを作成します。プロンプト、ウィジェット、ウィジェットデータは保存されません。
+
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = カスタムウィジェット
+
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = カスタムウィジェット
+
 ai-window-features-group =
     .label = { -smart-window-brand-name }
     .description = 組み込みのアシスタントを使用して、質問をしたり、ページを比較したり、パーソナライズされた提案を受け取ったりできます。

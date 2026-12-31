@@ -22,7 +22,7 @@ ai-tab-default-page-title = 生成されたページ
 aitab-page-error-heading = この { -smart-page-brand-name } は利用できません
 # Introduces the list of possible reasons the page can’t be displayed.
 aitab-page-error-intro = 考えられる原因は以下のとおりです:
-aitab-page-error-reason-deleted = <strong>ページが削除されました。</strong> 新しいページを作成するには、{ -smart-window-brand-name } の別のタブに移動してサイドバーで質問してください。
+aitab-page-error-reason-deleted = <strong>ページが削除されました。</strong> 新しく作成するには、{ -smart-window-brand-name } の別のタブに移動してサイドバーで質問してください。
 aitab-page-error-reason-incorrect-link = <strong>リンクが正しくありません。</strong> アドレスバーでページ名を検索してください。
 aitab-page-error-reason-shared-link = <strong>リンクが共有されました。</strong> { -smart-page-brand-name(plural-form: "true") } はリンクで共有できません。代わりに送信者に PDF を依頼してください。
 
@@ -99,7 +99,82 @@ smartwindow-research-card-tabs-log =
 
 # Shown in the research card under the action log. The link text is the page
 # address; keep it and the element (with its name) unchanged.
-smartwindow-research-card-tasks-note = 開始されたレポートの内容はこのチャットから変更できません。確認するには <a data-l10n-name="tasks">about:smartwindowtasks</a> に移動してください。
+smartwindow-research-card-tasks-note = 開始されたレポートの内容はこのチャットから変更できません。確認するには <a data-l10n-name="tasks">about:smartwindowtasks</a> を開いてください。
+
+## Research on the Tasks page
+## The group of research reports on about:smartwindowtasks.
+
+# Heading for the group of research reports on the Tasks page.
+smartwindow-tasks-page-group-research = 調査
+
+# Under an expanded research report, next to the icons of the pages it read.
+# This counts pages the research read, which can differ from the sources
+# listed in the finished report.
+# Variables:
+#   $count (number) - The number of pages the report read
+smartwindow-research-item-sources =
+    { $count ->
+        [one] { $count } ページの読み込み済み
+       *[other] { $count } ページの読み込み済み
+    }
+
+# Same as smartwindow-research-item-sources, when some of the pages read were
+# the user's open tabs.
+# Variables:
+#   $count (number) - The number of pages the report read
+#   $tabCount (number) - How many of those pages were the user's tabs
+smartwindow-research-item-sources-with-tabs =
+    { $count ->
+        [one] { $count } ページの読み込み済み · うちタブ { $tabCount } 件
+       *[other] { $count } ページの読み込み済み · うちタブ { $tabCount } 件
+    }
+
+# Button that opens a finished research report.
+smartwindow-research-item-open-report = レポートを開く
+# Button on a research report that is still running. Stops the research and
+# deletes the report.
+smartwindow-research-item-stop-and-delete = 停止して削除
+# Button that deletes a research report that has stopped running.
+smartwindow-research-item-delete = 削除
+
+## Status shown under a research report's title on the Tasks page.
+
+smartwindow-research-item-status-running = 調査中
+smartwindow-research-item-status-ready = 準備完了
+# The research stopped because of an error, so there is no report.
+smartwindow-research-item-status-failed = 完了できませんでした
+# The research was stopped before it finished, so there is no report.
+smartwindow-research-item-status-stopped = 停止済み
+
+## Bar shown at the top of the window for each research report started in it,
+## updated as the report runs.
+## Variables:
+##   $topic (String) - Short title of what is being researched, e.g. "Havasupai gear"
+
+smartwindow-research-notification-running = { $topic }について調査しています。
+smartwindow-research-notification-ready = { $topic }のレポートの準備ができました。
+smartwindow-research-notification-failed = { $topic }のレポートを完了できませんでした。
+# Link to the Tasks page, where research reports are listed.
+smartwindow-research-notification-manage =
+    .value = タスクで管理
+# Stops the research and deletes the report.
+smartwindow-research-notification-stop-and-delete =
+    .label = 停止して削除
+# Opens the finished research report.
+smartwindow-research-notification-open =
+    .label = 開く
+# Starts the research again from the beginning.
+smartwindow-research-notification-try-again =
+    .label = もう一度試す
+
+## Dialog asking to confirm Stop and delete on a running research report.
+
+smartwindow-research-delete-dialog-title = このレポートを削除してもよろしいですか？
+smartwindow-research-delete-dialog-message = 調査を停止すると、これまでに発見された情報は失われます。
+# Button that closes the dialog and lets the research continue.
+smartwindow-research-delete-dialog-cancel = 続ける
+# Button that stops the research and deletes the report.
+smartwindow-research-delete-dialog-confirm = レポートを削除
 
 ## Smart Page generated pages
 
@@ -124,7 +199,7 @@ aitab-page-delete =
     .aria-label = ページの削除
     .title = ページの削除
 
-aitab-page-delete-dialog-title = この { -smart-page-brand-name } を削除しますか？
+aitab-page-delete-dialog-title = この { -smart-page-brand-name } を削除しますか?
 aitab-page-delete-dialog-message = このページは完全に削除されます。作成に使用されたソースには影響しません。
 
 aitab-page-delete-dialog-cancel =
@@ -164,7 +239,18 @@ smartwindow-aitab-ready-notification-open-new =
 # Displayed on the tab when the Smart Page could not be created.
 smartwindow-aitab-failed-notification =
     .heading = 問題が発生しました
-    .message = 時間を置いてもう一度お試しください
+    .message = しばらくしてからもう一度やり直してください
+# Displayed instead of the message above when nothing went wrong, but a Smart
+# Page can't be made from these pages.
+# Variables:
+#   $sourceCount (Number) - The number of pages it would be made from.
+smartwindow-aitab-declined-notification =
+    .heading = { -smart-page-brand-name } を作成できません
+    .message =
+        { $sourceCount ->
+            [1] 別のページを試してください
+           *[other] 別のページを試してください
+        }
 smartwindow-aitab-failed-notification-dismiss =
     .label = 閉じる
 
@@ -212,13 +298,13 @@ aiwindow-resume-section-heading = 前回の続きから再開
 aiwindow-resume-section-show-more = すべて表示 ({ $count })
 # Variables:
 #   $count (Number) - Total number of resume cards in the section
-aiwindow-resume-section-show-less = 折り畳む ({ $count })
+aiwindow-resume-section-show-less =  一部を表示 ({ $count })
 
 # Shown in place of the cards when there are no journeys to suggest yet. A
 # "journey" is a past browsing or chat session the user can pick back up
 # from where they left off.
 aiwindow-resume-section-empty-no-suggestions-heading = おすすめはありません
-aiwindow-resume-section-empty-no-suggestions-description = 再開できるアクティビティがあると、ここに表示されます。
+aiwindow-resume-section-empty-no-suggestions-description = 再開できるアクティビティがある場合、ここに表示されます。
 # Shown in place of the cards when the user has dismissed every suggestion.
 aiwindow-resume-section-empty-all-dismissed-heading = すべて確認済みです
 aiwindow-resume-section-empty-all-dismissed-description = おすすめは以上です。後でまた確認してください。
@@ -246,11 +332,82 @@ ai-clarifying-question-send =
 ai-clarifying-question-close =
     .title = 質問を閉じる
 
-## Page Suggestions
+## Suggestions toolbar
 ## Suggested next steps for the current page, shown above the webpage.
 
 smart-actions-toolbar =
     .aria-label = ページのおすすめ
+
+## Whether suggestions show above the webpage, chosen from their options
+## menu, the toolbar context menu and View > Toolbars.
+
+smart-actions-visibility =
+    .label = おすすめを表示
+    .accesskey = u
+smart-actions-always-show =
+    .label = 利用可能な場合
+    .accesskey = A
+smart-actions-never-show =
+    .label = 表示しない
+    .accesskey = N
+# The button after the suggestions above the webpage that opens their
+# options menu. It shows only an icon.
+smart-actions-options =
+    .aria-label = サジェストのオプション
+    .tooltiptext = サジェストのオプションを表示します。
+# Asks for the page’s suggestions again.
+smart-actions-refresh =
+    .label = サジェストを再読み込み
+    .accesskey = l
+# Submenu for choosing which kinds of suggestions show.
+smart-actions-customize =
+    .label = サジェストのカスタマイズ
+    .accesskey = z
+smart-actions-customize-back =
+    .label = 検索結果に戻る
+    .accesskey = B
+smart-actions-customize-chat =
+    .label = ページの質問
+    .accesskey = P
+smart-actions-customize-smart-page =
+    .label = { -smart-page-brand-name }
+    .accesskey = m
+smart-actions-customize-group =
+    .label = タブグループのサジェスト
+    .accesskey = T
+smart-actions-customize-jump =
+    .label = セクションに移動
+    .accesskey = J
+smart-actions-customize-resume =
+    .label = 関連する過去のウェブ閲覧
+    .accesskey = R
+smart-actions-customize-search =
+    .label = 検索の推奨
+    .accesskey = S
+smart-actions-customize-watch =
+    .label = ページを監視
+    .accesskey = W
+# Checked, Smart Window tries features still in development, like more kinds
+# of suggestions, and the suggestions options menu shows items for trying
+# them out.
+smart-actions-experimental =
+    .label = 実験的な項目
+    .accesskey = x
+
+## Checkbox in Smart Window settings for showing suggestions above the
+## webpage.
+
+smart-actions-setting =
+    .label = サジェストを表示
+    .description = 各ページに合わせたサジェストを表示します。
+
+## The Show Suggestions submenu in the Smart Window sidebar’s menu, for
+## choosing where suggestions show.
+
+smart-actions-placement = サジェストを表示
+# "Toolbar" is the suggestions toolbar above the webpage.
+smart-actions-placement-toolbar = ウェブページの上部とサイドバー
+smart-actions-placement-sidebar = サイドバーのみ
 
 ## Page actions that start a task watching the page for changes. Each
 ## -condition message fills in what the task's form watches for.
@@ -262,15 +419,28 @@ smart-actions-watch-product =
     .tooltiptext = 価格の低下など、この商品の変更をチェックするタスクを作成します
 smart-actions-watch-product-condition = 価格が下がったとき
 smart-actions-watch-price =
-    .label = { $price } 未満への値下げを監視
+    .label = { $price } を下回ったら通知
     .tooltiptext = この商品のより安い価格をチェックするタスクを作成します
 smart-actions-watch-price-condition = 価格が { $price } を下回ったとき
 smart-actions-watch-restock =
-    .label = 再入荷時に通知
+    .label = 再入荷したら通知
     .tooltiptext = この商品の再入荷をチェックするタスクを作成します
 smart-actions-watch-restock-condition = 再入荷したとき
+# Shown when one or two sizes are sold out, and they’re at least half of them.
+# Variables:
+#   $sizes (String) - Those sizes, like "S or L"
+smart-actions-watch-sizes =
+    .label = { $sizes } が再入荷したら通知する
+    .tooltiptext = この商品の指定したサイズの再入荷をチェックするタスクを作成します
+# Shown when more than two sizes are sold out, and they’re at least half of them.
+smart-actions-watch-more-sizes =
+    .label = その他のサイズが再入荷したら通知する
+    .tooltiptext = この商品の指定したサイズの再入荷をチェックするタスクを作成します
+# Variables:
+#   $sizes (String) - The sizes that are sold out, like "S or L"
+smart-actions-watch-sizes-condition = サイズ { $sizes } が再入荷しました
 smart-actions-watch-trip-price =
-    .label = { $price } 未満への値下げを監視
+    .label = { $price } を下回ったら通知
     .tooltiptext = この旅行のより安い価格や新しい日程をチェックするタスクを作成します
 smart-actions-watch-trip-price-condition = 価格が { $price } を下回るか、新しい日程が追加されたとき
 smart-actions-watch-stay =
@@ -306,7 +476,7 @@ smart-actions-watch-release-condition = { $version } より新しいバージョ
 smart-actions-compare =
     .label =
         { $count ->
-           *[other] 類似のタブ { $count } 件を比較
+           *[other] 類似した { $count } 件のタブを比較
         }
     .tooltiptext = このページのように開いているタブを比較する { -smart-page-brand-name } を作成します
 # Shown with exactly one other open tab like this one.
@@ -316,6 +486,14 @@ smart-actions-compare =
 #   its site, like "amazon.com".
 smart-actions-compare-with =
     .label = { $name } と比較
+    .tooltiptext = このページと { $name } のタブを比較する { -smart-page-brand-name } を作成します
+# Shown with exactly one other open tab like this one, when its page declares
+# a price.
+# Variables:
+#   $name (String) - As in smart-actions-compare-with
+#   $price (String) - That tab's price in the user's locale, like "$129"
+smart-actions-compare-with-price =
+    .label = { $name } の価格（{ $price }）と比較する
     .tooltiptext = このページと { $name } のタブを比較する { -smart-page-brand-name } を作成します
 smart-actions-smart-page-recipe =
     .label = レシピの { -smart-page-brand-name } を作成
@@ -405,13 +583,13 @@ smart-actions-smart-page-setup-focus =
        *[other] Linux にインストールしてセットアップする手順
     }
 smart-actions-smart-page-spec-sheet-brand =
-    .label = { $brand } 仕様書
-    .tooltiptext = この商品の仕様をまとめた { -smart-page-brand-name } を作成します
-smart-actions-smart-page-spec-sheet-brand-focus = 各仕様の意味を解説した、この { $brand } 商品の仕様書
+    .label = { $brand } スペックシート
+    .tooltiptext = この商品のスペックをまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-spec-sheet-brand-focus = 各スペックの意味を記載した、{ $brand } 製品のスペックシート
 smart-actions-smart-page-spec-sheet =
-    .label = 仕様書
-    .tooltiptext = この商品の仕様をまとめた { -smart-page-brand-name } を作成します
-smart-actions-smart-page-spec-sheet-focus = 各仕様の意味を解説した、この商品の仕様書
+    .label = スペックシート
+    .tooltiptext = この商品のスペックをまとめた { -smart-page-brand-name } を作成します
+smart-actions-smart-page-spec-sheet-focus = 各スペックの意味を記載したこの商品のスペックシート
 
 ## Grouping the open tabs about the same kind of thing as the current page.
 
@@ -447,6 +625,42 @@ smart-actions-jump-steps =
 smart-actions-back-to-results =
     .label = 検索結果に戻る
     .tooltiptext = このページの元となった検索結果に戻ります
+# Offered on a page that belongs to a journey, the pages someone browsed for
+# one goal that Smart Window remembers, to reopen them and pick it up again.
+# Variables:
+#   $headline (String) - The journey's title as Smart Window's model wrote
+#     it, like "Pick up your trip planning". It's shown as written, so keep
+#     the variable as it is.
+#   $count (Number) - How many of the journey's pages it reopens.
+smart-actions-resume-journey =
+    .tooltiptext =
+        { $count ->
+            [one] { $headline } （{ $count } ページ）
+           *[other] { $headline } （{ $count } ページ）
+        }
+
+## The page's suggested next steps from Smart Window's model. Their tooltips
+## say what each does, which otherwise only its icon shows, and also describe
+## it to screen readers.
+## Variables:
+##   $label (String) - The suggestion as Smart Window's model wrote it, shown
+##     as written.
+
+smart-actions-model-chat =
+    .label = { $label }
+    .tooltiptext = { -smart-window-brand-name } に質問する: { $label }
+smart-actions-model-jump =
+    .label = { $label }
+    .tooltiptext = このページの該当部分へ移動する: { $label }
+smart-actions-model-search =
+    .label = { $label }
+    .tooltiptext = “{ $label }” をウェブで検索する
+smart-actions-model-smart-page =
+    .label = { $label }
+    .tooltiptext = スマートページを作成する: { $label }
+smart-actions-model-watch =
+    .label = { $label }
+    .tooltiptext = 変更を監視する: { $label }
 
 ## Labels and tooltips for the button asking for page suggestions, which
 ## changes in place as the request state changes.
@@ -462,6 +676,91 @@ smart-actions-suggest-error =
 smart-actions-suggest-empty =
     .label = このページに関する提案はありません
     .tooltiptext = もう一度 { -smart-window-brand-name } に尋ねます
+# Shown instead of suggestions on a page that might be private: its title or
+# web address mentions something sensitive, like a health condition, money, a
+# legal matter, politics or religion, or has personal details, like an email
+# address or a phone or card number. Smart Window asks about such a page only
+# when this is clicked.
+smart-actions-suggest-sensitive =
+    .label = 準備ができたらこのページについて尋ねる
+    .tooltiptext = このページはプライベートな情報の可能性があります。クリックするまで { -smart-window-brand-name } は内容を確認しません
+# The button shows unavailable while the service asks the browser to wait.
+smart-actions-suggest-paused =
+    .label = サジェストは一時停止中です
+    .tooltiptext = { -smart-window-brand-name } はまもなく次のステップの提案を再開します
+
+## Experimental items in the suggestions options menu, for trying out
+## suggestions and sharing what the assistant answered. They show only
+## while Experimental items is checked, and the ones that say where a
+## suggestion came from or copy it only when the menu opens on a suggestion.
+
+# Shown on an action the browser offers from what it already knows about the
+# page, without sending the page anywhere.
+smart-actions-menu-from-local =
+    .label = このデバイスで見つかりました
+# Shown on an action the assistant suggested after reading the page.
+smart-actions-menu-from-model =
+    .label = { -smart-window-brand-name } が提案しました
+smart-actions-menu-copy-action =
+    .label = アクションの詳細をコピー
+    .accesskey = i
+smart-actions-menu-auto-suggest =
+    .label = すべてのページで提案する
+    .accesskey = n
+smart-actions-menu-local-actions =
+    .label = このデバイスで見つかったアクションを表示
+    .accesskey = h
+# Unchecked, a suggested search opens its results in the current tab.
+smart-actions-menu-search-in-tab =
+    .label = 新しいタブで検索結果を開く
+    .accesskey = w
+# Checked, a suggested question above the webpage is asked in the
+# sidebar’s current conversation, and picking it again scrolls back to it.
+# Unchecked, each one starts a new conversation.
+smart-actions-menu-continue-chat =
+    .label = サイドバーの会話を続ける
+    .accesskey = s
+# Checked, opening the sidebar while suggestions show above the webpage
+# moves their suggested questions into the sidebar’s conversation starters.
+# Unchecked, they stay above the webpage and the sidebar shows them too.
+smart-actions-menu-chats-to-sidebar =
+    .label = チャットをサイドバーに移動
+    .accesskey = v
+# Checked, the Smart Window sidebar’s menu offers Show Suggestions, for
+# choosing whether suggestions show above the webpage or only in the
+# sidebar.
+smart-actions-menu-sidebar-menu =
+    .label = サイドバーメニューに推奨事項を表示
+    .accesskey = m
+# Prompt settings for suggestions. Checkboxes use the untranslated
+# placeholder name, such as {page_text}.
+smart-actions-menu-prompt =
+    .label = プロンプトのプレースホルダー
+    .accesskey = t
+smart-actions-menu-copy-details =
+    .label = デバッグの詳細をコピー
+    .accesskey = d
+# Copies exactly what was sent to the assistant for each recent page in this
+# window, including the page details it read, and what it answered, so the
+# same requests can be tried again with different instructions.
+smart-actions-menu-copy-prompts =
+    .label = 評価用プロンプトをコピー
+    .accesskey = p
+# Leaves these experimental items and their checkbox out of the menu, while
+# what they turned on, like more kinds of suggestions, keeps working.
+smart-actions-menu-hide-experimental =
+    .label = 実験的な項目を非表示にする
+    .accesskey = e
+
+## Smart Window digest create menu
+## A button in the starter row that opens a menu of digests suggested from the
+## user's memories. Choosing one opens the form to create that digest.
+
+smartwindow-digest-create-menu-trigger =
+    .label = ダイジェストを作成
+# "memories" is a link to the settings for managing memories.
+smartwindow-digest-create-menu-header = あなたの <a data-l10n-name="memories-link">メモリ</a> からの提案
+smartwindow-digest-create-menu-coming-soon = まもなく公開: カスタムダイジェストを作成する
 
 ## Smart Window digest modal
 ## The dialog that holds the digest form.
